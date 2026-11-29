@@ -1,14 +1,14 @@
-2026-11-28T17:50+01:00
-pokus 1
-WebFetch: zdravi, krasa, aloe-vera-care – client_error (všechny 3 stejně) → zbylé stránky přes WebFetch přeskočeny
-Náhradně: AJAX výpis KategorieProduktyAjax v prohlížeči aplikace Claude, 1 řádek na kód po sloučení duplicit (602 karet → 233 kódů, rozpory 0), přenos gzip+base64, SHA-256 shoda
-https://www.lr-czech.com/zdravi – 54 karet
-https://www.lr-czech.com/krasa – 169 karet
-https://www.lr-czech.com/aloe-vera-care – 48 karet
-https://www.lr-czech.com/parfemy – 27 karet
+2026-11-29T17:25+01:00
+pokus 4 (ručně z chatu – majitel: „prověř všechny dodavatele a jejich sklady naimportuj“)
+WebFetch nezkoušen (u lr-czech.com od 27. 10. 2026 vrací client_error)
+Náhradně: AJAX výpis KategorieProduktyAjax v prohlížeči aplikace Claude, 1 řádek na kód po sloučení duplicit (614 karet → 233 kódů, rozpory 0), přenos gzip+base64, SHA-256 shoda
+https://www.lr-czech.com/zdravi – 58 karet
+https://www.lr-czech.com/krasa – 171 karet
+https://www.lr-czech.com/aloe-vera-care – 49 karet
+https://www.lr-czech.com/parfemy – 28 karet
 https://www.lr-czech.com/proti-starnuti – 32 karet
-https://www.lr-czech.com/pece-o-telo – 51 karet
-https://www.lr-czech.com/zdravi-reseni – 26 karet
+https://www.lr-czech.com/pece-o-telo – 52 karet
+https://www.lr-czech.com/zdravi-reseni – 27 karet
 https://www.lr-czech.com/health-mission-top-produkty – 10 karet
 https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem – 5 karet
 https://www.lr-czech.com/denni-nocni-ocni – 25 karet
@@ -16,6 +16,6 @@ https://www.lr-czech.com/make-up – 26 karet
 https://www.lr-czech.com/pece-o-plet – 70 karet
 https://www.lr-czech.com/sera – 17 karet
 https://www.lr-czech.com/pece-o-telo-zuby – 4 karet
-https://www.lr-czech.com/specialiste – 38 karet
+https://www.lr-czech.com/specialiste – 40 karet
 Ověření „není skladem“: štítek čten z HTML každé karty zvlášť – 30734-1, 20676-101, 27170-1, 27171-1, 23114-101, 23113-101 – ANO
 Uloženo 233 produktů LR, z toho není skladem: 6, v akci: 59
