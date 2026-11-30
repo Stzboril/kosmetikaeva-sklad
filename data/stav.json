@@ -1,5 +1,5 @@
 {
-"cas": "2026-11-29T16:31+01:00",
+"cas": "2026-11-30T16:22+01:00",
 "fyzicky": {
 "1274": 2,
 "1275": 1,
@@ -2277,7 +2277,7 @@
 },
 "3492": {
 "dop": 76.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/3492/emergency-disinfection-gel-angel-rose-50-ml"
 },
 "3493": {
@@ -3917,7 +3917,7 @@
 },
 "CC6852": {
 "dop": 215.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/CC6852/energy-green-aroma-roll-on-oil-perfume-10-ml"
 },
 "CC6853": {
@@ -4492,7 +4492,7 @@
 },
 "HPS10": {
 "dop": 745.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/home-perfume-unconditional-horizon-d416241/"
 },
 "HPS11": {
@@ -4561,7 +4561,7 @@
 "url_dodavatel": "https://www.essens.cz/luxusni-parfem-divine-green-niche-d411820/"
 },
 "LUX01G": {
-"dop": 355.0,
+"dop": 1035.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-divine-green-d477772/"
 },
