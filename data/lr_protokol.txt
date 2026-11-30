@@ -1,7 +1,7 @@
-2026-11-29T17:25+01:00
-pokus 4 (ručně z chatu – majitel: „prověř všechny dodavatele a jejich sklady naimportuj“)
-WebFetch nezkoušen (u lr-czech.com od 27. 10. 2026 vrací client_error)
-Náhradně: AJAX výpis KategorieProduktyAjax v prohlížeči aplikace Claude, 1 řádek na kód po sloučení duplicit (614 karet → 233 kódů, rozpory 0), přenos gzip+base64, SHA-256 shoda
+2026-11-30T05:49+01:00
+pokus 1
+WebFetch: zdravi, krasa, aloe-vera-care – client_error (stejná chyba u prvních 3 stránek, zbytek WebFetch přeskočen)
+Náhradně: AJAX výpis KategorieProduktyAjax v prohlížeči aplikace Claude, 1 řádek na kód po sloučení duplicit (614 karet → 602 s Cenou → 233 kódů, rozpory 0), přenos gzip+base64, SHA-256 shoda
 https://www.lr-czech.com/zdravi – 58 karet
 https://www.lr-czech.com/krasa – 171 karet
 https://www.lr-czech.com/aloe-vera-care – 49 karet
