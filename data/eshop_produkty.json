@@ -25,7 +25,7 @@
 },
 "1008": {
 "akce": null,
-"cena": 289.0,
+"cena": 369.0,
 "kod": "1008",
 "nazev": "Eurona Wool & Delicate Tekutý prostředek na vlnu a jemné, 1000 ml",
 "url": "https://www.kosmetikaeva.eu/jemne-pradlo/eurona-tekuty-praci-prostredek-na-prani-vlneneho-a-jemneho-pradla--1000-ml/",
@@ -153,7 +153,7 @@
 },
 "1039": {
 "akce": null,
-"cena": 149.0,
+"cena": 189.0,
 "kod": "1039",
 "nazev": "Eurona Prací prostředek na jeansové a denimové oblečení 250 ml",
 "url": "https://www.kosmetikaeva.eu/specialni-praci-prostredky/eurona-praci-prostredek-na-jeansove-a-denimove-obleceni--250-ml/",
@@ -1158,7 +1158,7 @@
 "znacka": "Eurona"
 },
 "20420-101": {
-"akce": null,
+"akce": 319.0,
 "cena": 399.0,
 "kod": "20420-101",
 "nazev": "LR Aloe Vera Zklidňující pěna na holení 200 ml",
@@ -1166,7 +1166,7 @@
 "znacka": "LR"
 },
 "20421-401": {
-"akce": null,
+"akce": 319.0,
 "cena": 399.0,
 "kod": "20421-401",
 "nazev": "LR Aloe Vera Balzám po holení 100 ml",
@@ -1198,7 +1198,7 @@
 "znacka": "Eurona"
 },
 "20446-1": {
-"akce": null,
+"akce": 359.0,
 "cena": 449.0,
 "kod": "20446-1",
 "nazev": "LR Aloe Vera Gel pro precizní oholení 150 ml",
@@ -1358,7 +1358,7 @@
 "znacka": "LR"
 },
 "20631-1": {
-"akce": null,
+"akce": 339.0,
 "cena": 429.0,
 "kod": "20631-1",
 "nazev": "LR Aloe Vera Jemný Krém 100 ml",
@@ -1374,7 +1374,7 @@
 "znacka": "LR"
 },
 "20639-102": {
-"akce": null,
+"akce": 469.0,
 "cena": 579.0,
 "kod": "20639-102",
 "nazev": "LR Aloe Vera Hydratační Tělový balzám 200 ml",
@@ -1390,7 +1390,7 @@
 "znacka": "LR"
 },
 "20647-1": {
-"akce": null,
+"akce": 389.0,
 "cena": 469.0,
 "kod": "20647-1",
 "nazev": "LR Aloe Vera Nutri-Repair Závěrečná Kúra 150 ml",
@@ -1454,7 +1454,7 @@
 "znacka": "LR"
 },
 "20675-301": {
-"akce": null,
+"akce": 609.0,
 "cena": 809.0,
 "kod": "20675-301",
 "nazev": "LR Aloe Vera Regenerační Noční Krém 50 ml",
@@ -1468,7 +1468,7 @@
 "znacka": "LR"
 },
 "20677-401": {
-"akce": null,
+"akce": 589.0,
 "cena": 779.0,
 "kod": "20677-401",
 "nazev": "LR Aloe Vera Zjemňující oční krém 15 ml",
@@ -1530,7 +1530,7 @@
 "znacka": "LR"
 },
 "20730-1": {
-"akce": null,
+"akce": 489.0,
 "cena": 579.0,
 "kod": "20730-1",
 "nazev": "LR Aloe Vera Nutri-Repair Vlasová Maska 200 ml",
@@ -2967,7 +2967,7 @@
 },
 "3261": {
 "akce": null,
-"cena": 129.0,
+"cena": 149.0,
 "kod": "3261",
 "nazev": "Eurona Tekuté mýdlo s Aloe vera - Citronová tráva 400 ml",
 "url": "https://www.kosmetikaeva.eu/tekuta-mydla-2/eurona-tekute-mydlo-s-aloe-vera-citronova-trava--400-ml/",
@@ -3239,7 +3239,7 @@
 },
 "3384": {
 "akce": null,
-"cena": 109.0,
+"cena": 139.0,
 "kod": "3384",
 "nazev": "Eurona Parfém do vodního vysavače- Černý hrozen 500 ml",
 "url": "https://www.kosmetikaeva.eu/koberce-a-vysavace/eurona-parfem-do-vodniho-vysavace-cerny-hrozen/",
@@ -3255,7 +3255,7 @@
 },
 "3386": {
 "akce": null,
-"cena": 119.0,
+"cena": 149.0,
 "kod": "3386",
 "nazev": "Eurona Impregnace na sklo a zrcadla proti vodě a zamlžení 250 ml",
 "url": "https://www.kosmetikaeva.eu/okna-a-zrcadla/eurona-impregnace-na-sklo-a-zrcadla-proti-vode-a-zamlzeni--250-ml/",
@@ -4207,7 +4207,7 @@
 },
 "6336": {
 "akce": null,
-"cena": 119.0,
+"cena": 139.0,
 "kod": "6336",
 "nazev": "Eurona Tekuté mýdlo s Aloe vera - Pinky Frou 400 ml",
 "url": "https://www.kosmetikaeva.eu/tekuta-mydla-2/eurona-tekute-mydlo-s-aloe-vera-pinky-frou--400-ml/",
@@ -4950,7 +4950,7 @@
 "znacka": "LR"
 },
 "80945-19": {
-"akce": null,
+"akce": 2469.0,
 "cena": 2729.0,
 "kod": "80945-19",
 "nazev": "LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml",
@@ -4998,7 +4998,7 @@
 "znacka": "LR"
 },
 "81140-98": {
-"akce": null,
+"akce": 3409.0,
 "cena": 3989.0,
 "kod": "81140-98",
 "nazev": "LR LIFETAKT 5in1 Beauty Elixir 30 × 25 ml",

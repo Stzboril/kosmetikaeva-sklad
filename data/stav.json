@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-01T06:25+01:00",
+"cas": "2026-12-01T23:35+01:00",
 "fyzicky": {
 "1274": 2,
 "1275": 1,
@@ -2472,7 +2472,7 @@
 },
 "6062": {
 "dop": 199.0,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/6062/delicate-condition-shower-gel-250-ml"
 },
 "6063": {
@@ -4492,7 +4492,7 @@
 },
 "HPS10": {
 "dop": 745.0,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.essens.cz/home-perfume-unconditional-horizon-d416241/"
 },
 "HPS11": {
@@ -4606,7 +4606,7 @@
 "url_dodavatel": "https://www.essens.cz/luxusni-parfem-solar-noire-d411827/"
 },
 "LUX08G": {
-"dop": 1035.0,
+"dop": 355.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-solar-noire-d477774/"
 },
@@ -4741,8 +4741,8 @@
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-m042-d341657/"
 },
 "M04350": {
-"dop": null,
-"skladem": false,
+"dop": 635.0,
+"skladem": true,
 "url_dodavatel": ""
 },
 "M043G": {
@@ -5441,13 +5441,13 @@
 "url_dodavatel": "https://www.essens.cz/parfemovany-set-stellar-glow-d498499/"
 },
 "SETLUX08": {
-"dop": null,
-"skladem": false,
+"dop": 1390.0,
+"skladem": true,
 "url_dodavatel": ""
 },
 "SETLUX10": {
 "dop": 1390.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/parfemovany-set-western-spirit-d498501/"
 },
 "SETM028T": {
