@@ -1,5 +1,5 @@
 {
-"cas": "2026-11-30T16:22+01:00",
+"cas": "2026-12-01T06:25+01:00",
 "fyzicky": {
 "1274": 2,
 "1275": 1,
@@ -736,12 +736,12 @@
 "url_dodavatel": "https://www.euronabycerny.com/p/2041/2-in1-dish-care-with-aloe-vera-and-chamomile-spring-aloe-400-2"
 },
 "20420-101": {
-"dop": 429.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20421-401": {
-"dop": 429.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -761,7 +761,7 @@
 "url_dodavatel": "https://www.euronabycerny.com/p/2044/2in1-dishcare-with-aloe-vera-forest-berries-1-000-ml"
 },
 "20446-1": {
-"dop": 479.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -881,7 +881,7 @@
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20647-1": {
-"dop": 499.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -971,7 +971,7 @@
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20730-1": {
-"dop": 619.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -1151,17 +1151,17 @@
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "28000-101": {
-"dop": null,
+"dop": 639.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "28001-101": {
-"dop": null,
+"dop": 639.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "28002-1": {
-"dop": null,
+"dop": 1129.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -1261,7 +1261,7 @@
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "28283-1": {
-"dop": null,
+"dop": 615.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -2801,57 +2801,57 @@
 "url_dodavatel": "https://www.euronabycerny.com/p/7008/royal-orchid-care-2in1-250-ml"
 },
 "70102-1": {
-"dop": null,
+"dop": 2089.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "70103-1": {
-"dop": null,
+"dop": 2089.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "70104-1": {
-"dop": null,
+"dop": 2089.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "70105-1": {
-"dop": null,
+"dop": 2089.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "70106-1": {
-"dop": null,
+"dop": 8569.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "70107-1": {
-"dop": null,
+"dop": 829.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "70110-1": {
-"dop": null,
+"dop": 8339.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "70110-2": {
-"dop": null,
+"dop": 8339.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "70110-3": {
-"dop": null,
+"dop": 8339.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "70110-4": {
-"dop": null,
+"dop": 8339.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "70111-1": {
-"dop": null,
+"dop": 14929.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -2956,13 +2956,13 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80361-499": {
-"dop": 1189.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80363-599": {
 "dop": null,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80364-101": {
@@ -2982,7 +2982,7 @@
 },
 "80528-199": {
 "dop": null,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80550-419": {
@@ -3091,12 +3091,12 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81140-98": {
-"dop": 4329.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81180-99": {
-"dop": null,
+"dop": 1379.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
@@ -3162,7 +3162,7 @@
 },
 "97386-99": {
 "dop": null,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "AC0001": {
@@ -4767,7 +4767,7 @@
 },
 "M04650X": {
 "dop": 635.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/pansky-parfem-m046-d402051/"
 },
 "M04750X": {
