@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-01T07:22+02:00",
+"cas": "2026-12-02T07:25+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -1303,6 +1303,12 @@
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
 },
+"80192-499": {
+"cena": 3025.0,
+"nazev": "LR LIFETAKT Active Freedom Kapsle Série 3 ks",
+"skladem": true,
+"url": "https://www.lr-czech.com/zdravi"
+},
 "80205-608": {
 "cena": 655.0,
 "nazev": "LR LIFETAKT Směs bylin se zeleným čajem k přípravě nálevu",
@@ -1366,12 +1372,6 @@
 },
 "cena": null,
 "nazev": "LR LIFETAKT Colostrum Liquid Série 2 ks",
-"skladem": true,
-"url": "https://www.lr-czech.com/zdravi"
-},
-"80364-499": {
-"cena": 6785.0,
-"nazev": "LR LIFETAKT Colostrum Liquid Série 6 ks",
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
 },
