@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 01.12.2026 v 23:35.
+Kontrola u dodavatelů proběhla 03.12.2026 v 06:14.
 
 - **Eurona:** zkontrolováno 578 viditelných produktů
 - **Essens:** zkontrolováno 418 viditelných produktů
@@ -8,22 +8,22 @@ Kontrola u dodavatelů proběhla 01.12.2026 v 23:35.
 
 Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (16 produktů)
 
+- ✅ zase skladem → 20 ks: [Eurona Pohotovostní gel pro rychlou dezinfekci Angel Rose 50 ml](https://www.kosmetikaeva.eu/dezinfekce/eurona-pohotovostni-gel-pro-rychlou-dezinfekci-angel-rose-50-ml/) (3492)
 - ❌ není skladem → 0 ks: [LR Aloe Vera Hydratační Balzám na Rty 4,8g](https://www.kosmetikaeva.eu/usta-a-zuby/lr-aloe-vera-tycinka-na-rty-4-8g/) (20676)
 - ❌ není skladem → 0 ks: [LR Aloe Vera Sun SPF 50 Opalovací krém 75 ml](https://www.kosmetikaeva.eu/opalovani/lr-aloe-vera-sun-spf-50-opalovaci-krem-75-ml/) (23113-101)
 - ❌ není skladem → 0 ks: [LR Aloe Vera Sun SPF 50 Anti-aging opalovací fluid 50 ml](https://www.kosmetikaeva.eu/opalovani/lr-aloe-vera-sun-spf-50-anti-aging-opalovaci-fluid-50-ml/) (23114-101)
+- ❌ není skladem → 0 ks: [LR Get Addicted parfémovaná voda pánská Objem: 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/lr-get-addicted-edp-pro-muze/?variantId=54417) (30717-1)
 - ❌ není skladem → 0 ks: [Eurona Univerzální leštěnka na karoserie s obsahem silikonu, 500 ml](https://www.kosmetikaeva.eu/pece-o-vozidlo/eurona-univerzalni-lestenka-na-karoserie-s-obsahem-silikonu--500-ml/) (5006)
 - ❌ není skladem → 0 ks: [Pečující tělový peeling pro intenzivní hydrataci Eurona 150 ml](https://www.kosmetikaeva.eu/telo-2/eurona-prirodni-peelingy-pecujici-telovy-peeling-pro-intenzivni-hydrataci-150-ml/) (CC6762)
 - ❌ není skladem → 0 ks: [Eurona PŘÍRODNÍ PEELINGY Jemný vyživující pleťový peeling 50 ml](https://www.kosmetikaeva.eu/telo-2/eurona-prirodni-peelingy-jemny-vyzivujici-pletovy-peeling-50-ml/) (CC6764)
-- ❌ není skladem → 0 ks: [Eurona Sprchový gel NEONY GO! Energy Green 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-sprchovy-gel-neony-go--energy-green-250-ml/) (CC6850)
-- ❌ není skladem → 0 ks: [Eurona Neony Go! Energy Green aroma roll-on olejový parfém unisex 10 ml](https://www.kosmetikaeva.eu/unisex-parfemy/eurona-aroma-roll-on-olejovy-parfem-neony-go--energy-green-10-ml/) (CC6852)
 - ❌ Nedostupné → 0 ks: [Essens Ředicí láhev s rozprašovačem 500 ml](https://www.kosmetikaeva.eu/specialni-cistici-prostredky/essens-redici-lahev-s-rozprasovacem-500-ml/) (HOME80)
 - ❌ Nedostupné → 0 ks: [Essens Dávkovací pumpa](https://www.kosmetikaeva.eu/specialni-cistici-prostredky/essens-davkovaci-pumpa/) (HOME82)
+- ❌ Nedostupné → 0 ks: [Essens Home Perfume Majestic King set](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/essens-home-perfume-majestic-king-set-150-ml/) (HPS07N)
 - ❌ Nedostupné → 0 ks: [Essens Sprchový gel pro muže m044 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-pro-muze-m044-150-ml/) (M044G)
 - ❌ Nedostupné → 0 ks: [Essens m046 parfém pánský 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfem-m046-50-ml/) (M04650X)
-- ❌ Nedostupné → 0 ks: [Essens Sprchový gel m902 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-m902-150-ml/) (M902GX)
+- ❌ Nedostupné → 0 ks: [Essens m903 parfém pánský 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfem-m903-50-ml/) (M90350X)
 - ❌ Nedostupné → 0 ks: [Essens Lesk na rty pro větší objem 05 6 ml](https://www.kosmetikaeva.eu/rty/essens-lesk-na-rty-pro-vetsi-objem-05-6-ml/) (MGLOSS05)
 - ❌ Nedostupné → 0 ks: [Essens Western Spirit luxusní parfém pánský 50 ml + sprchový gel 200 ml dárková sada](https://www.kosmetikaeva.eu/panske-parfemy/essens-parfemovany-set-western-spirit/) (SETLUX10)
-- ❌ Nedostupné → 0 ks: [Essens m902 parfém pánský 50 ml + sprchový gel 150 ml dárková sada](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfemovany-set-m902/) (SETM902T)
 
 ## Ceny ke schválení
 
@@ -57,15 +57,16 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Eurona Čistič na trouby a grily 2 × 250 ml](https://www.kosmetikaeva.eu/specialni-cistici-prostredky/eurona-cistic-na-trouby-a-grily-2--250-ml/) (38156)
 - [Essens Blanc č. 5 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-parfem-blanc-by-essens-c--5-parfem-pro-zeny-50-ml/) (4ELB05)
 - [LR LIFETAKT Reishi Plus Kapsle Série 2 ks](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-reishi-plus-kapsle-serie-2-ks/) (80155-99)
-- [LR LIFETAKT Active Freedom kapsle série 3 x 60 kapslí](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-freedom-plus-kapsle-serie-3-x-60-kapsli/) (80192-499)
 - [LR Lifetakt Woman Phyto 3 x 90 kapslí](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-woman-phyto-kapsle-serie-3-ks/) (80352-499)
 - [LR LIFETAKT Cistus Incanus Kapsle Série 2 × 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-cistus-incanus-kapsle-serie-2-60-kapsli/) (80528-199)
 - [LR LIFETAKT Cistus Incanus Winter Cure Set (5 × kapsle + Drinking Gel Immune Plus)](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-cistus-incanus-winter-cure-set-5-kapsle-drinking-gel-immune-plus/) (97386-99)
 - [Essens Tekutá matná rtěnka 6 ml barva: 03](https://www.kosmetikaeva.eu/rty/essens-tekuta-matna-rtenka-6-ml/?variantId=51484) (ADML03)
 - [Essens Šampon na vousy 100 ml](https://www.kosmetikaeva.eu/pro-muze/essens-sampon-na-vousy-100-ml/) (BEARD01)
+- [Eurona Hedvábný sprchový gel Love Story 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-hedvabny-sprchovy-gel-love-story-250-ml/) (CC6836)
 - [Eurona Sprchový gel NEONY GO! Aqua Blue 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-sprchovy-gel-neony-go--aqua-blue-250-ml/) (CC6847)
 - [Eurona Neony Go! Aqua Blue aroma roll-on olejový parfém unisex 10 ml](https://www.kosmetikaeva.eu/unisex-parfemy/eurona-aroma-roll-on-olejovy-parfem-neony-go--aqua-blue-10-ml/) (CC6849)
-- [Essens Colostrum probiotika 6 ks](https://www.kosmetikaeva.eu/imunitni-system-2/essens-colostrum-probiotika-6-ks/) (COL72)
+- [Eurona Sprchový gel NEONY GO! Energy Green 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-sprchovy-gel-neony-go--energy-green-250-ml/) (CC6850)
+- [Eurona Neony Go! Energy Green aroma roll-on olejový parfém unisex 10 ml](https://www.kosmetikaeva.eu/unisex-parfemy/eurona-aroma-roll-on-olejovy-parfem-neony-go--energy-green-10-ml/) (CC6852)
 - [Essens Balzám na rty s colostrem 4 g](https://www.kosmetikaeva.eu/usta-a-zuby/essens-balzam-na-rty-s-colostrem-4-g/) (CPL40)
 - [Essens Energetický nápoj 250 ml](https://www.kosmetikaeva.eu/doplnky-stravy/essens-energeticky-napoj-250-ml/) (ED01N)
 - [Essens Esenciální olej kasia 10 ml](https://www.kosmetikaeva.eu/esencialni-oleje/essens-esencialni-olej-kasia-10-ml/) (ESOIL10)
@@ -80,7 +81,6 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Sprchový gel m045 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-m045-150-ml/) (M045GX)
 - [Essens Pleťové sérum s bakuchiolem limitovaná edice 30 ml](https://www.kosmetikaeva.eu/oblicej-3/essens-pletove-serum-s-bakuchiolem-limitovana-edice-30-ml/) (MHE19)
 - [Essens Sada pro péči o vousy](https://www.kosmetikaeva.eu/pro-muze/essens-sada-pro-peci-o-vousy/) (SBEARD)
-- [Essens Set Colostrum Probiotics s jogurtovačem](https://www.kosmetikaeva.eu/imunitni-system-2/essens-set-colostrum-probiotics-s-jogurtovacem/) (SCOL01N)
 - [Essens Divine Green parfémová sada unisex](https://www.kosmetikaeva.eu/unisex-parfemy/essens-parfemovany-set-divine-green/) (SETLUX01)
 - [Essens m041 parfém pánský 50 ml + sprchový gel 150 ml dárková sada](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfemovany-set-m041/) (SETM041)
 - [Essens m045 parfémová sada pánská](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfemovany-set-m045/) (SETM045)
@@ -107,7 +107,7 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Body Mist Dragon Kiss 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-dragon-kiss-95-ml/) (WLMT12M)
 - [Essens Body Mist Morning Mimosa 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-morning-mimosa-95-ml/) (WLMT13M)
 
-## Nové u dodavatele (14)
+## Nové u dodavatele (11)
 
 Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu nejsou. Navržená cena = doporučená − 8 % podle pravidla.
 
@@ -120,12 +120,9 @@ Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu ne
 | LR | [AV Men Care Set](https://www.lr-czech.com/krasa) | 20454-1 | ✅ | – | – | 01.12. |
 | Essens | Vanilla Melt Peptide Lip Treatment | LIPT02 | ✅ | 250 Kč | 239 Kč | 24.11. |
 | Essens | Vitamin C – doplněk stravy | VIT31 | ✅ | 400 Kč | 369 Kč | 23.11. |
-| Eurona | [Designový aroma difuzér](https://www.euronabycerny.com/p/CA0190/design-aroma-diffuser-chantein-50-ml) | CA0190 | ❌ | 263 Kč | 249 Kč | 20.11. |
 | Eurona | [Designový aroma difuzér for HER](https://www.euronabycerny.com/p/CA0189/design-aroma-diffuser-lovegem-for-her-50-ml) | CA0189 | ✅ | 263 Kč | 249 Kč | 20.11. |
 | Eurona | [Designový aroma difuzér for HIM](https://www.euronabycerny.com/p/CA0187/design-aroma-diffuser-lovegem-for-him-50-ml) | CA0187 | ✅ | 263 Kč | 249 Kč | 20.11. |
 | Eurona | [Designový aroma difuzér](https://www.euronabycerny.com/p/CA0186/design-aroma-diffuser-mala-pua-50-ml) | CA0186 | ✅ | 263 Kč | 249 Kč | 20.11. |
 | Eurona | [Designový aroma difuzér](https://www.euronabycerny.com/p/CA0185/design-aroma-diffuser-enssime-for-her-50-ml) | CA0185 | ✅ | 263 Kč | 249 Kč | 20.11. |
-| Eurona | [Bonus k objednávce BK - ACTIVE IMMUNITY ALOE VERA 92 %](https://www.euronabycerny.com/p/4452/bonus-k-objednavce) | 4452 | ❌ | 429 Kč | 399 Kč | 19.11. |
-| Essens | Boudoir | W91550X | ✅ | 635 Kč | 589 Kč | 19.11. |
 
-Celkem dodavatelé nabízejí 33 produktů, které na e-shopu nejsou (Eurona 11, Essens 14, LR 8) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
+Celkem dodavatelé nabízejí 33 produktů, které na e-shopu nejsou (Eurona 10, Essens 15, LR 8) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.

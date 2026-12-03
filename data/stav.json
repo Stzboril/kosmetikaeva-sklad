@@ -1,11 +1,11 @@
 {
-"cas": "2026-12-01T23:35+01:00",
+"cas": "2026-12-03T06:14+01:00",
 "fyzicky": {
 "1274": 2,
 "1275": 1,
 "1281": 1,
 "20600-110": 1,
-"30734-1": 6,
+"30734-1": 5,
 "3467": 1,
 "3471": 1,
 "3475": 1,
@@ -1657,7 +1657,7 @@
 },
 "30717-1": {
 "dop": null,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "30730-1": {
@@ -2277,7 +2277,7 @@
 },
 "3492": {
 "dop": 76.0,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/3492/emergency-disinfection-gel-angel-rose-50-ml"
 },
 "3493": {
@@ -2911,8 +2911,8 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80192-499": {
-"dop": null,
-"skladem": false,
+"dop": 3025.0,
+"skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80205-419": {
@@ -2966,8 +2966,8 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80364-101": {
-"dop": 6785.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80389-101": {
@@ -3836,7 +3836,7 @@
 "url_dodavatel": "https://www.euronabycerny.com/p/CC6835/relaxing-bath-foam-love-story-250-ml"
 },
 "CC6836": {
-"dop": 192.0,
+"dop": null,
 "skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/CC6836/silky-shower-gel-love-story-250-ml"
 },
@@ -3906,7 +3906,7 @@
 "url_dodavatel": ""
 },
 "CC6850": {
-"dop": 192.0,
+"dop": null,
 "skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/CC6850/energy-green-shower-gel-250-ml"
 },
@@ -3916,7 +3916,7 @@
 "url_dodavatel": "https://www.euronabycerny.com/p/CC6851/energy-green-body-mist-150-ml"
 },
 "CC6852": {
-"dop": 215.0,
+"dop": null,
 "skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/CC6852/energy-green-aroma-roll-on-oil-perfume-10-ml"
 },
@@ -4106,8 +4106,8 @@
 "url_dodavatel": "https://www.essens.cz/jogurtovac-d219793/"
 },
 "COL72": {
-"dop": null,
-"skladem": false,
+"dop": 625.0,
+"skladem": true,
 "url_dodavatel": ""
 },
 "CONS01": {
@@ -4477,7 +4477,7 @@
 },
 "HPS07N": {
 "dop": 1125.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/home-perfume-majestic-king-set-d187833/"
 },
 "HPS08": {
@@ -4822,12 +4822,12 @@
 },
 "M902GX": {
 "dop": 210.0,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-m902-d373819/"
 },
 "M90350X": {
 "dop": 635.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/pansky-parfem-m903-d396679/"
 },
 "M90450X": {
@@ -5341,8 +5341,8 @@
 "url_dodavatel": "https://www.essens.cz/sun-care-tablets-doplnek-stravy-d173024/"
 },
 "SCOL01N": {
-"dop": null,
-"skladem": false,
+"dop": 1610.0,
+"skladem": true,
 "url_dodavatel": ""
 },
 "SCOL13N": {
@@ -5472,7 +5472,7 @@
 },
 "SETM902T": {
 "dop": 845.0,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.essens.cz/pansky-parfemovany-set-m902-d411004/"
 },
 "SETMHE13": {
