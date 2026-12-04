@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-03T06:14+01:00",
+"cas": "2026-12-04T05:55+01:00",
 "fyzicky": {
 "1274": 2,
 "1275": 1,
@@ -703,12 +703,12 @@
 "20328-101": {
 "dop": 429.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20336-1": {
 "dop": 239.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20345-1": {
 "dop": null,
@@ -738,22 +738,22 @@
 "20420-101": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20421-401": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20422-101": {
 "dop": 619.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20436-401": {
 "dop": 469.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "2044": {
 "dop": 229.0,
@@ -763,7 +763,7 @@
 "20446-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "2045": {
 "dop": 129.0,
@@ -793,17 +793,17 @@
 "20600-110": {
 "dop": 649.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo"
 },
 "20601-1": {
 "dop": 515.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo"
 },
 "20602-101": {
 "dop": 639.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo"
 },
 "20603-1": {
 "dop": 469.0,
@@ -843,7 +843,7 @@
 "20613-301": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "2062": {
 "dop": 169.0,
@@ -863,7 +863,7 @@
 "20631-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20633-201": {
 "dop": 559.0,
@@ -873,7 +873,7 @@
 "20639-102": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20643-1": {
 "dop": 199.0,
@@ -883,62 +883,62 @@
 "20647-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20648-1": {
 "dop": 429.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20649-1": {
 "dop": 499.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20670-101": {
 "dop": 529.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20671-101": {
-"dop": 529.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20672-101": {
 "dop": 215.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20673-401": {
 "dop": 499.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20674-1": {
 "dop": 869.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/denni-nocni-ocni"
 },
 "20675-301": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20676": {
 "dop": 199.0,
 "skladem": false,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20677-401": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20679-101": {
 "dop": 849.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/denni-nocni-ocni"
 },
 "2068": {
 "dop": 229.0,
@@ -948,7 +948,7 @@
 "20689-1": {
 "dop": 679.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "2069": {
 "dop": 119.0,
@@ -958,12 +958,12 @@
 "20690-301": {
 "dop": 199.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo-zuby"
 },
 "20691-101": {
 "dop": 199.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo-zuby"
 },
 "20729-1": {
 "dop": null,
@@ -973,12 +973,12 @@
 "20730-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20740-201": {
 "dop": 869.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20757-1": {
 "dop": null,
@@ -988,302 +988,302 @@
 "20813-1": {
 "dop": 309.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20826 - 1": {
 "dop": 789.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo"
 },
 "20856-1": {
 "dop": 969.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/denni-nocni-ocni"
 },
 "20886-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20905-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo"
 },
 "20910-1": {
 "dop": 659.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/sera"
 },
 "20915-1": {
 "dop": 635.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo"
 },
 "20920-1": {
 "dop": 1029.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20925-1": {
 "dop": 685.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "23110-201": {
 "dop": 809.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem"
 },
 "23112-101": {
 "dop": 619.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem"
 },
 "23113-101": {
 "dop": 895.0,
 "skladem": false,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem"
 },
 "23114-101": {
 "dop": 709.0,
 "skladem": false,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem"
 },
 "23116-101": {
 "dop": 619.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem"
 },
 "25000": {
 "dop": 749.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "25009-1": {
 "dop": 799.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "25123-1": {
 "dop": 369.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo-zuby"
 },
 "25130-101": {
 "dop": 959.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo-zuby"
 },
 "27001": {
-"dop": 1590.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "27003-1": {
-"dop": 849.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "27073-201": {
 "dop": 469.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo"
 },
 "27074-501": {
 "dop": 319.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo"
 },
 "27087-101": {
 "dop": 275.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo"
 },
 "27089-1": {
 "dop": 275.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo"
 },
 "27091-101": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo"
 },
 "27172-1": {
 "dop": 719.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/denni-nocni-ocni"
 },
 "27175-1": {
 "dop": 339.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "27176-1": {
 "dop": 495.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/denni-nocni-ocni"
 },
 "27178-1": {
 "dop": 429.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo"
 },
 "27180-1": {
 "dop": 629.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "27181-1": {
 "dop": 319.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "27183-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "27517-1": {
 "dop": 429.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "28000-101": {
 "dop": 639.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28001-101": {
 "dop": 639.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28002-1": {
 "dop": 1129.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28100-201": {
 "dop": 725.0,
-"skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"skladem": false,
+"url_dodavatel": "https://www.lr-czech.com/denni-nocni-ocni"
 },
 "28101-1": {
 "dop": null,
-"skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"skladem": false,
+"url_dodavatel": "https://www.lr-czech.com/denni-nocni-ocni"
 },
 "28172-01": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "28172-02": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "28172-03": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "28172-04": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "28172-05": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "28172-06": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "28172-07": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "28172-08": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "28172-09": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "28172-10": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "28191-1": {
 "dop": 1379.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/sera"
 },
 "28192-101": {
 "dop": 1145.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28193-101": {
 "dop": 1349.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28194-101": {
 "dop": 1145.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28250-101": {
 "dop": 1619.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28251-101": {
 "dop": 2315.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28280-1": {
 "dop": 1379.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/sera"
 },
 "28283-1": {
 "dop": 615.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/sera"
 },
 "28314-201": {
 "dop": 1379.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28317-201": {
 "dop": 1339.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28318-201": {
 "dop": 1495.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28319-201": {
 "dop": 1339.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28325-1": {
 "dop": null,
@@ -1293,42 +1293,42 @@
 "28449-201": {
 "dop": 1339.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28500-101": {
 "dop": 405.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28501-201": {
 "dop": 475.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28502-1": {
 "dop": 355.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "28504-1": {
 "dop": 759.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "29021-1": {
 "dop": 889.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/make-up"
 },
 "29021-2": {
 "dop": 889.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/make-up"
 },
 "29021-3": {
 "dop": 889.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/make-up"
 },
 "29022-1": {
 "dop": 1389.0,
@@ -1438,7 +1438,7 @@
 "29069-99": {
 "dop": 15969.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/make-up"
 },
 "3001": {
 "dop": 219.0,
@@ -1573,112 +1573,112 @@
 "30700-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30701-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30702-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30703-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30704-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30705-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30706-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30707-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30708-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30709-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30710-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30711-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30712-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30713-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30714-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30715-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30716-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30717-1": {
 "dop": null,
 "skladem": false,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30730-1": {
 "dop": 339.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30731-1": {
 "dop": 629.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30734-1": {
 "dop": null,
-"skladem": false,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"skladem": true,
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30735-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "3081": {
 "dop": 109.0,
@@ -1726,24 +1726,24 @@
 "url_dodavatel": "https://www.euronabycerny.com/p/3101/air-aromaticum-vesper-150-ml"
 },
 "31010-1": {
-"dop": 3679.0,
+"dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "31011-1": {
-"dop": 3679.0,
+"dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "31012-1": {
-"dop": 3679.0,
+"dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "31013-1": {
-"dop": 3679.0,
+"dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "3108": {
 "dop": 179.0,
@@ -2803,22 +2803,22 @@
 "70102-1": {
 "dop": 2089.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "70103-1": {
 "dop": 2089.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "70104-1": {
 "dop": 2089.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "70105-1": {
 "dop": 2089.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "70106-1": {
 "dop": 8569.0,
@@ -2828,7 +2828,7 @@
 "70107-1": {
 "dop": 829.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "70110-1": {
 "dop": 8339.0,
@@ -2858,47 +2858,47 @@
 "71011-1": {
 "dop": 739.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "71014-1": {
 "dop": 739.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "71024-1": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "71024-2": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "71024-3": {
 "dop": null,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/pece-o-plet"
 },
 "71060-1": {
 "dop": 1325.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "80102-499": {
 "dop": 959.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/zdravi"
+"url_dodavatel": "https://www.lr-czech.com/zdravi-reseni"
 },
 "80108-19": {
 "dop": 2685.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/zdravi"
+"url_dodavatel": "https://www.lr-czech.com/zdravi-reseni"
 },
 "80148-19": {
 "dop": 2065.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/zdravi"
+"url_dodavatel": "https://www.lr-czech.com/zdravi-reseni"
 },
 "80155-99": {
 "dop": null,
@@ -2908,17 +2908,17 @@
 "80190": {
 "dop": 1059.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/zdravi"
+"url_dodavatel": "https://www.lr-czech.com/zdravi-reseni"
 },
 "80192-499": {
 "dop": 3025.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/zdravi"
+"url_dodavatel": "https://www.lr-czech.com/zdravi-reseni"
 },
 "80205-419": {
 "dop": 655.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/zdravi"
+"url_dodavatel": "https://www.lr-czech.com/zdravi-reseni"
 },
 "80301-499": {
 "dop": 755.0,
@@ -2928,22 +2928,22 @@
 "80325-1": {
 "dop": 1295.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/zdravi"
+"url_dodavatel": "https://www.lr-czech.com/specialiste"
 },
 "80331-499": {
 "dop": 1389.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/zdravi"
+"url_dodavatel": "https://www.lr-czech.com/zdravi-reseni"
 },
 "80332-1": {
 "dop": 1025.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/zdravi"
+"url_dodavatel": "https://www.lr-czech.com/zdravi-reseni"
 },
 "80338-1": {
 "dop": 1269.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/zdravi"
+"url_dodavatel": "https://www.lr-czech.com/zdravi-reseni"
 },
 "80352-499": {
 "dop": null,
@@ -2988,7 +2988,7 @@
 "80550-419": {
 "dop": 1209.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/zdravi"
+"url_dodavatel": "https://www.lr-czech.com/zdravi-reseni"
 },
 "80700-81": {
 "dop": 1025.0,
@@ -3098,7 +3098,7 @@
 "81180-99": {
 "dop": 1379.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/zdravi"
+"url_dodavatel": "https://www.lr-czech.com/zdravi-reseni"
 },
 "81240 - 19": {
 "dop": 1195.0,
@@ -3121,18 +3121,18 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81245 - 19": {
-"dop": 1195.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81246 - 19": {
-"dop": 1195.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81247 - 19": {
-"dop": 1195.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81250-19": {
@@ -3141,8 +3141,8 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81251-19": {
-"dop": 1195.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81255-19": {
@@ -3158,7 +3158,7 @@
 "96999-19": {
 "dop": 4625.0,
 "skladem": true,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"url_dodavatel": "https://www.lr-czech.com/proti-starnuti"
 },
 "97386-99": {
 "dop": null,
@@ -3827,7 +3827,7 @@
 },
 "CC6834": {
 "dop": 230.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/CC6834/warming-massage-oil-love-story-150-ml"
 },
 "CC6835": {
@@ -4171,8 +4171,8 @@
 "url_dodavatel": "https://www.essens.cz/essens-detox-set-doplnky-stravy-d521733/"
 },
 "DRAMA01": {
-"dop": 495.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": ""
 },
 "DRAMA02": {
@@ -4487,7 +4487,7 @@
 },
 "HPS09": {
 "dop": 745.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/home-perfume-floral-temptation-d197638/"
 },
 "HPS10": {
@@ -4747,12 +4747,12 @@
 },
 "M043G": {
 "dop": 210.0,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-m043-d341658/"
 },
 "M044G": {
 "dop": 210.0,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-m044-d341659/"
 },
 "M04550": {
@@ -4852,7 +4852,7 @@
 },
 "MGLOSS03": {
 "dop": 340.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/lesk-na-rty-pro-vetsi-objem-03-d363828/"
 },
 "MGLOSS04": {
@@ -5437,7 +5437,7 @@
 },
 "SETLUX05": {
 "dop": 1390.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/parfemovany-set-stellar-glow-d498499/"
 },
 "SETLUX08": {
@@ -5456,8 +5456,8 @@
 "url_dodavatel": "https://www.essens.cz/pansky-parfemovany-set-m028-d411002/"
 },
 "SETM041": {
-"dop": null,
-"skladem": false,
+"dop": 870.0,
+"skladem": true,
 "url_dodavatel": ""
 },
 "SETM042": {
@@ -5551,8 +5551,8 @@
 "url_dodavatel": "https://www.essens.cz/damsky-parfemovany-set-w188-d363316/"
 },
 "SETW190": {
-"dop": null,
-"skladem": false,
+"dop": 870.0,
+"skladem": true,
 "url_dodavatel": ""
 },
 "SETW193": {
@@ -5952,7 +5952,7 @@
 },
 "W190GX": {
 "dop": 210.0,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-w190-d326943/"
 },
 "W191GX": {
