@@ -131,11 +131,28 @@ def eshop_produkty():
         if r.status_code != 200 or z["kod"].replace(" ", "").lower() not in r.text.replace(" ", "").lower():
             continue  # skrytý nebo smazaný produkt
         out[k] = {**z, "cena": None, "akce": None, "mimo_feed": True,
-                  "sklad": 1 if "schema.org/InStock" in r.text else 0}
+                  "sklad": sklad_ze_stranky(r.text, z["kod"])}
         time.sleep(0.2)
     with open(SNIMEK, "w", encoding="utf-8") as f:
         json.dump(znam, f, ensure_ascii=False, indent=0, sort_keys=True)
     return out
+
+
+def sklad_ze_stranky(html, kod):
+    """Skladem (1) / neskladem (0) podle štítku dostupnosti na stránce produktu.
+    Shoptet dává do microdat „schema.org/InStock“ i u produktu s 0 ks a dostupností „Brzy skladem“
+    (a na stránce jsou i související produkty), takže se podle toho řídit nedá.
+    Varianta: JSON variant na stránce ("code":"<kód>" … "availabilityName"),
+    produkt bez variant: štítek data-testid="labelAvailability". Skladem = text začíná „Skladem“."""
+    m = re.search(r'"code":' + re.escape(json.dumps(kod)) + r',(.{0,2500}?)"availabilityName":("(?:[^"\\]|\\.)*")', html, re.S)
+    if m and '"code":' not in m.group(1):
+        nazev = json.loads(m.group(2))
+    else:
+        m = re.search(r'data-testid="labelAvailability"[^>]*>(.{0,600}?)</span>\s*</span>', html, re.S)
+        if not m:
+            return 1 if "schema.org/InStock" in html else 0  # záloha: dřívější chování
+        nazev = re.sub(r"<[^>]+>", " ", m.group(1))
+    return 1 if " ".join(nazev.split()).lower().startswith("skladem") else 0
 
 
 def nacti_csv(nazev):
