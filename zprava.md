@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 04.12.2026 v 10:53.
+Kontrola u dodavatelů proběhla 04.12.2026 v 11:22.
 
 - **Eurona:** zkontrolováno 578 viditelných produktů
 - **Essens:** zkontrolováno 418 viditelných produktů
@@ -6,27 +6,40 @@ Kontrola u dodavatelů proběhla 04.12.2026 v 10:53.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (19 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (25 produktů)
 
-- ❌ není skladem → 0 ks: [LR Aloe Vera Hydratační Balzám na Rty 4,8g](https://www.kosmetikaeva.eu/usta-a-zuby/lr-aloe-vera-tycinka-na-rty-4-8g/) (20676)
-- ❌ není skladem → 0 ks: [LR Aloe Vera Sun SPF 50 Opalovací krém 75 ml](https://www.kosmetikaeva.eu/opalovani/lr-aloe-vera-sun-spf-50-opalovaci-krem-75-ml/) (23113-101)
-- ❌ není skladem → 0 ks: [LR Aloe Vera Sun SPF 50 Anti-aging opalovací fluid 50 ml](https://www.kosmetikaeva.eu/opalovani/lr-aloe-vera-sun-spf-50-anti-aging-opalovaci-fluid-50-ml/) (23114-101)
-- ❌ není skladem → 0 ks: [LR ZEITGARD PowerLIFT Pleťový krém 30 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-powerlift-pletovy-krem-30-ml/) (28100-201)
-- ❌ není skladem → 0 ks: [LR ZEITGARD PowerLIFT Série 2 × 30 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-powerlift-serie-2x30-ml/) (28101-1)
-- ❌ není skladem → 0 ks: [LR Get Addicted parfémovaná voda pánská Objem: 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/lr-get-addicted-edp-pro-muze/?variantId=54417) (30717-1)
-- ❌ není skladem → 0 ks: [Eurona Univerzální leštěnka na karoserie s obsahem silikonu, 500 ml](https://www.kosmetikaeva.eu/pece-o-vozidlo/eurona-univerzalni-lestenka-na-karoserie-s-obsahem-silikonu--500-ml/) (5006)
-- ❌ není skladem → 0 ks: [Pečující tělový peeling pro intenzivní hydrataci Eurona 150 ml](https://www.kosmetikaeva.eu/telo-2/eurona-prirodni-peelingy-pecujici-telovy-peeling-pro-intenzivni-hydrataci-150-ml/) (CC6762)
-- ❌ není skladem → 0 ks: [Eurona PŘÍRODNÍ PEELINGY Jemný vyživující pleťový peeling 50 ml](https://www.kosmetikaeva.eu/telo-2/eurona-prirodni-peelingy-jemny-vyzivujici-pletovy-peeling-50-ml/) (CC6764)
-- ❌ Nedostupné → 0 ks: [Essens Ředicí láhev s rozprašovačem 500 ml](https://www.kosmetikaeva.eu/specialni-cistici-prostredky/essens-redici-lahev-s-rozprasovacem-500-ml/) (HOME80)
-- ❌ Nedostupné → 0 ks: [Essens Dávkovací pumpa](https://www.kosmetikaeva.eu/specialni-cistici-prostredky/essens-davkovaci-pumpa/) (HOME82)
-- ❌ Nedostupné → 0 ks: [Essens Home Perfume Majestic King set](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/essens-home-perfume-majestic-king-set-150-ml/) (HPS07N)
-- ❌ Nedostupné → 0 ks: [Essens Home Perfume - Floral Temptation 150 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/essens-home-perfume-floral-temptation-150-ml/) (HPS09)
-- ❌ Nedostupné → 0 ks: [Essens m046 parfém pánský 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfem-m046-50-ml/) (M04650X)
-- ❌ Nedostupné → 0 ks: [Essens m903 parfém pánský 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfem-m903-50-ml/) (M90350X)
-- ❌ Nedostupné → 0 ks: [Essens Lesk na rty pro větší objem 03 6 ml](https://www.kosmetikaeva.eu/rty/essens-lesk-na-rty-pro-vetsi-objem-03-6-ml/) (MGLOSS03)
-- ❌ Nedostupné → 0 ks: [Essens Lesk na rty pro větší objem 05 6 ml](https://www.kosmetikaeva.eu/rty/essens-lesk-na-rty-pro-vetsi-objem-05-6-ml/) (MGLOSS05)
-- ❌ Nedostupné → 0 ks: [Essens Stellar Glow luxusní parfém unisex 50 ml + sprchový gel 200 ml dárková sada](https://www.kosmetikaeva.eu/unisex-parfemy/essens-parfemovany-set-stellar-glow/) (SETLUX05)
-- ❌ Nedostupné → 0 ks: [Essens Western Spirit luxusní parfém pánský 50 ml + sprchový gel 200 ml dárková sada](https://www.kosmetikaeva.eu/panske-parfemy/essens-parfemovany-set-western-spirit/) (SETLUX10)
+- ✅ zase skladem → 20 ks: [Eurona AIWYSNOW Parfémová sašetka 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-aiwysnow-parfemova-sasetka-125-ml/) (1217)
+- ✅ zase skladem → 20 ks: [Eurona Améthis Aviváž s kondicionérem 1000 ml](https://www.kosmetikaeva.eu/avivaze-s-kondicionerem/eurona-amethis-avivaz-s-kondicionerem-1000-ml/) (1249)
+- ✅ zase skladem → 20 ks: [Eurona The Garden of Dreams Aviváž s kondicionérem 1000 ml](https://www.kosmetikaeva.eu/avivaze-s-kondicionerem/eurona-the-garden-of-dreams-avivaz-s-kondicionerem-1000-ml/) (1261)
+- ✅ zase skladem → 20 ks: [LR Aloe Vera Aloe Vera Sprej První Pomoci 400 ml](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-spray--prvni-pomoci--500-ml-2/) (20600-110)
+- ✅ zase skladem → 20 ks: [LR Aloe Vera Vitalizační sprchový gel 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/lr-aloe-vera-sprchovy-gel-250-ml/) (20630-301)
+- ✅ zase skladem → 20 ks: [Eurona AIWYSNOW Prostředek na ruční mytí nádobí s aloe vera 1000 ml](https://www.kosmetikaeva.eu/rucni-myti/eurona-aiwysnow-prostredek-na-rucni-myti-nadobi-s-aloe-vera-1000-ml/) (2068)
+- ✅ zase skladem → 20 ks: [LR ZEITGARD Signature Paletka očních stínů 6,5 g](https://www.kosmetikaeva.eu/oci/lr-zeitgard-signature-paletka-ocnich-stinu-6-5-g/) (29028-1)
+- ✅ zase skladem → 20 ks: [LR ZEITGARD Signature Gel na obočí Light 3,5 ml](https://www.kosmetikaeva.eu/oci/lr-zeitgard-signature-gel-na-oboci-light-3-5-ml/) (29030-1)
+- ✅ zase skladem → 20 ks: [LR ZEITGARD Signature Gel na obočí Medium 3,5 ml](https://www.kosmetikaeva.eu/oci/lr-zeitgard-signature-gel-na-oboci-medium-3-5-ml/) (29030-2)
+- ✅ zase skladem → 20 ks: [LR ZEITGARD Signature Kompletní série Skin Tone 1](https://www.kosmetikaeva.eu/oblicej-2/lr-zeitgard-signature-kompletni-serie-skin-tone-1/) (29069-99)
+- ✅ zase skladem → 20 ks: [Eurona Šampon na koberce - strojní, 1000 ml](https://www.kosmetikaeva.eu/koberce-a-vysavace/eurona-sampon-na-koberce-strojni--1000-ml/) (3002)
+- ✅ zase skladem → 20 ks: [Eurona Gel na rez a vodní kámen, 500 ml](https://www.kosmetikaeva.eu/specialni-cistici-prostredky/eurona-gel-na-rez-a-vodni-kamen--500-ml/) (3009)
+- ✅ zase skladem → 20 ks: [LR Feel Savage parfémovaná voda dámská Objem: 50 ml](https://www.kosmetikaeva.eu/parfemy/lr-feel-savage-edp-pro-zeny/?variantId=54354) (30704-1)
+- ✅ zase skladem → 20 ks: [LR Stay Calm parfémovaná voda dámská Objem: 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/stay-calm-edp-pro-zeny/?variantId=54381) (30705-1)
+- ✅ zase skladem → 20 ks: [LR Into Jungle parfémovaná voda pánská Objem: 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/lr-into-jungle-edp-pro-muze/?variantId=54435) (30711-1)
+- ✅ zase skladem → 20 ks: [Prostředek na čištění toalet Eurona Ledová tříšť, Float Ice 750 ml](https://www.kosmetikaeva.eu/wc--toalety--odpady/eurona-prostredek-na-cisteni-toalet-ledova-trist-750-ml/) (3416)
+- ✅ zase skladem → 20 ks: [Eurona Delicate Condition - Jemný přírodní sprchový gel pro ženy 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-delicate-condition-jemny-prirodni-sprchovy-gel-pro-zeny--250-ml/) (6062)
+- ✅ zase skladem → 20 ks: [LR Pro Balance Tablety 360 tablet](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-probalance-360-tablet/) (80102-499)
+- ✅ zase skladem → 20 ks: [LR LIFETAKT Active Freedom kapsle série 3 x 60 kapslí](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-freedom-plus-kapsle-serie-3-x-60-kapsli/) (80192-499)
+- ✅ zase skladem → 20 ks: [LR LIFETAKT Colostrum Kapsle 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-compact-60-kapsli-3/) (80360-499)
+- ✅ zase skladem → 20 ks: [LR LIFETAKT Colostrum Liquid Série 2 x 125 ml](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-direct-2-x-125-ml/) (80363-599)
+- ✅ zase skladem → 20 ks: [LR LIFETAKT Colostrum Kapsle Série 3 x 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-compact-serie-3-x-60-kapsli/) (80389-101)
+- ✅ zase skladem → 20 ks: [Eurona Iconic Stars Luxusní kolekce aroma parfémů 6 × 5 ml](https://www.kosmetikaeva.eu/esencialni-oleje/eurona-iconic-stars-luxusni-kolekce-aroma-parfemu-6-x-5-ml/) (CA0163)
+- ✅ zase skladem → 20 ks: [Eurona BOHEMIAN MEDBAR Meruňkové pohlazení 240 g](https://www.kosmetikaeva.eu/med/eurona-bohemian-medbar-merunkove-pohlazeni-240-g/) (PB2015)
+- ❌ Nedostupné → 0 ks: [Essens Passenger Princess parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-passenger-princess-50-ml/) (W91450X)
+
+## Fyzický sklad
+
+Prodané kusy odečtené ze stránky Fyzický sklad (podle skladu na e-shopu):
+
+- LR Aloe Vera Aloe Vera Sprej První Pomoci 400 ml (20600-110): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
+- LR LIFETAKT Colostrum Kapsle 60 kapslí (80360-499): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
 
 ## Ceny ke schválení
 
