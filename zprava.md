@@ -1,30 +1,12 @@
-Kontrola u dodavatelů proběhla 05.12.2026 v 05:31.
+Kontrola u dodavatelů proběhla 05.12.2026 v 14:17.
 
-- **Eurona:** zkontrolováno 578 viditelných produktů
-- **Essens:** zkontrolováno 418 viditelných produktů
+- **Eurona:** zkontrolováno 572 viditelných produktů
+- **Essens:** zkontrolováno 360 viditelných produktů
 - **LR:** zkontrolováno 254 viditelných produktů
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (11 produktů)
-
-- ✅ zase skladem → 20 ks: [LR Aloe Vera Rozjasňující Pleťová Voda 200 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-rozjasnujici-pletova-voda-200-ml/) (20671-101)
-- ✅ zase skladem → 20 ks: [LR ZEITGARD PowerLIFT Pleťový krém 30 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-powerlift-pletovy-krem-30-ml/) (28100-201)
-- ✅ zase skladem → 20 ks: [LR ZEITGARD PowerLIFT Série 2 × 30 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-powerlift-serie-2x30-ml/) (28101-1)
-- ✅ zase skladem → 20 ks: [LR Get Addicted parfémovaná voda pánská Objem: 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/lr-get-addicted-edp-pro-muze/?variantId=54417) (30717-1)
-- ✅ zase skladem → 20 ks: [LR Figu Active Polévka Spicy Curry 488 g](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-figu-active-polevka-spicy-curry/) (81245 - 19)
-- ✅ zase skladem → 20 ks: [LR Figu Active Lupínky Crusty Raspberry 420 g](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-figu-active-lupinky-crusty-raspberry-420-g/) (81247 - 19)
-- ✅ zase skladem → 20 ks: [Essens Silver Orange luxusní parfém unisex 50 ml](https://www.kosmetikaeva.eu/unisex-parfemy/essens-parfem-niche-silver-orange-100-ml-unisex/) (LUX02)
-- ❌ Nedostupné → 0 ks: [Essens Sprchový gel pro muže m044 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-pro-muze-m044-150-ml/) (M044G)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona C CERNY HERBALIST Perlivý černý ledový čaj Černý rybíz & verbena 330 ml](https://www.kosmetikaeva.eu/kava-a-caj/eurona-c-cerny-herbalist-perlivy-cerny-ledovy-caj-cerny-rybiz-verbena-330-ml/) (PB7004)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona CC CERNY CAFÉ Ledová káva s kokosovým nápojem 330 ml](https://www.kosmetikaeva.eu/kava/eurona-cc-cerny-cafe-ledova-kava-s-kokosovym-napojem-330-ml/) (PB7006)
-- ❌ dodavatel ho nenašel → 0 ks: [Essens m041 parfém pánský 50 ml + sprchový gel 150 ml dárková sada](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfemovany-set-m041/) (SETM041)
-
-## Fyzický sklad
-
-Prodané kusy odečtené ze stránky Fyzický sklad (podle skladu na e-shopu):
-
-- LR Into Jungle Pečující set – EdP 50 ml + šampon + roll-on parfém (30734-1): doma 5 → 4 ks
+Beze změn – sklad na e-shopu odpovídá dodavatelům.
 
 ## Ceny ke schválení
 
@@ -48,7 +30,7 @@ Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 | [LR LIFETAKT 5in1 Beauty Elixir 30 × 25 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-5in1-beauty-elixir-30--25-ml/) | 81140-98 | 3989 Kč | **3675 Kč** | 3675 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-serie-5--500-ml/) | 80945-19 | 2729 Kč | **2665 Kč** | 2665 Kč (Měsíční akce) | 01.12.–31.12. |
 
-## Dodavatel produkt nenašel (62)
+## Dodavatel produkt nenašel (17)
 
 Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10. 2026): co výrobce už na webu nemá, na e-shopu nebude – po ověření u výrobce (vyhledávání na jeho webu) produkt skrýt. Vyprodané zboží, které výrobce na webu má, zůstává viditelné se skladem 0.
 
@@ -69,51 +51,6 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Šampon na vousy 100 ml](https://www.kosmetikaeva.eu/pro-muze/essens-sampon-na-vousy-100-ml/) (BEARD01)
 - [Eurona Masážní olej s hřejivým účinkem Love Story 150 ml](https://www.kosmetikaeva.eu/telo-2/eurona-masazni-olej-s-hrejivym-ucinkem-love-story-150-ml/) (CC6834)
 - [Eurona Hedvábný sprchový gel Love Story 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-hedvabny-sprchovy-gel-love-story-250-ml/) (CC6836)
-- [Eurona Sprchový gel NEONY GO! Aqua Blue 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-sprchovy-gel-neony-go--aqua-blue-250-ml/) (CC6847)
-- [Eurona Neony Go! Aqua Blue aroma roll-on olejový parfém unisex 10 ml](https://www.kosmetikaeva.eu/unisex-parfemy/eurona-aroma-roll-on-olejovy-parfem-neony-go--aqua-blue-10-ml/) (CC6849)
-- [Eurona Sprchový gel NEONY GO! Energy Green 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-sprchovy-gel-neony-go--energy-green-250-ml/) (CC6850)
-- [Eurona Neony Go! Energy Green aroma roll-on olejový parfém unisex 10 ml](https://www.kosmetikaeva.eu/unisex-parfemy/eurona-aroma-roll-on-olejovy-parfem-neony-go--energy-green-10-ml/) (CC6852)
-- [Essens Balzám na rty s colostrem 4 g](https://www.kosmetikaeva.eu/usta-a-zuby/essens-balzam-na-rty-s-colostrem-4-g/) (CPL40)
-- [Essens Zhušťující řasenka černá 13 ml](https://www.kosmetikaeva.eu/oci/essens-zhustujici-rasenka-13-ml/) (DRAMA01)
-- [Essens Energetický nápoj 250 ml](https://www.kosmetikaeva.eu/doplnky-stravy/essens-energeticky-napoj-250-ml/) (ED01N)
-- [Essens Esenciální olej kasia 10 ml](https://www.kosmetikaeva.eu/esencialni-oleje/essens-esencialni-olej-kasia-10-ml/) (ESOIL10)
-- [Essens Esenciální olej hřebíček 10 ml](https://www.kosmetikaeva.eu/esencialni-oleje/essens-esencialni-olej-hrebicek-10-ml/) (ESOIL11)
-- [Essens Tužka na obočí 1,2 g barva: 01 Blonde](https://www.kosmetikaeva.eu/oci/essens-tuzka-na-oboci-1-2-g/?variantId=51400) (EYEBR01)
-- [Essens Tekutý lesk na rty 02 Bronze 6 ml](https://www.kosmetikaeva.eu/rty/essens-tekuty-lesk-na-rty-02-bronze-6-ml/) (GLOSS02)
-- [Essens Tekutý lesk na rty 06 Candy Rose 6 ml](https://www.kosmetikaeva.eu/rty/essens-tekuty-lesk-na-rty-06-candy-rose-6-ml/) (GLOSS06)
-- [Essens Krém na ruce limitovaná vánoční edice 30 ml](https://www.kosmetikaeva.eu/ruce-a-nohy-2/essens-krem-na-ruce-limitovana-vanocni-edice-30-ml/) (HC03)
-- [Essens Vitamin C - doplněk stravy 60 tablet](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/essens-vitamin-c-doplnek-stravy-60-tablet/) (HOP31)
-- [Essens m038 parfém pánský 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfem-m038-50-ml/) (M03850)
-- [Essens Sprchový gel pro muže m041 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-pro-muze-m041-150-ml/) (M041G)
-- [Essens Sprchový gel m045 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-m045-150-ml/) (M045GX)
-- [Essens Pleťové sérum s bakuchiolem limitovaná edice 30 ml](https://www.kosmetikaeva.eu/oblicej-3/essens-pletove-serum-s-bakuchiolem-limitovana-edice-30-ml/) (MHE19)
-- [Eurona C CERNY HERBALIST Perlivý černý ledový čaj Černý rybíz & verbena 330 ml](https://www.kosmetikaeva.eu/kava-a-caj/eurona-c-cerny-herbalist-perlivy-cerny-ledovy-caj-cerny-rybiz-verbena-330-ml/) (PB7004)
-- [Eurona CC CERNY CAFÉ Ledová káva s kokosovým nápojem 330 ml](https://www.kosmetikaeva.eu/kava/eurona-cc-cerny-cafe-ledova-kava-s-kokosovym-napojem-330-ml/) (PB7006)
-- [Essens Sada pro péči o vousy](https://www.kosmetikaeva.eu/pro-muze/essens-sada-pro-peci-o-vousy/) (SBEARD)
-- [Essens Divine Green parfémová sada unisex](https://www.kosmetikaeva.eu/unisex-parfemy/essens-parfemovany-set-divine-green/) (SETLUX01)
-- [Essens m041 parfém pánský 50 ml + sprchový gel 150 ml dárková sada](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfemovany-set-m041/) (SETM041)
-- [Essens m045 parfémová sada pánská](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfemovany-set-m045/) (SETM045)
-- [Essens w111 parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfemovany-set-w111/) (SETW111T)
-- [Essens w142 parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfemovany-set-w142/) (SETW142T)
-- [Essens w171 parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfemovany-set-w171/) (SETW171T)
-- [Essens w187 parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfemovany-set-w187/) (SETW187)
-- [Essens Second Skin podkladová báze pod oční stíny 11 ml](https://www.kosmetikaeva.eu/oci/essens-second-skin-podkladova-baze-pod-ocni-stiny-11-ml/) (SSEPRIM01)
-- [Essens Oční stíny v tužce 1,15 g barva: 01 Midnight Blue](https://www.kosmetikaeva.eu/oci/essens-ocni-stiny-v-tuzce-1-15-g/?variantId=51385) (SSEYE01)
-- [Essens Second Skin make-up 35 ml barva: 06](https://www.kosmetikaeva.eu/oblicej-2/essens-second-skin-make-up-35-ml/?variantId=51439) (SSFND06)
-- [Essens Second Skin make-up 35 ml barva: 07](https://www.kosmetikaeva.eu/oblicej-2/essens-second-skin-make-up-35-ml/?variantId=51442) (SSFND07)
-- [Essens Second Skin make-up 35 ml barva: 08](https://www.kosmetikaeva.eu/oblicej-2/essens-second-skin-make-up-35-ml/?variantId=51445) (SSFND08)
-- [Essens w110 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w110-50-ml/) (W11050)
-- [Essens Sprchový gel w111 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-w111-150-ml/) (W111GX)
-- [Essens w124 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w124-50-ml/) (W12450)
-- [Essens w134 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w134-50-ml/) (W13450)
-- [Essens Sprchový gel w142 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-w142-150-ml/) (W142GX)
-- [Essens Sprchový gel w187 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-w187-150-ml/) (W187GX)
-- [Essens w200 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w200-50-ml/) (W20050X)
-- [Essens w201 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w201-50-ml/) (W20150X)
-- [Essens Boudoir Second Skin parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-parfem-essens-boudoir-second-skin-50-ml/) (WBOUD01)
-- [Essens Body Mist Rio Pistachio 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-rio-pistachio-95-ml/) (WLMT11M)
-- [Essens Body Mist Dragon Kiss 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-dragon-kiss-95-ml/) (WLMT12M)
-- [Essens Body Mist Morning Mimosa 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-morning-mimosa-95-ml/) (WLMT13M)
 
 ## Nové u dodavatele (11)
 
