@@ -1,10 +1,10 @@
 {
-"cas": "2026-12-04T11:22+01:00",
+"cas": "2026-12-05T05:31+01:00",
 "fyzicky": {
 "1274": 2,
 "1275": 1,
 "1281": 1,
-"30734-1": 5,
+"30734-1": 4,
 "3467": 1,
 "3471": 1,
 "3475": 1,
@@ -899,9 +899,9 @@
 "url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20671-101": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": "https://www.lr-czech.com/krasa"
+"dop": 529.0,
+"skladem": true,
+"url_dodavatel": "https://www.lr-czech.com/aloe-vera-care"
 },
 "20672-101": {
 "dop": 215.0,
@@ -1165,12 +1165,12 @@
 },
 "28100-201": {
 "dop": 725.0,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/denni-nocni-ocni"
 },
 "28101-1": {
 "dop": null,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/denni-nocni-ocni"
 },
 "28172-01": {
@@ -1655,7 +1655,7 @@
 },
 "30717-1": {
 "dop": null,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/parfemy"
 },
 "30730-1": {
@@ -3119,8 +3119,8 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81245 - 19": {
-"dop": null,
-"skladem": false,
+"dop": 1195.0,
+"skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81246 - 19": {
@@ -3129,8 +3129,8 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81247 - 19": {
-"dop": null,
-"skladem": false,
+"dop": 1195.0,
+"skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81250-19": {
@@ -4750,7 +4750,7 @@
 },
 "M044G": {
 "dop": 210.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-m044-d341659/"
 },
 "M04550": {
@@ -5234,8 +5234,8 @@
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7003/zen-natural-drink-for-rest-calm-330-ml"
 },
 "PB7004": {
-"dop": 149.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7004/sparkling-iced-black-tea-black-currant-verbena-330-ml"
 },
 "PB7005": {
@@ -5244,8 +5244,8 @@
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7005/sparkling-iced-green-tea-pomelo-mint-330-ml"
 },
 "PB7006": {
-"dop": 149.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7006/coconut-iced-coffee-vegan-edition-330-ml"
 },
 "PB7007": {
@@ -5454,8 +5454,8 @@
 "url_dodavatel": "https://www.essens.cz/pansky-parfemovany-set-m028-d411002/"
 },
 "SETM041": {
-"dop": 870.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": ""
 },
 "SETM042": {

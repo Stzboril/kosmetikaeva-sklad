@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 04.12.2026 v 11:22.
+Kontrola u dodavatelů proběhla 05.12.2026 v 05:31.
 
 - **Eurona:** zkontrolováno 578 viditelných produktů
 - **Essens:** zkontrolováno 418 viditelných produktů
@@ -6,40 +6,25 @@ Kontrola u dodavatelů proběhla 04.12.2026 v 11:22.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (25 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (11 produktů)
 
-- ✅ zase skladem → 20 ks: [Eurona AIWYSNOW Parfémová sašetka 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-aiwysnow-parfemova-sasetka-125-ml/) (1217)
-- ✅ zase skladem → 20 ks: [Eurona Améthis Aviváž s kondicionérem 1000 ml](https://www.kosmetikaeva.eu/avivaze-s-kondicionerem/eurona-amethis-avivaz-s-kondicionerem-1000-ml/) (1249)
-- ✅ zase skladem → 20 ks: [Eurona The Garden of Dreams Aviváž s kondicionérem 1000 ml](https://www.kosmetikaeva.eu/avivaze-s-kondicionerem/eurona-the-garden-of-dreams-avivaz-s-kondicionerem-1000-ml/) (1261)
-- ✅ zase skladem → 20 ks: [LR Aloe Vera Aloe Vera Sprej První Pomoci 400 ml](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-spray--prvni-pomoci--500-ml-2/) (20600-110)
-- ✅ zase skladem → 20 ks: [LR Aloe Vera Vitalizační sprchový gel 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/lr-aloe-vera-sprchovy-gel-250-ml/) (20630-301)
-- ✅ zase skladem → 20 ks: [Eurona AIWYSNOW Prostředek na ruční mytí nádobí s aloe vera 1000 ml](https://www.kosmetikaeva.eu/rucni-myti/eurona-aiwysnow-prostredek-na-rucni-myti-nadobi-s-aloe-vera-1000-ml/) (2068)
-- ✅ zase skladem → 20 ks: [LR ZEITGARD Signature Paletka očních stínů 6,5 g](https://www.kosmetikaeva.eu/oci/lr-zeitgard-signature-paletka-ocnich-stinu-6-5-g/) (29028-1)
-- ✅ zase skladem → 20 ks: [LR ZEITGARD Signature Gel na obočí Light 3,5 ml](https://www.kosmetikaeva.eu/oci/lr-zeitgard-signature-gel-na-oboci-light-3-5-ml/) (29030-1)
-- ✅ zase skladem → 20 ks: [LR ZEITGARD Signature Gel na obočí Medium 3,5 ml](https://www.kosmetikaeva.eu/oci/lr-zeitgard-signature-gel-na-oboci-medium-3-5-ml/) (29030-2)
-- ✅ zase skladem → 20 ks: [LR ZEITGARD Signature Kompletní série Skin Tone 1](https://www.kosmetikaeva.eu/oblicej-2/lr-zeitgard-signature-kompletni-serie-skin-tone-1/) (29069-99)
-- ✅ zase skladem → 20 ks: [Eurona Šampon na koberce - strojní, 1000 ml](https://www.kosmetikaeva.eu/koberce-a-vysavace/eurona-sampon-na-koberce-strojni--1000-ml/) (3002)
-- ✅ zase skladem → 20 ks: [Eurona Gel na rez a vodní kámen, 500 ml](https://www.kosmetikaeva.eu/specialni-cistici-prostredky/eurona-gel-na-rez-a-vodni-kamen--500-ml/) (3009)
-- ✅ zase skladem → 20 ks: [LR Feel Savage parfémovaná voda dámská Objem: 50 ml](https://www.kosmetikaeva.eu/parfemy/lr-feel-savage-edp-pro-zeny/?variantId=54354) (30704-1)
-- ✅ zase skladem → 20 ks: [LR Stay Calm parfémovaná voda dámská Objem: 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/stay-calm-edp-pro-zeny/?variantId=54381) (30705-1)
-- ✅ zase skladem → 20 ks: [LR Into Jungle parfémovaná voda pánská Objem: 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/lr-into-jungle-edp-pro-muze/?variantId=54435) (30711-1)
-- ✅ zase skladem → 20 ks: [Prostředek na čištění toalet Eurona Ledová tříšť, Float Ice 750 ml](https://www.kosmetikaeva.eu/wc--toalety--odpady/eurona-prostredek-na-cisteni-toalet-ledova-trist-750-ml/) (3416)
-- ✅ zase skladem → 20 ks: [Eurona Delicate Condition - Jemný přírodní sprchový gel pro ženy 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-delicate-condition-jemny-prirodni-sprchovy-gel-pro-zeny--250-ml/) (6062)
-- ✅ zase skladem → 20 ks: [LR Pro Balance Tablety 360 tablet](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-probalance-360-tablet/) (80102-499)
-- ✅ zase skladem → 20 ks: [LR LIFETAKT Active Freedom kapsle série 3 x 60 kapslí](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-freedom-plus-kapsle-serie-3-x-60-kapsli/) (80192-499)
-- ✅ zase skladem → 20 ks: [LR LIFETAKT Colostrum Kapsle 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-compact-60-kapsli-3/) (80360-499)
-- ✅ zase skladem → 20 ks: [LR LIFETAKT Colostrum Liquid Série 2 x 125 ml](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-direct-2-x-125-ml/) (80363-599)
-- ✅ zase skladem → 20 ks: [LR LIFETAKT Colostrum Kapsle Série 3 x 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-compact-serie-3-x-60-kapsli/) (80389-101)
-- ✅ zase skladem → 20 ks: [Eurona Iconic Stars Luxusní kolekce aroma parfémů 6 × 5 ml](https://www.kosmetikaeva.eu/esencialni-oleje/eurona-iconic-stars-luxusni-kolekce-aroma-parfemu-6-x-5-ml/) (CA0163)
-- ✅ zase skladem → 20 ks: [Eurona BOHEMIAN MEDBAR Meruňkové pohlazení 240 g](https://www.kosmetikaeva.eu/med/eurona-bohemian-medbar-merunkove-pohlazeni-240-g/) (PB2015)
-- ❌ Nedostupné → 0 ks: [Essens Passenger Princess parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-passenger-princess-50-ml/) (W91450X)
+- ✅ zase skladem → 20 ks: [LR Aloe Vera Rozjasňující Pleťová Voda 200 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-rozjasnujici-pletova-voda-200-ml/) (20671-101)
+- ✅ zase skladem → 20 ks: [LR ZEITGARD PowerLIFT Pleťový krém 30 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-powerlift-pletovy-krem-30-ml/) (28100-201)
+- ✅ zase skladem → 20 ks: [LR ZEITGARD PowerLIFT Série 2 × 30 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-powerlift-serie-2x30-ml/) (28101-1)
+- ✅ zase skladem → 20 ks: [LR Get Addicted parfémovaná voda pánská Objem: 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/lr-get-addicted-edp-pro-muze/?variantId=54417) (30717-1)
+- ✅ zase skladem → 20 ks: [LR Figu Active Polévka Spicy Curry 488 g](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-figu-active-polevka-spicy-curry/) (81245 - 19)
+- ✅ zase skladem → 20 ks: [LR Figu Active Lupínky Crusty Raspberry 420 g](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-figu-active-lupinky-crusty-raspberry-420-g/) (81247 - 19)
+- ✅ zase skladem → 20 ks: [Essens Silver Orange luxusní parfém unisex 50 ml](https://www.kosmetikaeva.eu/unisex-parfemy/essens-parfem-niche-silver-orange-100-ml-unisex/) (LUX02)
+- ❌ Nedostupné → 0 ks: [Essens Sprchový gel pro muže m044 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-pro-muze-m044-150-ml/) (M044G)
+- ❌ dodavatel ho nenašel → 0 ks: [Eurona C CERNY HERBALIST Perlivý černý ledový čaj Černý rybíz & verbena 330 ml](https://www.kosmetikaeva.eu/kava-a-caj/eurona-c-cerny-herbalist-perlivy-cerny-ledovy-caj-cerny-rybiz-verbena-330-ml/) (PB7004)
+- ❌ dodavatel ho nenašel → 0 ks: [Eurona CC CERNY CAFÉ Ledová káva s kokosovým nápojem 330 ml](https://www.kosmetikaeva.eu/kava/eurona-cc-cerny-cafe-ledova-kava-s-kokosovym-napojem-330-ml/) (PB7006)
+- ❌ dodavatel ho nenašel → 0 ks: [Essens m041 parfém pánský 50 ml + sprchový gel 150 ml dárková sada](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfemovany-set-m041/) (SETM041)
 
 ## Fyzický sklad
 
 Prodané kusy odečtené ze stránky Fyzický sklad (podle skladu na e-shopu):
 
-- LR Aloe Vera Aloe Vera Sprej První Pomoci 400 ml (20600-110): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
-- LR LIFETAKT Colostrum Kapsle 60 kapslí (80360-499): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
+- LR Into Jungle Pečující set – EdP 50 ml + šampon + roll-on parfém (30734-1): doma 5 → 4 ks
 
 ## Ceny ke schválení
 
@@ -68,7 +53,6 @@ Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10. 2026): co výrobce už na webu nemá, na e-shopu nebude – po ověření u výrobce (vyhledávání na jeho webu) produkt skrýt. Vyprodané zboží, které výrobce na webu má, zůstává viditelné se skladem 0.
 
 - [Eurona Parfémová sašetka Thought Magic 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-parfemova-sasetka-thought-magic-125-ml/) (1278)
-- [LR Aloe Vera Rozjasňující Pleťová Voda 200 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-rozjasnujici-pletova-voda-200-ml/) (20671-101)
 - [LR Aloe Vera Ochranný krém s propolisem Série 2 ks](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-ochranny-krem-s-propolisem-serie-2-ks/) (20729-1)
 - [LR Aloe Vera Ochranný deo roll-on 2 ks](https://www.kosmetikaeva.eu/telo-2/lr-aloe-vera-ochranny-deo-roll-on-2-ks/) (20757-1)
 - [LR L-Recapin Tonikum 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-l-recapin-tonikum-200-ml/) (27001)
@@ -78,9 +62,7 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [LR LIFETAKT Reishi Plus Kapsle Série 2 ks](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-reishi-plus-kapsle-serie-2-ks/) (80155-99)
 - [LR Lifetakt Woman Phyto 3 x 90 kapslí](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-woman-phyto-kapsle-serie-3-ks/) (80352-499)
 - [LR LIFETAKT Cistus Incanus Kapsle Série 2 × 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-cistus-incanus-kapsle-serie-2-60-kapsli/) (80528-199)
-- [LR Figu Active Polévka Spicy Curry 488 g](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-figu-active-polevka-spicy-curry/) (81245 - 19)
 - [LR Figu Active Polévka Yummy Veggie 488 g](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-figu-active-polevka-yummy-veggie-488-g/) (81246 - 19)
-- [LR Figu Active Lupínky Crusty Raspberry 420 g](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-figu-active-lupinky-crusty-raspberry-420-g/) (81247 - 19)
 - [LR FIGUACTIVE Polévka Sweet Potato (batátová) 488 g](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-figuactive-polevka-sweet-potato--batatova--488-g/) (81251-19)
 - [LR LIFETAKT Cistus Incanus Winter Cure Set (5 × kapsle + Drinking Gel Immune Plus)](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-cistus-incanus-winter-cure-set-5-kapsle-drinking-gel-immune-plus/) (97386-99)
 - [Essens Tekutá matná rtěnka 6 ml barva: 03](https://www.kosmetikaeva.eu/rty/essens-tekuta-matna-rtenka-6-ml/?variantId=51484) (ADML03)
@@ -105,8 +87,11 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Sprchový gel pro muže m041 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-pro-muze-m041-150-ml/) (M041G)
 - [Essens Sprchový gel m045 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-m045-150-ml/) (M045GX)
 - [Essens Pleťové sérum s bakuchiolem limitovaná edice 30 ml](https://www.kosmetikaeva.eu/oblicej-3/essens-pletove-serum-s-bakuchiolem-limitovana-edice-30-ml/) (MHE19)
+- [Eurona C CERNY HERBALIST Perlivý černý ledový čaj Černý rybíz & verbena 330 ml](https://www.kosmetikaeva.eu/kava-a-caj/eurona-c-cerny-herbalist-perlivy-cerny-ledovy-caj-cerny-rybiz-verbena-330-ml/) (PB7004)
+- [Eurona CC CERNY CAFÉ Ledová káva s kokosovým nápojem 330 ml](https://www.kosmetikaeva.eu/kava/eurona-cc-cerny-cafe-ledova-kava-s-kokosovym-napojem-330-ml/) (PB7006)
 - [Essens Sada pro péči o vousy](https://www.kosmetikaeva.eu/pro-muze/essens-sada-pro-peci-o-vousy/) (SBEARD)
 - [Essens Divine Green parfémová sada unisex](https://www.kosmetikaeva.eu/unisex-parfemy/essens-parfemovany-set-divine-green/) (SETLUX01)
+- [Essens m041 parfém pánský 50 ml + sprchový gel 150 ml dárková sada](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfemovany-set-m041/) (SETM041)
 - [Essens m045 parfémová sada pánská](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfemovany-set-m045/) (SETM045)
 - [Essens w111 parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfemovany-set-w111/) (SETW111T)
 - [Essens w142 parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfemovany-set-w142/) (SETW142T)
@@ -130,12 +115,15 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Body Mist Dragon Kiss 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-dragon-kiss-95-ml/) (WLMT12M)
 - [Essens Body Mist Morning Mimosa 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-morning-mimosa-95-ml/) (WLMT13M)
 
-## Nové u dodavatele (8)
+## Nové u dodavatele (11)
 
 Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu nejsou. Navržená cena = doporučená − 8 % podle pravidla.
 
 | Výrobce | Produkt | Kód | Skladem | Doporučená | Navržená | Od |
 |---|---|---|:-:|--:|--:|--:|
+| Eurona | [Černý rybíz & verbena + Pomelo & máta](https://www.euronabycerny.com/p/69470/set-pb7004pb7005) | 69470 | ✅ | 238 Kč | 219 Kč | 05.12. |
+| Eurona | [Černý rybíz & verbena + Ledová káva s kokosovým nápojem](https://www.euronabycerny.com/p/69469/set-pb7004pb7006) | 69469 | ✅ | 238 Kč | 219 Kč | 05.12. |
+| Eurona | [2 x Perlivý černý ledový čaj – Černý rybíz & verbena](https://www.euronabycerny.com/p/69468/set-pb7004pb7004) | 69468 | ✅ | 238 Kč | 219 Kč | 05.12. |
 | Essens | Ovocné máslo na rty 03 Orange | FRULIP03 | ✅ | 320 Kč | 299 Kč | 04.12. |
 | LR | [LR LIFETAKT Colostrum Liquid Série 6 ks](https://www.lr-czech.com/zdravi) | 96567-99 | ✅ | – | – | 01.12. |
 | LR | [LR Lifetakt 5in1 Volitelná Série](https://www.lr-czech.com/parfemy) | 81141 | ✅ | – | – | 01.12. |
@@ -145,4 +133,4 @@ Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu ne
 | Essens | Vanilla Melt Peptide Lip Treatment | LIPT02 | ✅ | 250 Kč | 239 Kč | 24.11. |
 | Essens | Vitamin C – doplněk stravy | VIT31 | ✅ | 400 Kč | 369 Kč | 23.11. |
 
-Celkem dodavatelé nabízejí 32 produktů, které na e-shopu nejsou (Eurona 10, Essens 16, LR 6) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
+Celkem dodavatelé nabízejí 35 produktů, které na e-shopu nejsou (Eurona 13, Essens 16, LR 6) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
