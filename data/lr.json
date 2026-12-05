@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-04T06:55+02:00",
+"cas": "2026-12-05T06:30+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -220,6 +220,12 @@
 "20670-301": {
 "cena": 529.0,
 "nazev": "Aloe Vera Harmonizující čisticí mléko",
+"skladem": true,
+"url": "https://www.lr-czech.com/aloe-vera-care"
+},
+"20671-301": {
+"cena": 529.0,
+"nazev": "Aloe Vera Rozjasňující pleťová voda",
 "skladem": true,
 "url": "https://www.lr-czech.com/aloe-vera-care"
 },
@@ -568,7 +574,7 @@
 "28100-201": {
 "cena": 725.0,
 "nazev": "LR ZEITGARD PowerLIFT",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/denni-nocni-ocni"
 },
 "28101-1": {
@@ -580,7 +586,7 @@
 },
 "cena": null,
 "nazev": "LR ZEITGARD PowerLIFT Série 2 ks",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/denni-nocni-ocni"
 },
 "28172": {
@@ -1084,7 +1090,7 @@
 },
 "cena": null,
 "nazev": "Get Addicted EdP + Dárková taška malá",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/parfemy"
 },
 "30720": {
@@ -1612,6 +1618,18 @@
 "81243-19": {
 "cena": 1195.0,
 "nazev": "LR FIGUACTIVE Koktejl Smooth Cocoa (Kakao)",
+"skladem": true,
+"url": "https://www.lr-czech.com/zdravi"
+},
+"81245-19": {
+"cena": 1195.0,
+"nazev": "LR FIGUACTIVE Polévka Spicy Curry (Kari)",
+"skladem": true,
+"url": "https://www.lr-czech.com/zdravi"
+},
+"81247-119": {
+"cena": 1195.0,
+"nazev": "LR FIGUACTIVE Lupínky Crusty Raspberry (Malina)",
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
 },
