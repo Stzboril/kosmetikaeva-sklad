@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-06T14:25+01:00",
+"cas": "2026-12-07T05:31+01:00",
 "fyzicky": {
 "1274": 2,
 "1275": 1,
@@ -10,7 +10,9 @@
 "3475": 1,
 "5018": 1,
 "80361-499": 1,
-"80364-101": 1
+"80364-101": 1,
+"LUX03": 1,
+"LUX04": 3
 },
 "produkty": {
 "1001": {
@@ -413,6 +415,16 @@
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/1262/aroma-sachet-the-garden-of-dreams-125-ml"
 },
+"1264": {
+"dop": null,
+"skladem": false,
+"url_dodavatel": ""
+},
+"1265": {
+"dop": null,
+"skladem": false,
+"url_dodavatel": ""
+},
 "1268": {
 "dop": null,
 "skladem": false,
@@ -768,6 +780,11 @@
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/2045/2in1-dishcare-with-aloe-vera-forest-berries-400-ml"
 },
+"20454-1": {
+"dop": null,
+"skladem": true,
+"url_dodavatel": "https://www.lr-czech.com/krasa"
+},
 "2053": {
 "dop": 299.0,
 "skladem": true,
@@ -998,6 +1015,11 @@
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/denni-nocni-ocni"
 },
+"20881-1": {
+"dop": null,
+"skladem": true,
+"url_dodavatel": "https://www.lr-czech.com/krasa"
+},
 "20886-1": {
 "dop": null,
 "skladem": true,
@@ -1082,6 +1104,11 @@
 "dop": null,
 "skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
+},
+"27004-1": {
+"dop": null,
+"skladem": true,
+"url_dodavatel": "https://www.lr-czech.com/pece-o-telo"
 },
 "27073-201": {
 "dop": 469.0,
@@ -2768,6 +2795,21 @@
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/69462/set-ca0312ca0313ca0314ca03154458"
 },
+"69468": {
+"dop": 238.0,
+"skladem": true,
+"url_dodavatel": "https://www.euronabycerny.com/p/69468/set-pb7004pb7004"
+},
+"69469": {
+"dop": 238.0,
+"skladem": true,
+"url_dodavatel": "https://www.euronabycerny.com/p/69469/set-pb7004pb7006"
+},
+"69470": {
+"dop": 238.0,
+"skladem": true,
+"url_dodavatel": "https://www.euronabycerny.com/p/69470/set-pb7004pb7005"
+},
 "7001": {
 "dop": 329.0,
 "skladem": true,
@@ -4313,6 +4355,11 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/krem-na-nohy-d129876/"
 },
+"FRULIP03": {
+"dop": 320.0,
+"skladem": true,
+"url_dodavatel": ""
+},
 "G10150": {
 "dop": 450.0,
 "skladem": true,
@@ -4552,6 +4599,11 @@
 "dop": 390.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/konturovaci-tuzka-na-rty-06-wine-d219529/"
+},
+"LIPT02": {
+"dop": 250.0,
+"skladem": true,
+"url_dodavatel": ""
 },
 "LUX01": {
 "dop": 1035.0,
@@ -5549,8 +5601,8 @@
 "url_dodavatel": "https://www.essens.cz/damsky-parfemovany-set-w188-d363316/"
 },
 "SETW190": {
-"dop": 870.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": ""
 },
 "SETW193": {
@@ -5657,6 +5709,11 @@
 "dop": 390.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/vitassens-vitamin-d-elite-doplnek-stravy-d477814/"
+},
+"VIT31": {
+"dop": 400.0,
+"skladem": true,
+"url_dodavatel": ""
 },
 "W10250": {
 "dop": 600.0,
@@ -5950,7 +6007,7 @@
 },
 "W190GX": {
 "dop": 210.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-w190-d326943/"
 },
 "W191GX": {

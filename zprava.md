@@ -1,32 +1,18 @@
-Kontrola u dodavatelů proběhla 06.12.2026 v 14:25.
+Kontrola u dodavatelů proběhla 07.12.2026 v 05:31.
 
-- **Eurona:** zkontrolováno 578 viditelných produktů
-- **Essens:** zkontrolováno 418 viditelných produktů
-- **LR:** zkontrolováno 254 viditelných produktů
+- **Eurona:** zkontrolováno 583 viditelných produktů
+- **Essens:** zkontrolováno 421 viditelných produktů
+- **LR:** zkontrolováno 257 viditelných produktů
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (13 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (5 produktů)
 
-- ✅ zase skladem → 20 ks: [Essens w102 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w102-50-ml/) (W10250)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona The Garden of Dreams Parfém na praní 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-the-garden-of-dreams-parfem-na-prani-250-ml/) (1268)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona Tekutý prací prostředek 2 v 1 Angel Rose 100 ml](https://www.kosmetikaeva.eu/univerzalni-praci-prostredky/eurona-tekuty-praci-prostredek-2-v-1-angel-rose-100-ml/) (3489)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona Tekuté mýdlo s aloe vera Angel Rose 100 ml](https://www.kosmetikaeva.eu/tekuta-mydla-2/eurona-tekute-mydlo-s-aloe-vera-angel-rose-100-ml/) (3490)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona Pohotovostní žehlička s vůní Angel Rose 100 ml](https://www.kosmetikaeva.eu/specialni-praci-prostredky/eurona-pohotovostni-zehlicka-s-vuni-angel-rose-100-ml/) (3491)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona Pohotovostní gel pro rychlou dezinfekci Angel Rose 50 ml](https://www.kosmetikaeva.eu/dezinfekce/eurona-pohotovostni-gel-pro-rychlou-dezinfekci-angel-rose-50-ml/) (3492)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona Relaxační pěna do koupele Love Story 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-relaxacni-pena-do-koupele-love-story-250-ml/) (CC6835)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona Hedvábný sprchový gel Love Story 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-hedvabny-sprchovy-gel-love-story-250-ml/) (CC6836)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona Tělová mlha NEONY GO! Aqua Blue 150 ml](https://www.kosmetikaeva.eu/damske-parfemy/eurona-telova-mlha-neony-go--aqua-blue-150-ml/) (CC6848)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona Tělová mlha NEONY GO! Energy Green 150 ml](https://www.kosmetikaeva.eu/damske-parfemy/eurona-telova-mlha-neony-go--energy-green-150-ml/) (CC6851)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona Sprchový gel NEONY GO! Juicy Pink 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-sprchovy-gel-neony-go--juicy-pink-250-ml/) (CC6853)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona Tělová mlha NEONY GO! Juicy Pink 150 ml](https://www.kosmetikaeva.eu/damske-parfemy/eurona-telova-mlha-neony-go--juicy-pink-150-ml/) (CC6854)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona Neony Go! Juicy Pink aroma roll-on olejový parfém unisex 10 ml](https://www.kosmetikaeva.eu/unisex-parfemy/eurona-aroma-roll-on-olejovy-parfem-neony-go--juicy-pink-10-ml/) (CC6855)
-
-## Fyzický sklad
-
-Prodané kusy odečtené ze stránky Fyzický sklad (podle skladu na e-shopu):
-
-- LR Into Jungle Pečující set – EdP 50 ml + šampon + roll-on parfém (30734-1): doma 4 → 3 ks
+- ✅ zase skladem → 20 ks: [Eurona AIWYSNOW Tekuté mýdlo s Aloe vera 400 ml](https://www.kosmetikaeva.eu/tekuta-mydla-2/eurona-aiwysnow-tekute-mydlo-s-aloe-vera/) (3347)
+- ❌ dodavatel ho nenašel → 0 ks: [Eurona ADINÉ Parfém na praní 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-adine-parfem-na-prani-250-ml/) (1264)
+- ❌ dodavatel ho nenašel → 0 ks: [Eurona Black Pearl Parfém na praní 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-black-pearl-parfem-na-prani-250-ml/) (1265)
+- ❌ dodavatel ho nenašel → 0 ks: [Essens w190 parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfemovany-set-w190/) (SETW190)
+- ❌ Nedostupné → 0 ks: [Essens Sprchový gel w190 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-w190-150-ml/) (W190GX)
 
 ## Ceny ke schválení
 
@@ -53,7 +39,7 @@ Soubor k importu: [ceny.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 
 ## Akce podle LR
 
-Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (11 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
+Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (14 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
 
 | Produkt | Kód | Běžná | Akční | Akce LR | Platnost |
 |---|---|--:|--:|--:|---|
@@ -61,18 +47,23 @@ Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 | [LR Aloe Vera Gel pro precizní oholení 150 ml](https://www.kosmetikaeva.eu/pro-muze/lr-aloe-vera-gel-pro-precizni-oholeni-150-ml/) | 20446-1 | 449 Kč | **380 Kč** | 380 Kč (Akce 01.-07. 12. 2026) | 01.12.–07.12. |
 | [LR Aloe Vera Hydratační Tělový balzám 200 ml](https://www.kosmetikaeva.eu/telo-2/lr-av-telovy-balzam-200-ml/) | 20639-102 | 579 Kč | **499 Kč** | 499 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR Aloe Vera Jemný Krém 100 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-jemny-pletovy-krem-100-ml/) | 20631-1 | 429 Kč | **365 Kč** | 365 Kč (Měsíční akce) | 01.12.–31.12. |
+| [LR Aloe Vera Men Care Set – Antistresový krém 100 ml + 4v1 Šampon 250 ml](https://www.kosmetikaeva.eu/pro-muze/lr-aloe-vera-men-care-set/) | 20454-1 | 1009 Kč | **815 Kč** | 815 Kč (Akce 01.-07. 12. 2026) | 01.12.–07.12. |
 | [LR Aloe Vera Nutri-Repair Vlasová Maska 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-aloe-vera-nutri-repair-vlasova-maska-200-ml/) | 20730-1 | 579 Kč | **525 Kč** | 525 Kč (Akce 01.-07. 12. 2026) | 01.12.–07.12. |
+| [LR Aloe Vera Nutri-Repair Vlasová Série – Šampon 200 ml + Kondicionér 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-aloe-vera-nutri-repair-vlasova-serie/) | 20881-1 | 859 Kč | **695 Kč** | 695 Kč (Akce 01.-07. 12. 2026) | 01.12.–07.12. |
 | [LR Aloe Vera Nutri-Repair Závěrečná Kúra 150 ml](https://www.kosmetikaeva.eu/vlasy/lr-aloe-vera-nutri-repair-zaverecna-kura-150-ml/) | 20647-1 | 469 Kč | **419 Kč** | 419 Kč (Akce 01.-07. 12. 2026) | 01.12.–07.12. |
 | [LR Aloe Vera Regenerační Noční Krém 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-regeneracni-nocni-krem-50-ml/) | 20675-301 | 809 Kč | **649 Kč** | 649 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR Aloe Vera Zjemňující oční krém 15 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-zjemnujici-ocni-krem-15-ml/) | 20677-401 | 779 Kč | **629 Kč** | 629 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR Aloe Vera Zklidňující pěna na holení 200 ml](https://www.kosmetikaeva.eu/pro-muze/lr-av-pena-na-holeni-200-ml/) | 20420-101 | 399 Kč | **340 Kč** | 340 Kč (Akce 01.-07. 12. 2026) | 01.12.–07.12. |
+| [LR L-Recapin Série – Tonikum 200 ml + Šampon 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-l-recapin-serie-tonikum-sampon/) | 27004-1 | 2249 Kč | **1705 Kč** | 1705 Kč (Akce 01.-07. 12. 2026) | 01.12.–07.12. |
 | [LR LIFETAKT 5in1 Beauty Elixir 30 × 25 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-5in1-beauty-elixir-30--25-ml/) | 81140-98 | 3989 Kč | **3675 Kč** | 3675 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-serie-5--500-ml/) | 80945-19 | 2729 Kč | **2665 Kč** | 2665 Kč (Měsíční akce) | 01.12.–31.12. |
 
-## Dodavatel produkt nenašel (83)
+## Dodavatel produkt nenašel (86)
 
 Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10. 2026): co výrobce už na webu nemá, na e-shopu nebude – po ověření u výrobce (vyhledávání na jeho webu) produkt skrýt. Vyprodané zboží, které výrobce na webu má, zůstává viditelné se skladem 0.
 
+- [Eurona ADINÉ Parfém na praní 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-adine-parfem-na-prani-250-ml/) (1264)
+- [Eurona Black Pearl Parfém na praní 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-black-pearl-parfem-na-prani-250-ml/) (1265)
 - [Eurona The Garden of Dreams Parfém na praní 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-the-garden-of-dreams-parfem-na-prani-250-ml/) (1268)
 - [Eurona Parfémová sašetka Thought Magic 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-parfemova-sasetka-thought-magic-125-ml/) (1278)
 - [LR Aloe Vera Ochranný krém s propolisem Série 2 ks](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-ochranny-krem-s-propolisem-serie-2-ks/) (20729-1)
@@ -138,6 +129,7 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens w142 parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfemovany-set-w142/) (SETW142T)
 - [Essens w171 parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfemovany-set-w171/) (SETW171T)
 - [Essens w187 parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfemovany-set-w187/) (SETW187)
+- [Essens w190 parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfemovany-set-w190/) (SETW190)
 - [Essens Second Skin podkladová báze pod oční stíny 11 ml](https://www.kosmetikaeva.eu/oci/essens-second-skin-podkladova-baze-pod-ocni-stiny-11-ml/) (SSEPRIM01)
 - [Essens Oční stíny v tužce 1,15 g barva: 01 Midnight Blue](https://www.kosmetikaeva.eu/oci/essens-ocni-stiny-v-tuzce-1-15-g/?variantId=51385) (SSEYE01)
 - [Essens Second Skin make-up 35 ml barva: 06](https://www.kosmetikaeva.eu/oblicej-2/essens-second-skin-make-up-35-ml/?variantId=51439) (SSFND06)
@@ -157,22 +149,13 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Body Mist Dragon Kiss 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-dragon-kiss-95-ml/) (WLMT12M)
 - [Essens Body Mist Morning Mimosa 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-morning-mimosa-95-ml/) (WLMT13M)
 
-## Nové u dodavatele (11)
+## Nové u dodavatele (2)
 
 Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu nejsou. Navržená cena = doporučená − 8 % podle pravidla.
 
 | Výrobce | Produkt | Kód | Skladem | Doporučená | Navržená | Od |
 |---|---|---|:-:|--:|--:|--:|
-| Eurona | [Černý rybíz & verbena + Pomelo & máta](https://www.euronabycerny.com/p/69470/set-pb7004pb7005) | 69470 | ✅ | 238 Kč | 219 Kč | 05.12. |
-| Eurona | [Černý rybíz & verbena + Ledová káva s kokosovým nápojem](https://www.euronabycerny.com/p/69469/set-pb7004pb7006) | 69469 | ✅ | 238 Kč | 219 Kč | 05.12. |
-| Eurona | [2 x Perlivý černý ledový čaj – Černý rybíz & verbena](https://www.euronabycerny.com/p/69468/set-pb7004pb7004) | 69468 | ✅ | 238 Kč | 219 Kč | 05.12. |
-| Essens | Ovocné máslo na rty 03 Orange | FRULIP03 | ✅ | 320 Kč | 299 Kč | 04.12. |
 | LR | [LR LIFETAKT Colostrum Liquid Série 6 ks](https://www.lr-czech.com/zdravi) | 96567-99 | ✅ | – | – | 01.12. |
 | LR | [LR Lifetakt 5in1 Volitelná Série](https://www.lr-czech.com/parfemy) | 81141 | ✅ | – | – | 01.12. |
-| LR | [L-Recapin Série](https://www.lr-czech.com/pece-o-telo) | 27004-1 | ✅ | – | – | 01.12. |
-| LR | [Aloe Vera Nutri-Repair Vlasová Série](https://www.lr-czech.com/krasa) | 20881-1 | ✅ | – | – | 01.12. |
-| LR | [AV Men Care Set](https://www.lr-czech.com/krasa) | 20454-1 | ✅ | – | – | 01.12. |
-| Essens | Vanilla Melt Peptide Lip Treatment | LIPT02 | ✅ | 250 Kč | 239 Kč | 24.11. |
-| Essens | Vitamin C – doplněk stravy | VIT31 | ✅ | 400 Kč | 369 Kč | 23.11. |
 
-Celkem dodavatelé nabízejí 30 produktů, které na e-shopu nejsou (Eurona 8, Essens 16, LR 6) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
+Celkem dodavatelé nabízejí 21 produktů, které na e-shopu nejsou (Eurona 5, Essens 13, LR 3) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
