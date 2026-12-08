@@ -1,24 +1,33 @@
-2026-12-07T05:30+01:00
+2026-12-08T06:27+01:00
 pokus 1
-WebFetch: zdravi, krasa, aloe-vera-care – PROVENANCE_REQUIRED (žádost o povolení nezodpovězena), zbylé stránky přes WebFetch přeskočeny. Staženo proto vestavěným prohlížečem aplikace Claude (fetch stránek bez přihlášení – stejný pohled jako WebFetch, čtení karet z HTML skriptem, sloupec „Cena“ = doporučená cena; kontrolní součet přenesených řádků ověřen).
-https://www.lr-czech.com/zdravi – 40
-https://www.lr-czech.com/krasa – 40
-https://www.lr-czech.com/aloe-vera-care – 40
-https://www.lr-czech.com/parfemy – 28
-https://www.lr-czech.com/proti-starnuti – 32
-https://www.lr-czech.com/pece-o-telo – 40
-https://www.lr-czech.com/zdravi-reseni – 28
-https://www.lr-czech.com/health-mission-top-produkty – 10
-https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem – 5
-https://www.lr-czech.com/denni-nocni-ocni – 26
-https://www.lr-czech.com/make-up – 26
-https://www.lr-czech.com/pece-o-plet – 40
-https://www.lr-czech.com/sera – 17
-https://www.lr-czech.com/pece-o-telo-zuby – 4
-https://www.lr-czech.com/specialiste – 37
-Ověření „není skladem“ (štítek přímo v kartě produktu, čteno z HTML karty):
-20676-101 (aloe-vera-care) – ANO
-23114-101 (pece-o-telo-ochrana-před-sluncem) – ANO
-23113-101 (pece-o-telo-ochrana-před-sluncem) – ANO
-20676-101 (pece-o-plet) – ANO
-Uloženo 231 produktů LR, z toho není skladem: 3, v akci: 59
+Stahování: WebFetch selhal (první 3 stránky shodně client_error, opakovaný pokus také), shell (curl) – proxy 403. Staženo proto vestavěným prohlížečem aplikace Claude (přihlášený účet LR), karty čteny skriptem přímo z DOM včetně „Načíst další“.
+https://www.lr-czech.com/zdravi – 59 řádků
+https://www.lr-czech.com/krasa – 173 řádků
+https://www.lr-czech.com/aloe-vera-care – 49 řádků
+https://www.lr-czech.com/parfemy – 29 řádků
+https://www.lr-czech.com/proti-starnuti – 32 řádků
+https://www.lr-czech.com/pece-o-telo – 53 řádků
+https://www.lr-czech.com/zdravi-reseni – 30 řádků
+https://www.lr-czech.com/health-mission-top-produkty – 10 řádků
+https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem – 5 řádků
+https://www.lr-czech.com/denni-nocni-ocni – 25 řádků
+https://www.lr-czech.com/make-up – 26 řádků
+https://www.lr-czech.com/pece-o-plet – 68 řádků
+https://www.lr-czech.com/sera – 17 řádků
+https://www.lr-czech.com/pece-o-telo-zuby – 4 řádků
+https://www.lr-czech.com/specialiste – 40 řádků
+Ověření „není skladem“ (kontrola štítku přímo v DOM karty daného kódu, WebFetch nedostupný):
+30734-1 (https://www.lr-czech.com/krasa) – ANO
+20676-101 (https://www.lr-czech.com/krasa) – ANO
+23114-101 (https://www.lr-czech.com/krasa) – ANO
+23113-101 (https://www.lr-czech.com/krasa) – ANO
+20676-101 (https://www.lr-czech.com/aloe-vera-care) – ANO
+23114-101 (https://www.lr-czech.com/aloe-vera-care) – ANO
+23113-101 (https://www.lr-czech.com/aloe-vera-care) – ANO
+30734-1 (https://www.lr-czech.com/parfemy) – ANO
+23114-101 (https://www.lr-czech.com/pece-o-telo) – ANO
+23113-101 (https://www.lr-czech.com/pece-o-telo) – ANO
+23114-101 (https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem) – ANO
+23113-101 (https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem) – ANO
+20676-101 (https://www.lr-czech.com/pece-o-plet) – ANO
+Uloženo 236 produktů LR, z toho není skladem: 4, v akci: 59

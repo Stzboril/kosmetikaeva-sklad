@@ -1,17 +1,17 @@
 {
-"cas": "2026-12-07T06:30+02:00",
+"cas": "2026-12-08T07:27+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
 "nazev": "Aloe Vera Kids Care 3v1 Šampón, Kondicionér & Sprchový Gel",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20336-1": {
 "cena": 239.0,
 "nazev": "Limitované Aloe Vera Kouzelné třpytivé pěnové mýdlo",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20345-1": {
 "akce": {
@@ -26,62 +26,32 @@
 "url": "https://www.lr-czech.com/krasa"
 },
 "20420-301": {
-"akce": {
-"cena": 340.0,
-"do": "2026-12-07",
-"od": "2026-12-01",
-"stitek": "Akce 01.-07. 12. 2026"
-},
-"cena": null,
+"cena": 429.0,
 "nazev": "Aloe Vera Zklidňující pěna na holení",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20421-401": {
-"akce": {
-"cena": 340.0,
-"do": "2026-12-07",
-"od": "2026-12-01",
-"stitek": "Akce 01.-07. 12. 2026"
-},
-"cena": null,
+"cena": 429.0,
 "nazev": "Aloe Vera Balzám po holení",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20422-401": {
 "cena": 619.0,
 "nazev": "Aloe Vera Antistresový krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20436-401": {
 "cena": 469.0,
 "nazev": "Aloe Vera 4v1 Šampon na tělo, obličej, vlasy a vousy",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20446-1": {
-"akce": {
-"cena": 380.0,
-"do": "2026-12-07",
-"od": "2026-12-01",
-"stitek": "Akce 01.-07. 12. 2026"
-},
-"cena": null,
+"cena": 479.0,
 "nazev": "Aloe Vera Gel pro precizní oholení",
-"skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
-},
-"20454-1": {
-"akce": {
-"cena": 815.0,
-"do": "2026-12-07",
-"od": "2026-12-01",
-"stitek": "Akce 01.-07. 12. 2026"
-},
-"cena": null,
-"nazev": "AV Men Care Set",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
@@ -89,19 +59,25 @@
 "cena": 649.0,
 "nazev": "Aloe Vera Sprej první pomoci",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20601-301": {
-"cena": 515.0,
+"akce": {
+"cena": 460.0,
+"do": "2026-12-14",
+"od": "2026-12-08",
+"stitek": "Akce 08.-14. 12. 2026"
+},
+"cena": null,
 "nazev": "Aloe Vera Hydratační gelový koncentrát",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20602-401": {
 "cena": 639.0,
 "nazev": "Aloe Vera Ochranný krém s propolisem",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20603-301": {
 "cena": 469.0,
@@ -116,7 +92,13 @@
 "url": "https://www.lr-czech.com/krasa"
 },
 "20606-101": {
-"cena": 1169.0,
+"akce": {
+"cena": 875.0,
+"do": "2026-12-14",
+"od": "2026-12-08",
+"stitek": "Akce 08.-14. 12. 2026"
+},
+"cena": null,
 "nazev": "Aloe Vera Regenerační krém Dermaintense",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
@@ -149,7 +131,19 @@
 "cena": null,
 "nazev": "Aloe Vera Extra hustý krém na ruce",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
+},
+"20625-10": {
+"akce": {
+"cena": 1165.0,
+"do": "2026-12-14",
+"od": "2026-12-08",
+"stitek": "Akce 08.-14. 12. 2026"
+},
+"cena": null,
+"nazev": "Aloe Vera Sprej první pomoci Série 2 ks",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
 },
 "20630-301": {
 "cena": 429.0,
@@ -167,7 +161,7 @@
 "cena": null,
 "nazev": "Aloe Vera Jemný krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20633-201": {
 "cena": 559.0,
@@ -185,7 +179,7 @@
 "cena": null,
 "nazev": "Aloe Vera Hydratační tělový balzám",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20643-401": {
 "cena": 199.0,
@@ -194,58 +188,52 @@
 "url": "https://www.lr-czech.com/krasa"
 },
 "20647-101": {
-"akce": {
-"cena": 419.0,
-"do": "2026-12-07",
-"od": "2026-12-01",
-"stitek": "Akce 01.-07. 12. 2026"
-},
-"cena": null,
+"cena": 499.0,
 "nazev": "Aloe Vera Nutri-Repair Závěrečná kúra",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20648-101": {
 "cena": 429.0,
 "nazev": "Aloe Vera Nutri-Repair Šampon na vlasy",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20649-1": {
 "cena": 499.0,
 "nazev": "Aloe Vera Nutri-Repair Kondicionér na vlasy",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20670-301": {
 "cena": 529.0,
 "nazev": "Aloe Vera Harmonizující čisticí mléko",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20671-301": {
 "cena": 529.0,
 "nazev": "Aloe Vera Rozjasňující pleťová voda",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20672-301": {
 "cena": 215.0,
 "nazev": "Aloe Vera Pleťové čisticí ubrousky",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20673-401": {
 "cena": 499.0,
 "nazev": "Aloe Vera Pleťový peeling",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20674-501": {
 "cena": 869.0,
 "nazev": "Aloe Vera Multi-aktivní denní krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/denni-nocni-ocni"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20675-301": {
 "akce": {
@@ -257,13 +245,13 @@
 "cena": null,
 "nazev": "Aloe Vera Regenerační noční krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20676-101": {
 "cena": 199.0,
 "nazev": "Aloe Vera Hydratační balzám na rty",
 "skladem": false,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20677-401": {
 "akce": {
@@ -275,77 +263,89 @@
 "cena": null,
 "nazev": "Aloe Vera Zjemňující oční krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20679-301": {
 "cena": 849.0,
 "nazev": "Aloe Vera Hydratační krémový gel",
 "skladem": true,
-"url": "https://www.lr-czech.com/denni-nocni-ocni"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20689-201": {
 "cena": 679.0,
 "nazev": "Aloe Vera Hydratační pleťová maska",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20690-301": {
 "cena": 199.0,
 "nazev": "Aloe Vera Extra svěží zubní gel",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo-zuby"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20691-301": {
 "cena": 199.0,
 "nazev": "Aloe Vera Zubní pasta Sensitive",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo-zuby"
+"url": "https://www.lr-czech.com/krasa"
 },
-"20730-101": {
+"20728-1": {
 "akce": {
-"cena": 525.0,
-"do": "2026-12-07",
-"od": "2026-12-01",
-"stitek": "Akce 01.-07. 12. 2026"
+"cena": 699.0,
+"do": "2026-12-14",
+"od": "2026-12-08",
+"stitek": "Akce 08.-14. 12. 2026"
 },
 "cena": null,
+"nazev": "Aloe Vera Relaxační hřejivé mléko Série 2 ks",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
+},
+"20729-1": {
+"akce": {
+"cena": 1019.0,
+"do": "2026-12-14",
+"od": "2026-12-08",
+"stitek": "Akce 08.-14. 12. 2026"
+},
+"cena": null,
+"nazev": "Aloe Vera Ochranný krém s propolisem Série 2 ks",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
+},
+"20730-101": {
+"cena": 619.0,
 "nazev": "Aloe Vera Nutri-Repair Maska na vlasy",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20740-201": {
 "cena": 869.0,
 "nazev": "Limitovaný Aloe Vera Extra výživný denní krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20813-1": {
 "cena": 309.0,
 "nazev": "Aloe Vera Jemná čisticí pěna",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20826-1": {
-"cena": 789.0,
+"akce": {
+"cena": 766.0,
+"do": "2026-12-31",
+"od": "2026-12-01",
+"stitek": "Akce 08.12.2026"
+},
+"cena": null,
 "nazev": "Aloe Vera CBD Masážní roll-on",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20856-1": {
 "cena": 969.0,
 "nazev": "Aloe Vera Essence of Rose Pleťové sérum",
-"skladem": true,
-"url": "https://www.lr-czech.com/denni-nocni-ocni"
-},
-"20881-1": {
-"akce": {
-"cena": 695.0,
-"do": "2026-12-07",
-"od": "2026-12-01",
-"stitek": "Akce 01.-07. 12. 2026"
-},
-"cena": null,
-"nazev": "Aloe Vera Nutri-Repair Vlasová Série",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
@@ -359,7 +359,7 @@
 "cena": null,
 "nazev": "Limitovaný Aloe Vera Set pro péči o obličej - dárkové balení",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20905-1": {
 "akce": {
@@ -371,121 +371,121 @@
 "cena": null,
 "nazev": "Aloe Vera Série speciální péče",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20910-1": {
 "cena": 659.0,
 "nazev": "Aloe Vera Express Skin Balance Serum",
 "skladem": true,
-"url": "https://www.lr-czech.com/sera"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20915-1": {
 "cena": 635.0,
 "nazev": "Aloe Vera Krémový gel první pomoci",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20920-1": {
 "cena": 1029.0,
 "nazev": "Aloe Vera Regenerační péče o strie",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "20925-1": {
 "cena": 685.0,
 "nazev": "Limitované Aloe Vera Pleťové sérum pro posílení kožní bariéry",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "23110-201": {
 "cena": 809.0,
 "nazev": "Aloe Vera Kids Sun SPF 50 Opalovací mléko ve spreji",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem"
+"url": "https://www.lr-czech.com/krasa"
 },
 "23112-101": {
 "cena": 619.0,
 "nazev": "Aloe Vera Sun SPF 30 Opalovací mléko",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem"
+"url": "https://www.lr-czech.com/krasa"
 },
 "23113-101": {
 "cena": 895.0,
 "nazev": "Aloe Vera Sun SPF 50 Opalovací krém",
 "skladem": false,
-"url": "https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem"
+"url": "https://www.lr-czech.com/krasa"
 },
 "23114-101": {
 "cena": 709.0,
 "nazev": "Aloe Vera Sun SPF 50 Anti-aging opalovací fluid",
 "skladem": false,
-"url": "https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem"
+"url": "https://www.lr-czech.com/krasa"
 },
 "23116-101": {
 "cena": 619.0,
 "nazev": "Aloe Vera After Sun Krémový gel po opalování",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem"
+"url": "https://www.lr-czech.com/krasa"
 },
 "25000": {
 "cena": 749.0,
 "nazev": "LR MICROSILVER PLUS Mycí krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-plet"
+"url": "https://www.lr-czech.com/krasa"
 },
 "25009-1": {
 "cena": 799.0,
 "nazev": "LR MICROSILVER PLUS Pleťový krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-plet"
+"url": "https://www.lr-czech.com/krasa"
 },
 "25123-1": {
 "cena": 369.0,
 "nazev": "LR MICROSILVER PLUS Ošetřující zubní pasta",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo-zuby"
+"url": "https://www.lr-czech.com/krasa"
 },
 "25130-101": {
 "cena": 959.0,
 "nazev": "LR MICROSILVER PLUS Ochranná ústní voda",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo-zuby"
+"url": "https://www.lr-czech.com/krasa"
 },
-"27004-1": {
-"akce": {
-"cena": 1705.0,
-"do": "2026-12-07",
-"od": "2026-12-01",
-"stitek": "Akce 01.-07. 12. 2026"
-},
-"cena": null,
-"nazev": "L-Recapin Série",
+"27001": {
+"cena": 1590.0,
+"nazev": "L-Recapin Tonikum",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo"
+"url": "https://www.lr-czech.com/krasa"
+},
+"27003-1": {
+"cena": 849.0,
+"nazev": "L-Recapin Šampon",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
 },
 "27073-201": {
 "cena": 469.0,
 "nazev": "Limitovaný Milk & Honey Tělový krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo"
+"url": "https://www.lr-czech.com/krasa"
 },
 "27074-501": {
 "cena": 319.0,
 "nazev": "Limitovaná Milk & Honey Pěna do koupele",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo"
+"url": "https://www.lr-czech.com/krasa"
 },
 "27087-101": {
 "cena": 275.0,
 "nazev": "Limitované Milk & Honey Krémové mýdlo na ruce",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo"
+"url": "https://www.lr-czech.com/krasa"
 },
 "27089-1": {
 "cena": 275.0,
 "nazev": "Limitovaný Milk & Honey Krém na ruce",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo"
+"url": "https://www.lr-czech.com/krasa"
 },
 "27091-101": {
 "akce": {
@@ -497,43 +497,43 @@
 "cena": null,
 "nazev": "Limitovaná Milk & Honey Série pro péči o tělo - dárkové balení",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo"
+"url": "https://www.lr-czech.com/krasa"
 },
 "27172-1": {
 "cena": 719.0,
 "nazev": "Aloe Vera Cloudberry Charm Krémový Gel Na Obličej",
 "skladem": true,
-"url": "https://www.lr-czech.com/denni-nocni-ocni"
+"url": "https://www.lr-czech.com/krasa"
 },
 "27175-1": {
 "cena": 339.0,
 "nazev": "Aloe Vera Mint & Melon Čistící Sorbet",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-plet"
+"url": "https://www.lr-czech.com/krasa"
 },
 "27176-1": {
 "cena": 495.0,
 "nazev": "Aloe Vera Mint & Melon Krémový Gel Na Obličej",
 "skladem": true,
-"url": "https://www.lr-czech.com/denni-nocni-ocni"
+"url": "https://www.lr-czech.com/krasa"
 },
 "27178-1": {
 "cena": 429.0,
 "nazev": "Aloe Vera Mint & Melon Krémový Gel na Tělo",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-telo"
+"url": "https://www.lr-czech.com/krasa"
 },
 "27180-1": {
 "cena": 629.0,
 "nazev": "Limitovaný Frosted Rosehip Tělový balzám",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "27181-1": {
 "cena": 319.0,
 "nazev": "Limitovaná Frosted Rosehip Maska na ruce a chodidla",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "27183-1": {
 "akce": {
@@ -545,37 +545,37 @@
 "cena": null,
 "nazev": "Limitovaný Aloe Vera Frosted Rosehip Set pro péči o tělo+ Dárková taška velká",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "27517-1": {
 "cena": 429.0,
 "nazev": "Aloe Vera Regenerační péče o chodidla",
 "skladem": true,
-"url": "https://www.lr-czech.com/aloe-vera-care"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28000-101": {
 "cena": 639.0,
 "nazev": "LR ZEITGARD Čisticí krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28001-101": {
 "cena": 639.0,
 "nazev": "LR Zeitgard Pleťová voda",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28002-1": {
 "cena": 1129.0,
 "nazev": "LR ZEITGARD Tělový krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28100-201": {
 "cena": 725.0,
 "nazev": "LR ZEITGARD PowerLIFT",
 "skladem": true,
-"url": "https://www.lr-czech.com/denni-nocni-ocni"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28101-1": {
 "akce": {
@@ -587,7 +587,7 @@
 "cena": null,
 "nazev": "LR ZEITGARD PowerLIFT Série 2 ks",
 "skladem": true,
-"url": "https://www.lr-czech.com/denni-nocni-ocni"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28172": {
 "akce": {
@@ -599,85 +599,85 @@
 "cena": null,
 "nazev": "LR Zeitgard Séra pro péči o pleť Série 2 ks",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-plet"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28191-1": {
 "cena": 1379.0,
 "nazev": "LR ZEITGARD Vitamín C sérum",
 "skladem": true,
-"url": "https://www.lr-czech.com/sera"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28192-101": {
 "cena": 1145.0,
 "nazev": "LR ZEITGARD Nanogold Denní krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28193-101": {
 "cena": 1349.0,
 "nazev": "LR ZEITGARD Nanogold Noční krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28194-101": {
 "cena": 1145.0,
 "nazev": "LR ZEITGARD Nanogold 2v1 Oční krém & maska",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28244-301": {
 "cena": 1699.0,
 "nazev": "LR ZEITGARD Serox Intenzivní krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28250-101": {
 "cena": 1619.0,
 "nazev": "LR ZEITGARD Serox Instant Skin Perfector",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28251-101": {
 "cena": 2315.0,
 "nazev": "LR ZEITGARD Serox Sérum s okamžitým účinkem",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28280-1": {
 "cena": 1379.0,
 "nazev": "LR ZEITGARD Niacinamid sérum",
 "skladem": true,
-"url": "https://www.lr-czech.com/sera"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28283-1": {
 "cena": 615.0,
 "nazev": "LR ZEITGARD Skin Fluid Vitamin Essence 7 x 2,5 ml",
 "skladem": true,
-"url": "https://www.lr-czech.com/sera"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28314-201": {
 "cena": 1379.0,
 "nazev": "LR ZEITGARD Radiant Youth Pleťový olej",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28317-201": {
 "cena": 1339.0,
 "nazev": "LR ZEITGARD Beauty Diamonds Denní krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28318-201": {
 "cena": 1495.0,
 "nazev": "LR ZEITGARD Beauty Diamonds Noční krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28319-201": {
 "cena": 1339.0,
 "nazev": "LR ZEITGARD Beauty Diamonds 2v1 Oční krém & maska",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28325-1": {
 "akce": {
@@ -695,49 +695,49 @@
 "cena": 1339.0,
 "nazev": "LR ZEITGARD Platinum Anti-Aging krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28500-101": {
 "cena": 405.0,
 "nazev": "LR ZEITGARD Racine Q10 Denní krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28501-201": {
 "cena": 475.0,
 "nazev": "LR ZEITGARD Racine Q10 Noční krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28502-1": {
 "cena": 355.0,
 "nazev": "LR ZEITGARD Racine Q10 Oční krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "28504-1": {
 "cena": 759.0,
 "nazev": "LR ZEITGARD Racine Kolagen sérum",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "29021-1": {
 "cena": 889.0,
 "nazev": "LR ZEITGARD Signature Rozjasňující korektor – 01 Fair",
 "skladem": true,
-"url": "https://www.lr-czech.com/make-up"
+"url": "https://www.lr-czech.com/krasa"
 },
 "29021-2": {
 "cena": 889.0,
 "nazev": "LR ZEITGARD Signature Rozjasňující korektor – 02 Light",
 "skladem": true,
-"url": "https://www.lr-czech.com/make-up"
+"url": "https://www.lr-czech.com/krasa"
 },
 "29021-3": {
 "cena": 889.0,
 "nazev": "LR ZEITGARD Signature Rozjasňující korektor – 03 Neutral",
 "skladem": true,
-"url": "https://www.lr-czech.com/make-up"
+"url": "https://www.lr-czech.com/krasa"
 },
 "29022-1": {
 "cena": 1389.0,
@@ -869,13 +869,13 @@
 "cena": 10069.0,
 "nazev": "Signature Série na líčení",
 "skladem": true,
-"url": "https://www.lr-czech.com/make-up"
+"url": "https://www.lr-czech.com/krasa"
 },
 "29069-99": {
 "cena": 15969.0,
 "nazev": "Signature Kompletní série",
 "skladem": true,
-"url": "https://www.lr-czech.com/make-up"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30700-1": {
 "akce": {
@@ -887,7 +887,7 @@
 "cena": null,
 "nazev": "Be Cheerful EdP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30701-1": {
 "akce": {
@@ -899,7 +899,7 @@
 "cena": null,
 "nazev": "Think Big EdPP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30702-1": {
 "akce": {
@@ -911,7 +911,7 @@
 "cena": null,
 "nazev": "In Focus EdPP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30703-1": {
 "akce": {
@@ -923,7 +923,7 @@
 "cena": null,
 "nazev": "Think Wild EdPP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30704-1": {
 "akce": {
@@ -935,7 +935,7 @@
 "cena": null,
 "nazev": "Feel Savage EdP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30705-1": {
 "akce": {
@@ -947,7 +947,7 @@
 "cena": null,
 "nazev": "Stay Calm EdPP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30706-1": {
 "akce": {
@@ -959,7 +959,7 @@
 "cena": null,
 "nazev": "Impress Me EdP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30707-1": {
 "akce": {
@@ -971,7 +971,7 @@
 "cena": null,
 "nazev": "Be Magical EdP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30708-1": {
 "akce": {
@@ -983,7 +983,7 @@
 "cena": null,
 "nazev": "Feel Shiny EdP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30709-1": {
 "akce": {
@@ -995,7 +995,7 @@
 "cena": null,
 "nazev": "Feel Gorgeous EdP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30710-1": {
 "akce": {
@@ -1007,7 +1007,7 @@
 "cena": null,
 "nazev": "Amaze Me Edp + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30711-1": {
 "akce": {
@@ -1019,7 +1019,7 @@
 "cena": null,
 "nazev": "Into Jungle EdP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30712-1": {
 "akce": {
@@ -1031,7 +1031,7 @@
 "cena": null,
 "nazev": "Be Back EdP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30713-1": {
 "akce": {
@@ -1043,7 +1043,7 @@
 "cena": null,
 "nazev": "Feel Comfy EdP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30714-1": {
 "akce": {
@@ -1055,7 +1055,7 @@
 "cena": null,
 "nazev": "Be Flirty EdP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30715-1": {
 "akce": {
@@ -1067,7 +1067,7 @@
 "cena": null,
 "nazev": "Feel Sexy EdP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30716-1": {
 "akce": {
@@ -1079,7 +1079,7 @@
 "cena": null,
 "nazev": "No Bounds EdP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30717-1": {
 "akce": {
@@ -1091,25 +1091,25 @@
 "cena": null,
 "nazev": "Get Addicted EdP + Dárková taška malá",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30720": {
 "cena": 3979.0,
 "nazev": "LR Mood Infusion Série 3 ks",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30730-1": {
 "cena": 339.0,
 "nazev": "Into Jungle Vlasový a tělový šampon",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30731-1": {
 "cena": 629.0,
 "nazev": "Limitovaný Be Flirty Tělový krém",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "30734-1": {
 "akce": {
@@ -1120,8 +1120,8 @@
 },
 "cena": null,
 "nazev": "Limitovaný Pečující set s vůní Into Jungle + Into Jungle Roll-on parfém",
-"skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"skladem": false,
+"url": "https://www.lr-czech.com/krasa"
 },
 "30735-1": {
 "akce": {
@@ -1133,7 +1133,7 @@
 "cena": null,
 "nazev": "Limitovaný Pečující set s vůní Be Flirty + Be Flirty Roll-on parfém",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "31010-1": {
 "akce": {
@@ -1145,7 +1145,7 @@
 "cena": null,
 "nazev": "Glorious Elixir for women EdP",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "31011-1": {
 "akce": {
@@ -1157,7 +1157,7 @@
 "cena": null,
 "nazev": "Glorious Elixir for men EdP",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "31012-1": {
 "akce": {
@@ -1169,7 +1169,7 @@
 "cena": null,
 "nazev": "Famous Elixir for women EdP",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "31013-1": {
 "akce": {
@@ -1181,31 +1181,31 @@
 "cena": null,
 "nazev": "Famous Elixir for men EdP",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "70102-1": {
 "cena": 2089.0,
 "nazev": "ZEITGARD PRO Anti-aging hlavice",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "70103-1": {
 "cena": 2089.0,
 "nazev": "ZEITGARD PRO Hlavice pro péči o tělo",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "70104-1": {
 "cena": 2089.0,
 "nazev": "ZEITGARD PRO Peelingová hlavice",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "70105-1": {
 "cena": 2089.0,
 "nazev": "ZEITGARD PRO Čisticí hlavice + adaptér",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "70106-1": {
 "cena": 8569.0,
@@ -1217,7 +1217,7 @@
 "cena": 829.0,
 "nazev": "ZEITGARD PRO Čisticí hlavice",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "70110-1": {
 "cena": 8339.0,
@@ -1253,13 +1253,13 @@
 "cena": 739.0,
 "nazev": "LR ZEITGARD Noční maska",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-plet"
+"url": "https://www.lr-czech.com/krasa"
 },
 "71014-1": {
 "cena": 739.0,
 "nazev": "LR Zeitgard Noční maska s vůní levandule",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-plet"
+"url": "https://www.lr-czech.com/krasa"
 },
 "71024": {
 "akce": {
@@ -1271,49 +1271,49 @@
 "cena": null,
 "nazev": "Limitovaná Noční maska Série 2 ks (volný výběr)",
 "skladem": true,
-"url": "https://www.lr-czech.com/pece-o-plet"
+"url": "https://www.lr-czech.com/krasa"
 },
 "71060-1": {
 "cena": 1325.0,
 "nazev": "LR ZEITGARD Blue Light Defender",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "80102-599": {
 "cena": 959.0,
 "nazev": "LR LIFETAKT Pro Balance Tablety",
 "skladem": true,
-"url": "https://www.lr-czech.com/zdravi-reseni"
+"url": "https://www.lr-czech.com/zdravi"
 },
 "80108-499": {
 "cena": 2685.0,
 "nazev": "LR LIFETAKT Pro Balance Tablety Série 3 ks",
 "skladem": true,
-"url": "https://www.lr-czech.com/zdravi-reseni"
+"url": "https://www.lr-czech.com/zdravi"
 },
 "80148-499": {
 "cena": 2065.0,
 "nazev": "LR LIFETAKT Vita Active Red Série 3 ks",
 "skladem": true,
-"url": "https://www.lr-czech.com/zdravi-reseni"
+"url": "https://www.lr-czech.com/zdravi"
 },
 "80190-699": {
 "cena": 1059.0,
 "nazev": "LR LIFETAKT Active Freedom Kapsle",
 "skladem": true,
-"url": "https://www.lr-czech.com/zdravi-reseni"
+"url": "https://www.lr-czech.com/zdravi"
 },
 "80192-499": {
 "cena": 3025.0,
 "nazev": "LR LIFETAKT Active Freedom Kapsle Série 3 ks",
 "skladem": true,
-"url": "https://www.lr-czech.com/zdravi-reseni"
+"url": "https://www.lr-czech.com/zdravi"
 },
 "80205-608": {
 "cena": 655.0,
 "nazev": "LR LIFETAKT Směs bylin se zeleným čajem k přípravě nálevu",
 "skladem": true,
-"url": "https://www.lr-czech.com/zdravi-reseni"
+"url": "https://www.lr-czech.com/zdravi"
 },
 "80301-698": {
 "cena": 755.0,
@@ -1325,28 +1325,34 @@
 "cena": 1295.0,
 "nazev": "LR LIFETAKT Cistus Incanus Kapsle",
 "skladem": true,
-"url": "https://www.lr-czech.com/specialiste"
+"url": "https://www.lr-czech.com/zdravi"
 },
 "80331-799": {
 "cena": 1389.0,
 "nazev": "LR LIFETAKT Reishi Plus Kapsle",
 "skladem": true,
-"url": "https://www.lr-czech.com/zdravi-reseni"
+"url": "https://www.lr-czech.com/zdravi"
 },
 "80332-799": {
 "cena": 1025.0,
 "nazev": "LR LIFETAKT Woman Phyto Kapsle",
 "skladem": true,
-"url": "https://www.lr-czech.com/zdravi-reseni"
+"url": "https://www.lr-czech.com/zdravi"
 },
 "80338-698": {
 "cena": 1269.0,
 "nazev": "LR LIFETAKT Super Omega Kapsle",
 "skladem": true,
-"url": "https://www.lr-czech.com/zdravi-reseni"
+"url": "https://www.lr-czech.com/zdravi"
 },
 "80360-799": {
-"cena": 1515.0,
+"akce": {
+"cena": 1359.0,
+"do": "2026-12-14",
+"od": "2026-12-08",
+"stitek": "Akce 08.-14. 12. 2026"
+},
+"cena": null,
 "nazev": "LR LIFETAKT Colostrum Kapsle",
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
@@ -1397,7 +1403,7 @@
 "cena": 1209.0,
 "nazev": "LR LIFETAKT Protein Power Vanilkový nápoj v prášku",
 "skladem": true,
-"url": "https://www.lr-czech.com/zdravi-reseni"
+"url": "https://www.lr-czech.com/zdravi"
 },
 "80700-680": {
 "cena": 1025.0,
@@ -1577,7 +1583,7 @@
 "cena": null,
 "nazev": "LR Lifetakt 5in1 Volitelná Série",
 "skladem": true,
-"url": "https://www.lr-czech.com/parfemy"
+"url": "https://www.lr-czech.com/krasa"
 },
 "81170-198": {
 "akce": {
@@ -1595,7 +1601,7 @@
 "cena": 1379.0,
 "nazev": "LR LIFETAKT Pro 12+ Kapsle",
 "skladem": true,
-"url": "https://www.lr-czech.com/zdravi-reseni"
+"url": "https://www.lr-czech.com/zdravi"
 },
 "81240-19": {
 "cena": 1195.0,
@@ -1627,6 +1633,12 @@
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
 },
+"81246-19": {
+"cena": 1195.0,
+"nazev": "LR FIGUACTIVE Polévka Yummy Veggie (Zeleninová)",
+"skladem": true,
+"url": "https://www.lr-czech.com/zdravi"
+},
 "81247-119": {
 "cena": 1195.0,
 "nazev": "LR FIGUACTIVE Lupínky Crusty Raspberry (Malina)",
@@ -1639,6 +1651,12 @@
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
 },
+"81251-19": {
+"cena": 1195.0,
+"nazev": "LR FIGUACTIVE Polévka Sweet Potato (Batátová)",
+"skladem": true,
+"url": "https://www.lr-czech.com/zdravi"
+},
 "81255-19": {
 "cena": 1195.0,
 "nazev": "LR Figuactive Kaše Berry Dream",
@@ -1648,6 +1666,18 @@
 "81330-98": {
 "cena": 925.0,
 "nazev": "LR LIFETAKT Liver Support Kapsle",
+"skladem": true,
+"url": "https://www.lr-czech.com/zdravi"
+},
+"96559-99": {
+"akce": {
+"cena": 3399.0,
+"do": "2026-12-14",
+"od": "2026-12-08",
+"stitek": "Akce 08.-14. 12. 2026"
+},
+"cena": null,
+"nazev": "LR LIFETAKT Colostrum Kapsle Série 3 ks",
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
 },
@@ -1667,7 +1697,7 @@
 "cena": 4625.0,
 "nazev": "LR ZEITGARD Beauty Diamonds Care série + Zeitgard taštička",
 "skladem": true,
-"url": "https://www.lr-czech.com/proti-starnuti"
+"url": "https://www.lr-czech.com/krasa"
 },
 "97265": {
 "cena": 19699.0,
