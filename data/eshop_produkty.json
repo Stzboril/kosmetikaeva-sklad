@@ -1176,7 +1176,7 @@
 "znacka": "Eurona"
 },
 "20420-101": {
-"akce": 319.0,
+"akce": null,
 "cena": 399.0,
 "kod": "20420-101",
 "nazev": "LR Aloe Vera Zklidňující pěna na holení 200 ml",
@@ -1184,7 +1184,7 @@
 "znacka": "LR"
 },
 "20421-401": {
-"akce": 319.0,
+"akce": null,
 "cena": 399.0,
 "kod": "20421-401",
 "nazev": "LR Aloe Vera Balzám po holení 100 ml",
@@ -1216,7 +1216,7 @@
 "znacka": "Eurona"
 },
 "20446-1": {
-"akce": 359.0,
+"akce": null,
 "cena": 449.0,
 "kod": "20446-1",
 "nazev": "LR Aloe Vera Gel pro precizní oholení 150 ml",
@@ -1416,7 +1416,7 @@
 "znacka": "LR"
 },
 "20647-1": {
-"akce": 389.0,
+"akce": null,
 "cena": 469.0,
 "kod": "20647-1",
 "nazev": "LR Aloe Vera Nutri-Repair Závěrečná Kúra 150 ml",
@@ -1558,7 +1558,7 @@
 "znacka": "LR"
 },
 "20730-1": {
-"akce": 489.0,
+"akce": null,
 "cena": 579.0,
 "kod": "20730-1",
 "nazev": "LR Aloe Vera Nutri-Repair Vlasová Maska 200 ml",
