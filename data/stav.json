@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-08T06:27+01:00",
+"cas": "2026-12-08T16:27+01:00",
 "fyzicky": {
 "1274": 2,
 "1275": 1,
@@ -4526,7 +4526,7 @@
 },
 "HPS08": {
 "dop": 745.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/home-perfume-silken-motion-d187835/"
 },
 "HPS09": {
@@ -4950,8 +4950,8 @@
 "url_dodavatel": "https://www.essens.cz/dvoufazovy-odlicovac-d297263/"
 },
 "MHE07": {
-"dop": 385.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": ""
 },
 "MHE09": {

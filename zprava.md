@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 08.12.2026 v 06:27.
+Kontrola u dodavatelů proběhla 08.12.2026 v 16:27.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 421 viditelných produktů
@@ -6,41 +6,23 @@ Kontrola u dodavatelů proběhla 08.12.2026 v 06:27.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (13 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (2 produktů)
 
-- ✅ zase skladem → 20 ks: [LR Aloe Vera Ochranný krém s propolisem Série 2 ks](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-ochranny-krem-s-propolisem-serie-2-ks/) (20729-1)
-- ✅ zase skladem → 20 ks: [LR L-Recapin Tonikum 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-l-recapin-tonikum-200-ml/) (27001)
-- ✅ zase skladem → 20 ks: [LR L-Recapin Šampon 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-l-recapin-sampon-200ml-2/) (27003-1)
-- ✅ zase skladem → 20 ks: [Eurona Faith Magic Prostorové aromatikum 150 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-faith-magic-prostorove-aromatikum-150-ml/) (3467)
-- ✅ zase skladem → 20 ks: [LR Figu Active Polévka Yummy Veggie 488 g](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-figu-active-polevka-yummy-veggie-488-g/) (81246 - 19)
-- ✅ zase skladem → 20 ks: [LR FIGUACTIVE Polévka Sweet Potato (batátová) 488 g](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-figuactive-polevka-sweet-potato--batatova--488-g/) (81251-19)
-- ✅ zase skladem → 20 ks: [Essens Krém na nohy 100 ml](https://www.kosmetikaeva.eu/kremy-na-nohy/essens-krem-na-nohy-100-ml/) (FC01)
-- ❌ dodavatel ho nenašel → 0 ks: [LR Aloe Vera Men Care Set – Antistresový krém 100 ml + 4v1 Šampon 250 ml](https://www.kosmetikaeva.eu/pro-muze/lr-aloe-vera-men-care-set/) (20454-1)
-- ❌ dodavatel ho nenašel → 0 ks: [LR Aloe Vera Nutri-Repair Vlasová Série – Šampon 200 ml + Kondicionér 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-aloe-vera-nutri-repair-vlasova-serie/) (20881-1)
-- ❌ dodavatel ho nenašel → 0 ks: [LR L-Recapin Série – Tonikum 200 ml + Šampon 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-l-recapin-serie-tonikum-sampon/) (27004-1)
-- ❌ dodavatel ho nenašel → 0 ks: [Essens Kosmetické ořezávátko MUST HAVE EDITION](https://www.kosmetikaeva.eu/oci/essens-kosmeticke-orezavatko-must-have-edition/) (EBA06)
-- ❌ Nedostupné → 0 ks: [Essens Sprchový gel pro muže m043 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-pro-muze-m043-150-ml/) (M043G)
-- ❌ Nedostupné → 0 ks: [Essens Second Skin podkladová báze pod make-up 30 ml](https://www.kosmetikaeva.eu/oblicej-2/essens-second-skin-podkladova-baze-pod-make-up-30-ml/) (SSPRIM01)
-
-## Fyzický sklad
-
-Prodané kusy odečtené ze stránky Fyzický sklad (podle skladu na e-shopu):
-
-- Essens Crimson Aura luxusní parfém unisex 50 ml (LUX04): doma 3 → 2 ks
-- Eurona Faith Magic Prostorové aromatikum 150 ml (3467): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
-- LR Into Jungle Pečující set – EdP 50 ml + šampon + roll-on parfém (30734-1): doma 3 → 1 ks
+- ❌ Nedostupné → 0 ks: [Essens Home Perfume - Silken Motion 150 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/essens-home-perfume-silken-motion-150-ml/) (HPS08)
+- ❌ dodavatel ho nenašel → 0 ks: [Essens Růžová voda 125 ml](https://www.kosmetikaeva.eu/oblicej-3/essens-ruzova-voda-125-ml/) (MHE07)
 
 ## Ceny ke schválení
 
-Soubor k importu: [ceny.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/ceny.csv) (14 produktů). Pravidlo: doporučená cena − 8 %, zaokrouhleno nahoru na Kč končící 9. Produkty v akci, Just a Nahrin se nemění; u LR ani Colostrum, Sprej první pomoci a parfémy.
+Soubor k importu: [ceny.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/ceny.csv) (15 produktů). Pravidlo: doporučená cena − 8 %, zaokrouhleno nahoru na Kč končící 9. Produkty v akci, Just a Nahrin se nemění; u LR ani Colostrum, Sprej první pomoci a parfémy.
 
-⚠️ 3× změna o 20 % a víc – zkontrolujte, jestli nejde o sadu nebo jiné balení.
+⚠️ 4× změna o 20 % a víc – zkontrolujte, jestli nejde o sadu nebo jiné balení.
 
 | Výrobce | Produkt | Kód | Nyní | Nově | Doporučená | Změna |
 |---|---|---|--:|--:|--:|--:|
 | Eurona | [Eurona Hope Magic Prostorové aromatikum 150 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-hope-magic-prostorove-aromatikum-150-ml/) | 3464 | 79 Kč | **99 Kč** | 99 Kč | +25.3 % ⚠️ |
 | Eurona | [Eurona Moment Magic Prostorové aromatikum 150 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-moment-magic-prostorove-aromatikum-150-ml/) | 3465 | 79 Kč | **99 Kč** | 99 Kč | +25.3 % ⚠️ |
 | Eurona | [Eurona Prostorové aromatikum Thought Magic 150 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-prostorove-aromatikum-thought-magic-150-ml/) | 3466 | 79 Kč | **99 Kč** | 99 Kč | +25.3 % ⚠️ |
+| Eurona | [Eurona Faith Magic Prostorové aromatikum 150 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-faith-magic-prostorove-aromatikum-150-ml/) | 3467 | 79 Kč | **99 Kč** | 99 Kč | +25.3 % ⚠️ |
 | Eurona | [Eurona Hope Magic Parfémová sašetka 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-hope-magic-parfemova-sasetka-125-ml/) | 1276 | 67 Kč | **79 Kč** | 79 Kč | +17.9 % |
 | Eurona | [Eurona Faith Magic Parfémová sašetka 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-faith-magic-parfemova-sasetka-125-ml/) | 1279 | 67 Kč | **79 Kč** | 79 Kč | +17.9 % |
 | Eurona | [Eurona Parfém na praní Thought Magic 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-parfem-na-prani-thought-magic-250-ml/) | 1282 | 399 Kč | **469 Kč** | 499 Kč | +17.5 % |
@@ -55,20 +37,21 @@ Soubor k importu: [ceny.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 
 ## Akce podle LR
 
-Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (8 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
+Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (9 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
 
 | Produkt | Kód | Běžná | Akční | Akce LR | Platnost |
 |---|---|--:|--:|--:|---|
 | [LR Aloe Vera Hydratační Gelový Koncentrát 100 ml](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-koncentrat-100-ml/) | 20601-1 | 479 Kč | **460 Kč** | 460 Kč (Akce 08.-14. 12. 2026) | 08.12.–14.12. |
 | [LR Aloe Vera Hydratační Tělový balzám 200 ml](https://www.kosmetikaeva.eu/telo-2/lr-av-telovy-balzam-200-ml/) | 20639-102 | 579 Kč | **499 Kč** | 499 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR Aloe Vera Jemný Krém 100 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-jemny-pletovy-krem-100-ml/) | 20631-1 | 429 Kč | **365 Kč** | 365 Kč (Měsíční akce) | 01.12.–31.12. |
+| [LR Aloe Vera Ochranný krém s propolisem Série 2 ks](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-ochranny-krem-s-propolisem-serie-2-ks/) | 20729-1 | 1179 Kč | **1019 Kč** | 1019 Kč (Akce 08.-14. 12. 2026) | 08.12.–14.12. |
 | [LR Aloe Vera Regenerační Krém DermaIntense 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-dermaintense-50-ml/) | 20606 | 1079 Kč | **875 Kč** | 875 Kč (Akce 08.-14. 12. 2026) | 08.12.–14.12. |
 | [LR Aloe Vera Regenerační Noční Krém 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-regeneracni-nocni-krem-50-ml/) | 20675-301 | 809 Kč | **649 Kč** | 649 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR Aloe Vera Zjemňující oční krém 15 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-zjemnujici-ocni-krem-15-ml/) | 20677-401 | 779 Kč | **629 Kč** | 629 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR LIFETAKT 5in1 Beauty Elixir 30 × 25 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-5in1-beauty-elixir-30--25-ml/) | 81140-98 | 3989 Kč | **3675 Kč** | 3675 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-serie-5--500-ml/) | 80945-19 | 2729 Kč | **2665 Kč** | 2665 Kč (Měsíční akce) | 01.12.–31.12. |
 
-## Dodavatel produkt nenašel (85)
+## Dodavatel produkt nenašel (86)
 
 Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10. 2026): co výrobce už na webu nemá, na e-shopu nebude – po ověření u výrobce (vyhledávání na jeho webu) produkt skrýt. Vyprodané zboží, které výrobce na webu má, zůstává viditelné se skladem 0.
 
@@ -125,6 +108,7 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens m903 parfém pánský 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfem-m903-50-ml/) (M90350X)
 - [Essens Lesk na rty pro větší objem 03 6 ml](https://www.kosmetikaeva.eu/rty/essens-lesk-na-rty-pro-vetsi-objem-03-6-ml/) (MGLOSS03)
 - [Essens Lesk na rty pro větší objem 05 6 ml](https://www.kosmetikaeva.eu/rty/essens-lesk-na-rty-pro-vetsi-objem-05-6-ml/) (MGLOSS05)
+- [Essens Růžová voda 125 ml](https://www.kosmetikaeva.eu/oblicej-3/essens-ruzova-voda-125-ml/) (MHE07)
 - [Essens Pleťové sérum s bakuchiolem limitovaná edice 30 ml](https://www.kosmetikaeva.eu/oblicej-3/essens-pletove-serum-s-bakuchiolem-limitovana-edice-30-ml/) (MHE19)
 - [Eurona C CERNY HERBALIST Perlivý černý ledový čaj Černý rybíz & verbena 330 ml](https://www.kosmetikaeva.eu/kava-a-caj/eurona-c-cerny-herbalist-perlivy-cerny-ledovy-caj-cerny-rybiz-verbena-330-ml/) (PB7004)
 - [Eurona CC CERNY CAFÉ Ledová káva s kokosovým nápojem 330 ml](https://www.kosmetikaeva.eu/kava/eurona-cc-cerny-cafe-ledova-kava-s-kokosovym-napojem-330-ml/) (PB7006)
