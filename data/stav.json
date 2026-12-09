@@ -1,10 +1,10 @@
 {
-"cas": "2026-12-09T06:53+01:00",
+"cas": "2026-12-09T18:53+01:00",
 "fyzicky": {
 "1274": 2,
 "1275": 1,
 "1281": 1,
-"30734-1": 1,
+"30734-1": 3,
 "3471": 1,
 "3475": 1,
 "5018": 1,
@@ -2661,7 +2661,7 @@
 },
 "6348": {
 "dop": 199.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/6348/go-spunky-sprchovy-sampon-2v1-250-ml"
 },
 "6349": {
@@ -4354,11 +4354,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/home-perfume-majestic-king-napln-d187834/"
 },
-"HPS08": {
-"dop": 745.0,
-"skladem": false,
-"url_dodavatel": "https://www.essens.cz/home-perfume-silken-motion-d187835/"
-},
 "HPS10": {
 "dop": 745.0,
 "skladem": true,
@@ -4480,7 +4475,7 @@
 "url_dodavatel": "https://www.essens.cz/luxusni-parfem-solar-noire-d411827/"
 },
 "LUX08G": {
-"dop": 355.0,
+"dop": 1035.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-solar-noire-d477774/"
 },
@@ -4728,11 +4723,6 @@
 "dop": 475.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/dvoufazovy-odlicovac-d297263/"
-},
-"MHE07": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "MHE09": {
 "dop": 510.0,
@@ -5230,8 +5220,8 @@
 "url_dodavatel": "https://www.essens.cz/set-colostrum-anti-ageing-premium-d396913/"
 },
 "SETLUX08": {
-"dop": 1390.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": ""
 },
 "SETM028T": {
@@ -5255,8 +5245,8 @@
 "url_dodavatel": "https://www.essens.cz/mhe-beauty-glow-set-d411927/"
 },
 "SETMHE14": {
-"dop": 1635.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": ""
 },
 "SETMHE15": {
