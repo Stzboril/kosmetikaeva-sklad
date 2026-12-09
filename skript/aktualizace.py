@@ -14,7 +14,7 @@ Pravidla (dohodnutá s majitelem e-shopu):
     nikdy ne nad doporučenou cenu
   * Just a Nahrin se nezpracovávají vůbec
   * produkt v akci (má akční cenu) -> cena se nenavrhuje
-  * LR Colostrum, Sprej první pomoci a parfémy LR -> cena ani akce se nenavrhuje (jen sklad)
+  * LR Sprej první pomoci a parfémy LR -> cena ani akce se nenavrhuje (jen sklad)
   * fyzický sklad majitele (data/fyzicky_sklad.csv): když se kusy na e-shopu prodají, počet se sníží i tam;
     po doprodání se produkt vrátí do běžné kontroly (majitel 19. 11. 2026)
   * LR má produkt v akci -> navrhne se akční cena na e-shopu = akční cena LR beze změny (bez −8 %,
@@ -54,9 +54,9 @@ ESSENS_PARFEM = re.compile(r"^Essens (Dámský|Pánský|Unisex) parfém [WMU]\d+
 ESSENS_PARFEM_FEED = re.compile(r"^Essens [WMU]\d+ parfém (dámský|pánský|unisex) 50 ml$", re.I)
 ESSENS_PARFEM_KOD = re.compile(r"^[WMU]\d{3}5[01][A-Z]?$")
 ESSENS_PARFEM_CENA = 499
-# LR: u Colostra (vč. sad s Colostrem), Spreje první pomoci a parfémů se cena ani akce nenavrhuje
+# LR: u Spreje první pomoci a parfémů se cena ani akce nenavrhuje
 # (rozhodnutí majitele 18. 10. 2026); sklad se kontroluje dál
-LR_BEZ_CEN = re.compile(r"colostrum|sprej první pomoci|parfém", re.I)
+LR_BEZ_CEN = re.compile(r"sprej první pomoci|parfém", re.I)  # Colostrum zpět v kontrole cen (majitel 9. 12. 2026)
 PRAHA = ZoneInfo("Europe/Prague")  # dřív natvrdo UTC+2 -> v zimě o hodinu napřed
 
 
@@ -519,7 +519,7 @@ def main():
         velke = sum(1 for c in ceny if abs(c[4]) >= 20)
         z.append(f"Soubor k importu: [ceny.csv]({raw}/ceny.csv) ({len(ceny)} produktů). "
                  "Pravidlo: doporučená cena − 8 %, zaokrouhleno nahoru na Kč končící 9. "
-                 "Produkty v akci, Just a Nahrin se nemění; u LR ani Colostrum, Sprej první pomoci a parfémy.")
+                 "Produkty v akci, Just a Nahrin se nemění; u LR ani Sprej první pomoci a parfémy.")
         if velke:
             z.append("")
             z.append(f"⚠️ {velke}× změna o 20 % a víc – zkontrolujte, jestli nejde o sadu nebo jiné balení.")
