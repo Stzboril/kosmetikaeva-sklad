@@ -191,8 +191,10 @@ ESSENS_URL = {}       # data/essens_url.csv – detail produktu Essens, který n
 def najdi(kod, katalog):
     """Najde produkt dodavatele podle kódu e-shopu (velikost písmen nehraje roli)."""
     k = re.sub(r"\s", "", kod.upper())
-    if k in ALIASY:
-        return katalog.get(ALIASY[k])
+    # alias platí, jen když ho dodavatel právě má (LR dává produkt dočasně pod akční kód,
+    # např. 80389 -> 96559-99 po dobu týdenní akce); jinak se hledá běžně podle kódu
+    if k in ALIASY and ALIASY[k] in katalog:
+        return katalog[ALIASY[k]]
     if k in katalog:
         return katalog[k]
     if k.startswith("E") and k[1:] in katalog:  # Eurona kódy s předponou E (kolize s jiným výrobcem)
