@@ -42,6 +42,13 @@ def platnost(stitek, dnes):
             return dnes, date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
         except ValueError:
             pass
+    # jednodenní akce „Akce 09.12.2026“
+    if m:
+        try:
+            den = date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+            return den, den
+        except ValueError:
+            pass
     # „Měsíční akce“ nebo nečitelný štítek: celý aktuální měsíc
     return dnes.replace(day=1), dnes.replace(day=calendar.monthrange(dnes.year, dnes.month)[1])
 
