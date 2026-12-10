@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-09T07:17+02:00",
+"cas": "2026-12-10T06:10+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -340,7 +340,7 @@
 "20856-1": {
 "cena": 969.0,
 "nazev": "Aloe Vera Essence of Rose Pleťové sérum",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "20886-1": {
@@ -496,7 +496,7 @@
 "27172-1": {
 "cena": 719.0,
 "nazev": "Aloe Vera Cloudberry Charm Krémový Gel Na Obličej",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "27175-1": {
@@ -646,7 +646,7 @@
 "28283-1": {
 "cena": 615.0,
 "nazev": "LR ZEITGARD Skin Fluid Vitamin Essence 7 x 2,5 ml",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "28314-201": {
@@ -848,25 +848,13 @@
 "url": "https://www.lr-czech.com/krasa"
 },
 "29033-1": {
-"akce": {
-"cena": 643.0,
-"do": "2026-12-09",
-"od": "2026-12-09",
-"stitek": "Akce 09.12.2026"
-},
-"cena": null,
+"cena": 795.0,
 "nazev": "LR ZEITGARD Signature Lesk na rty – Soft Rose",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "29033-2": {
-"akce": {
-"cena": 643.0,
-"do": "2026-12-09",
-"od": "2026-12-09",
-"stitek": "Akce 09.12.2026"
-},
-"cena": null,
+"cena": 795.0,
 "nazev": "LR ZEITGARD Signature Lesk na rty – Peachy Brown",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
