@@ -1,13 +1,17 @@
-Kontrola u dodavatelů proběhla 09.12.2026 v 18:53.
+Kontrola u dodavatelů proběhla 10.12.2026 v 05:12.
 
-- **Eurona:** zkontrolováno 567 viditelných produktů
-- **Essens:** zkontrolováno 355 viditelných produktů
-- **LR:** zkontrolováno 256 viditelných produktů
+- **Eurona:** zkontrolováno 570 viditelných produktů
+- **Essens:** zkontrolováno 357 viditelných produktů
+- **LR:** zkontrolováno 257 viditelných produktů
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (3 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (7 produktů)
 
+- ✅ zase skladem → 20 ks: [Eurona Aviváž a kondicionér - Zelená, 1000 ml](https://www.kosmetikaeva.eu/avivaze-s-kondicionerem/eurona-avivaz-a-kondicioner-zelena--1000-ml/) (1014)
+- ❌ není skladem → 0 ks: [LR Aloe Vera Essence of Rose Pleťové sérum 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-essence-of-rose-pletove-serum-50-ml/) (20856-1)
+- ❌ není skladem → 0 ks: [LR Aloe Vera Cloudberry Charm Krémový gel na obličej 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-cloudberry-charm-kremovy-gel-na-oblicej-50-ml/) (27172-1)
+- ❌ není skladem → 0 ks: [LR ZEITGARD Skin Fluid Vitamin Essence 7 × 2,5 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-skin-fluid-vitamin-essence-7--2-5-ml/) (28283-1)
 - ❌ není skladem → 0 ks: [Eurona GO SPUNKY! Ochranný sprchový šampon 2v1 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-go-spunky--ochranny-sprchovy-sampon-2v1--250-ml/) (6348)
 - ❌ dodavatel ho nenašel → 0 ks: [Essens Solar Noire parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-parfemovany-set-solar-noire/) (SETLUX08)
 - ❌ dodavatel ho nenašel → 0 ks: [Essens MHE Beauty Boost Set](https://www.kosmetikaeva.eu/oblicej-3/essens-mhe-beauty-boost-set/) (SETMHE14)
@@ -24,7 +28,7 @@ Soubor k importu: [ceny.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 
 ## Akce podle LR
 
-Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (14 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
+Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (12 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
 
 | Produkt | Kód | Běžná | Akční | Akce LR | Platnost |
 |---|---|--:|--:|--:|---|
@@ -40,10 +44,8 @@ Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 | [LR LIFETAKT Colostrum Kapsle Série 3 x 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-compact-serie-3-x-60-kapsli/) | 80389-101 | 3899 Kč | **3399 Kč** | 3399 Kč (Akce 08.-14. 12. 2026) | 08.12.–14.12. |
 | [LR LIFETAKT Colostrum Liquid Série 2 x 125 ml](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-direct-2-x-125-ml/) | 80363-599 | 2189 Kč | **2019 Kč** | 2019 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-serie-5--500-ml/) | 80945-19 | 2729 Kč | **2665 Kč** | 2665 Kč (Měsíční akce) | 01.12.–31.12. |
-| [LR ZEITGARD Signature Lesk na rty Peachy Brown 5 ml](https://www.kosmetikaeva.eu/rty/lr-zeitgard-signature-lesk-na-rty-peachy-brown-5-ml/) | 29033-2 | 739 Kč | **643 Kč** | 643 Kč (Akce 09.12.2026) | 09.12.–09.12. |
-| [LR ZEITGARD Signature Lesk na rty Soft Rose 5 ml](https://www.kosmetikaeva.eu/rty/lr-zeitgard-signature-lesk-na-rty-soft-rose-5-ml/) | 29033-1 | 739 Kč | **643 Kč** | 643 Kč (Akce 09.12.2026) | 09.12.–09.12. |
 
-## Dodavatel produkt nenašel (20)
+## Dodavatel produkt nenašel (24)
 
 Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10. 2026): co výrobce už na webu nemá, na e-shopu nebude – po ověření u výrobce (vyhledávání na jeho webu) produkt skrýt. Vyprodané zboží, které výrobce na webu má, zůstává viditelné se skladem 0.
 
@@ -65,6 +67,10 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [LR Lifetakt Woman Phyto 3 x 90 kapslí](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-woman-phyto-kapsle-serie-3-ks/) (80352-499)
 - [LR LIFETAKT Cistus Incanus Kapsle Série 2 × 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-cistus-incanus-kapsle-serie-2-60-kapsli/) (80528-199)
 - [LR LIFETAKT Cistus Incanus Winter Cure Set (5 × kapsle + Drinking Gel Immune Plus)](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-cistus-incanus-winter-cure-set-5-kapsle-drinking-gel-immune-plus/) (97386-99)
+- [Essens Tekutá matná rtěnka 6 ml barva: 03](https://www.kosmetikaeva.eu/rty/essens-tekuta-matna-rtenka-6-ml/?variantId=51484) (ADML03)
+- [Essens Šampon na vousy 100 ml](https://www.kosmetikaeva.eu/pro-muze/essens-sampon-na-vousy-100-ml/) (BEARD01)
+- [Eurona Masážní olej s hřejivým účinkem Love Story 150 ml](https://www.kosmetikaeva.eu/telo-2/eurona-masazni-olej-s-hrejivym-ucinkem-love-story-150-ml/) (CC6834)
+- [Eurona Tělová mlha NEONY GO! Aqua Blue 150 ml](https://www.kosmetikaeva.eu/damske-parfemy/eurona-telova-mlha-neony-go--aqua-blue-150-ml/) (CC6848)
 - [Essens Solar Noire parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-parfemovany-set-solar-noire/) (SETLUX08)
 - [Essens MHE Beauty Boost Set](https://www.kosmetikaeva.eu/oblicej-3/essens-mhe-beauty-boost-set/) (SETMHE14)
 

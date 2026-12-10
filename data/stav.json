@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-09T18:53+01:00",
+"cas": "2026-12-10T05:12+01:00",
 "fyzicky": {
 "1274": 2,
 "1275": 1,
@@ -1011,7 +1011,7 @@
 },
 "20856-1": {
 "dop": 969.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20881-1": {
@@ -1136,7 +1136,7 @@
 },
 "27172-1": {
 "dop": 719.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "27175-1": {
@@ -1286,7 +1286,7 @@
 },
 "28283-1": {
 "dop": 615.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "28314-201": {
@@ -1450,12 +1450,12 @@
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "29033-1": {
-"dop": null,
+"dop": 795.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "29033-2": {
-"dop": null,
+"dop": 795.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -3229,6 +3229,11 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/tekuta-matna-rtenka-02-d201917/"
 },
+"ADML03": {
+"dop": null,
+"skladem": false,
+"url_dodavatel": ""
+},
 "AVE01": {
 "dop": 435.0,
 "skladem": true,
@@ -3388,6 +3393,11 @@
 "dop": 450.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/toaletni-voda-mystic-moon-pro-chlapce-d316442/"
+},
+"BEARD01": {
+"dop": null,
+"skladem": false,
+"url_dodavatel": ""
 },
 "BEARD03": {
 "dop": 310.0,
@@ -3669,6 +3679,11 @@
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/CC6760/new-genea-rejuvenating-night-cream-50-ml"
 },
+"CC6762": {
+"dop": 299.0,
+"skladem": false,
+"url_dodavatel": "https://www.euronabycerny.com/p/CC6762/luxury-caring-hydrating-body-scrub-for-women-150-ml"
+},
 "CC6763": {
 "dop": 299.0,
 "skladem": true,
@@ -3844,6 +3859,11 @@
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/CC6832/pure-ways-for-him-cool-eau-de-parfum-50-ml"
 },
+"CC6834": {
+"dop": null,
+"skladem": false,
+"url_dodavatel": ""
+},
 "CC6837": {
 "dop": 397.0,
 "skladem": true,
@@ -3893,6 +3913,11 @@
 "dop": 189.0,
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/CC6846/natural-bar-soap-with-lavender-oil-90-g"
+},
+"CC6848": {
+"dop": null,
+"skladem": false,
+"url_dodavatel": ""
 },
 "CC6859": {
 "dop": 335.0,
