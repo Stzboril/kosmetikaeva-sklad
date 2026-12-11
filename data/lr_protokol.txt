@@ -1,6 +1,6 @@
-2026-12-10T05:10+01:00
+2026-12-11T05:24+01:00
 pokus 1
-Stahování: z chatu („importuj sklad od všech dodavatelů“) vestavěným prohlížečem aplikace Claude, AJAX výpis /dataN?data=KategorieProduktyAjax (všechny karty každé kategorie, čteno z DOM); 6 partnerských sad bez „Cena“ vynecháno.
+Stahování: z chatu („importuj všechny sklady od všech dodavatelů“) vestavěným prohlížečem aplikace Claude, AJAX výpis /dataN?data=KategorieProduktyAjax (všechny karty každé kategorie, čteno z DOM); 6 partnerských sad bez „Cena“ vynecháno.
 https://www.lr-czech.com/zdravi – 54 řádků
 https://www.lr-czech.com/krasa – 171 řádků
 https://www.lr-czech.com/aloe-vera-care – 48 řádků
@@ -17,12 +17,9 @@ https://www.lr-czech.com/sera – 17 řádků
 https://www.lr-czech.com/pece-o-telo-zuby – 4 řádků
 https://www.lr-czech.com/specialiste – 37 řádků
 Ověření „není skladem“ (štítek přímo v DOM karty daného kódu):
-20676-101 – ANO
-20826-1 – ANO
 20856-1 – ANO
 23113-101 – ANO
 23114-101 – ANO
 27172-1 – ANO
 28283-1 – ANO
-30734-1 – ANO
-Uloženo 235 produktů LR, z toho není skladem: 8, v akci: 58
+Uloženo 235 produktů LR, z toho není skladem: 5, v akci: 58

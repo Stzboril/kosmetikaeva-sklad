@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-10T06:10+02:00",
+"cas": "2026-12-11T06:24+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -250,7 +250,7 @@
 "20676-101": {
 "cena": 199.0,
 "nazev": "Aloe Vera Hydratační balzám na rty",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "20677-401": {
@@ -334,7 +334,7 @@
 "20826-1": {
 "cena": 789.0,
 "nazev": "Aloe Vera CBD Masážní roll-on",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "20856-1": {
@@ -1114,7 +1114,7 @@
 },
 "cena": null,
 "nazev": "Limitovaný Pečující set s vůní Into Jungle + Into Jungle Roll-on parfém",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "30735-1": {
