@@ -1,0 +1,50 @@
+kod	id_shoptet	viditelny	nazev_cz	ikony
+109741CS	12076	ano	Amway Nutrilite Vitamin C Plus 60 tablet	d_dopl,f_tab,v_c,vegan
+109743CS	12079	ano	Amway Nutrilite Vitamin C Plus rodinné balení 180 tablet	d_dopl,f_tab,v_c,vegan
+110178CZ	12082	ano	Amway Nutrilite Vitamin B Plus 60 tablet	d_dopl,f_tab,v_b
+119797CZ	12085	ano	Amway Nutrilite Vitamin D 90 tablet	d_dopl,f_tab,v_d
+110606CS	12088	ano	Amway Nutrilite Cal Mag D Plus 180 tablet	d_dopl,f_tab,m_ca,m_mg,v_d
+110605CS	12091	ano	Amway Nutrilite Cal Mag D Plus 90 tablet	d_dopl,f_tab,m_ca,m_mg,v_d
+100295CS	12094	ano	Amway Nutrilite Iron Folic Plus 120 tablet	d_dopl,f_tab,m_fe
+100305CS	12097	ano	Amway Nutrilite Biotin C Plus 90 tablet	d_dopl,f_tab,v_c,s_kolag
+A5847CS	12100	ano	Amway Nutrilite Chewable Calcium Magnesium 80 tablet	d_dopl,f_tab,m_ca,m_mg,p_deti
+100930CS	12103	ano	Amway Nutrilite Chewable Multivitamin 120 tablet	d_dopl,f_tab,v_c,v_d,p_deti
+125167CZ	12106	ano	Amway Nutrilite Daily 90 tablet	d_dopl,f_tab,v_c,v_d,m_zn,m_se
+125166CZ	12109	ano	Amway Nutrilite Daily 45 tablet	d_dopl,f_tab,v_c,v_d,m_zn,m_se
+121062D	12112	ano	Amway XS Magnesium Sticks 30 sáčků	d_dopl,f_sacky,m_mg,c_sport
+A0191CS	12115	ano	Amway Nutrilite Coenzyme Q10 60 kapslí	d_dopl,f_kaps,s_q10
+126132CS	12118	ano	Amway Nutrilite Omega-3 Triple Strength 30 kapslí	d_dopl,f_kaps,s_omega,v_e
+100280CS	12121	ano	Amway Nutrilite CLA 500 180 kapslí	d_dopl,f_kaps
+100296CS	12124	ano	Amway Nutrilite Concentrated Fruits and Vegetables 60 tablet	d_dopl,f_tab,s_zelcaj
+A5986CS	12127	ano	Amway Nutrilite Echinacea Plus 120 tablet	d_dopl,f_tab,s_trap
+109705CS	12130	ano	Amway Nutrilite Garlic 120 tablet	d_dopl,f_tab,s_mata
+A8005CS	12133	ano	Amway Nutrilite Ginkgo biloba and DHA 100 kapslí	d_dopl,f_kaps,s_omega
+100108CS	12136	ano	Amway Nutrilite Glucosamine with Boswellia 150 kapslí	d_dopl,f_kaps
+A4042CS	12139	ano	Amway Nutrilite Lecithin E 110 tablet	d_dopl,f_tab,v_e
+101831CZ	12142	ano	Amway Nutrilite Ostropestřec mariánský 60 tablet	d_dopl,f_tab
+A8004CS	12145	ano	Amway Nutrilite Saw Palmetto and Nettle Root Extract 100 kapslí	d_dopl,f_kaps,p_muzi
+124321CS	12148	ano	Amway Nutrilite Vision plus 60 kapslí	d_dopl,f_kaps,v_a,m_zn
+101593CZ	12151	ano	Amway XS Rhodiola Plus 60 tablet	d_dopl,f_tab,v_c,s_zelcaj,c_sport
+122447CS	12154	ano	Amway Nutrilite Kids Omega-3 30 žvýkacích tablet	d_dopl,f_tab,s_omega,v_d,p_deti
+123046CZ	12157	ano	Amway Nutrilite Kids Balíček na podporu imunity Plus 30 sáčků	d_dopl,f_sacky,v_c,v_d,m_zn,p_deti
+128149CZ	12160	ano	Amway Nutrilite Beauty Supplement 60 tablet	d_dopl,f_tab,v_c,m_zn,v_a
+128152CS	12163	ano	Amway Nutrilite OxiBeauty Powder Drink 30 sáčků	d_dopl,f_sacky,v_e
+128151CZ	12166	ano	Amway Nutrilite OxiBeauty Supplement 60 tablet	d_dopl,f_tab
+127620CS	12169	ano	Amway Nutrilite Metabolism plus 60 kapslí	d_dopl,f_kaps,v_b
+128057CZ	12172	ano	Amway Nutrilite Women’s 40+ Support 30 tablet	d_dopl,f_tab,v_d,v_b,m_mg,p_zeny
+120571CZ	12175	ano	Amway Nutrilite Balance Within 30 sáčků	d_dopl,f_sacky,v_b
+128195CZ	12178	ano	Amway Nutrilite Begin Blend 177 g	d_dopl,f_prasek,v_c,m_zn
+110415CS	12181	ano	Amway Nutrilite All Plant Protein 450 g	f_prasek,c_sport
+121576CZ	12184	ano	Amway Nutrilite DOUBLE X standardní balení 186 tablet	d_dopl,f_tab,v_c,v_d,v_a,v_e
+292409CZ	12187	ano	Amway Nutrilite DOUBLE X náhradní náplň 372 tablet	d_dopl,f_tab,v_c,v_d,v_a,v_e
+127731I	12190	ano	Amway XS High Protein Energy Bar s kokosovou příchutí 14 × 50 g	c_sport
+127730I	12193	ano	Amway XS High Protein Energy Bar s příchutí hořké čokolády 14 × 50 g	c_sport
+341520D	12196	ano	Amway XS High Protein Energy Bar s příchutí kávy 14 × 50 g	c_sport
+342765I	12199	ne	Amway XS High Protein Bar čokoláda a banán 12 × 50 g	c_sport,v_d
+321579D	12202	ano	Amway XS High Protein Energy Shake hořká čokoláda 14 sáčků	f_prasek,c_sport,m_mg
+342052D	12205	ano	Amway XS High Protein Energy Shake kapučíno 14 sáčků	f_prasek,c_sport,m_mg
+121606D	12208	ano	Amway XS Hydrolyzed Whey Protein Powder čokoláda 700 g	f_prasek,c_sport
+126754CS	12211	ano	Amway XS Amino Advantage+ meloun 219 g	d_dopl,f_prasek,c_sport
+128619CZ	12214	ano	Amway XS Creatine+ 264 g	d_dopl,f_prasek,c_sport
+121604D	12217	ano	Amway XS Electrolyte Drink pomeranč a limetka 15 sáčků	f_sacky,c_sport
+121602D	12220	ano	Amway XS Pre-Workout Drink citron a limetka 15 sáčků	f_sacky,c_sport
