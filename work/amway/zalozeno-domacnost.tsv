@@ -1,0 +1,60 @@
+kod	id_shoptet	viditelny	nazev_cz	ikony
+EAD5101A	11743	ano	Amway Dávkovací váleček na prací prostředky	prisl,d_prani,opak
+110487G	11746	ano	Amway Láhev s revolverovým uzávěrem 500 ml	prisl,opak
+110483G	11749	ano	Amway Láhev s rozprašovačem	prisl,opak
+103972	11752	ano	Amway Pumpička na 1litrové láhve	prisl,opak
+AD1560	11755	ano	Amway SA8 Pumpička na 4litrové balení pracího prostředku	prisl,d_prani,opak
+117078PC	11758	ano	Amway L.O.C. Čisticí prostředek pro koupelny 500 ml	konc,vodkam,n_koupelna
+117079PC	11761	ano	Amway L.O.C. Kuchyňský čisticí prostředek 500 ml	konc,bezfos,bezchlor,vs_citr,n_kuchyne
+400136	11764	ano	Amway iCook Boční úchyt na hrnce 2 l, 3 l, 4 l, pařák a menší zvýšenou pokličku	prisl,n_kuchyne
+401954Z	11767	ano	Amway iCook Náhradní dlouhá rukojeť k nepřilnavé pánvi 24 a 28 cm	prisl,n_kuchyne
+401962Z	11770	ano	Amway iCook Náhradní skleněná poklice k nepřilnavé pánvi 24 cm	prisl,n_kuchyne
+401956Z	11773	ano	Amway iCook Náhradní skleněná poklice k nepřilnavé pánvi 28 cm	prisl,n_kuchyne
+401955Z	11776	ano	Amway iCook Náhradní postranní rukojeť k nepřilnavé pánvi 28 cm	prisl,n_kuchyne
+400142	11779	ano	Amway iCook Víčka na sadu 3 misek 3 ks	prisl,n_kuchyne
+126664	11782	ano	Amway Cookware Silikonové úchyty 1 pár	prisl,n_kuchyne
+400135	11785	ano	Amway iCook Úchyt na hrnce 1 l, 2 l, 3 l a menší pánev	prisl,n_kuchyne
+400137	11788	ano	Amway iCook Úchyt na nerezovou pokličku hrnců 2 l, 3 l a 4 l	prisl,n_kuchyne
+400141	11791	ano	Amway iCook Úchyt na skleněné pokličky	prisl,n_kuchyne
+400520J	11794	ano	Amway iCook Náhradní rukojeť k woku	prisl,n_kuchyne
+110488PC	11797	ano	Amway Dish Drops Koncentrovaný přípravek na mytí nádobí 1 l	konc,aloe,vs_citr,n_nadobi
+110490E	11800	ano	Amway Dish Drops Scrub Buds nerezové drátěnky 4 ks	n_nadobi,opak,prisl
+109867E	11803	ano	Amway Dish Drops Tablety do myčky na nádobí 60 ks	f_tab,d_mycka,bezfos,bezchlor,bezbarv,bezparf
+101088E	11806	ano	Amway iCook 1litrový hrnec s pokličkou	n_kuchyne
+101085E	11809	ano	Amway iCook 4litrový hrnec s pařákem a dvojitou vložkou	n_kuchyne
+101082E	11812	ano	Amway iCook Čtyřdílná sada pánví s pokličkami 2 l a 3 l	n_kuchyne
+101098CZ	11815	ano	Amway iCook Luxusní rodinná sada nádobí 27 dílů	n_kuchyne
+124694E	11818	ano	Amway iCook Nepřilnavá pánev s pokličkou 24 cm	n_kuchyne
+124695E	11821	ano	Amway iCook Nepřilnavá pánev s pokličkou 28 cm	n_kuchyne
+101084E	11824	ano	Amway iCook Pětidílná sada sauté pánví	n_kuchyne
+126669Z	11827	ano	Amway Cookware Wok 35 cm	n_kuchyne
+125627E	11830	ano	Amway eSpring Přídavný kohoutek – sada pro výměnu	prisl
+127064E	11833	ano	Amway eSpring Náhradní hadičky k rozbočovači	prisl
+127065E	11836	ano	Amway eSpring Rozbočovač pro připojení ke stávajícímu kohoutku	prisl
+WTI0420E	11839	ano	Amway eSpring Adaptér napětí 110–240 V pro starší model	prisl
+WTI0706Z	11842	ano	Amway eSpring Držák filtru pro starší model	prisl
+WTI0417Z	11845	ano	Amway eSpring Elektronický modul 220 V pro starší model	prisl
+102996P	11848	ano	Amway eSpring Montážní sada na stěnu pro starší model	prisl
+100186E	11851	ano	Amway eSpring Náhradní filtr s UV technologií pro starší model	prisl
+WTI0426Z	11854	ano	Amway eSpring O-kroužek držáku filtru pro starší model	prisl
+WTI0423Z	11857	ano	Amway eSpring Obroučka filtru pro starší model	prisl
+WTI0421Z	11860	ano	Amway eSpring Vrchní kryt pro starší model	prisl
+127068E	11863	ano	Amway eSpring Montážní sada na stěnu pro model 2025	prisl
+122943E	11866	ano	Amway eSpring Náhradní uhlíkový filtr e3 pro model 2025	prisl
+WTI1109E	11869	ano	Amway eSpring Napájecí adaptér 110–240 V pro model 2025	prisl
+127063E	11872	ano	Amway eSpring Předřazený filtr pro model 2025	prisl
+109849P	11875	ne	Amway SA8 Premium koncentrovaný prací prášek 3 kg	f_prasek,d_prani,aktbel,derm
+110403E	11878	ano	Amway SA8 Předpírací sprej 400 ml	skvrny,d_prani
+124485E	11881	ne	Amway SA8 Univerzální bělicí prostředek 1 kg	pr_bile,f_prasek,bezchlor,bezfos,bezbarv,konc
+110480P	11884	ano	Amway SA8 Změkčovač tkanin Zahradní květy 1 l	d_avivaz,antist,zehl,konc,bezfos,bezchlor
+102709E	11887	ano	Amway iCook Sada pěti nožů	n_kuchyne
+110479P	11890	ano	Amway SA8 Delicate jemný tekutý prací prostředek 1 l	pr_jemne,d_prani,konc
+124456P	11893	ano	Amway SA8 Color koncentrovaný prací prostředek na barevné a tmavé prádlo 1 l	pr_bar,pr_cerne,d_prani,bezfos,bezbel,konc
+110478PC	11896	ano	Amway SA8 Tekutý koncentrovaný prací prostředek 4 l	konc,d_prani,bezfos,bezbel,derm
+120536PC	11899	ano	Amway SA8 Baby tekutý prací prostředek se změkčujícím účinkem 1 l	pr_det,d_prani,zmekci,konc,derm
+117080PC	11902	ano	Amway L.O.C. Čisticí prostředek na sklo 500 ml	konc,bezfos,bezchlor,vs_citr,n_sklo,d_okna
+E0014E	11905	ano	Amway Čisticí přípravek na trouby 500 ml	f_gel,n_kuchyne,d_spec
+329780	11908	ano	Amway eSpring Nerezová láhev s nádobkou ve víčku 500 ml	opak
+122941W	11911	ano	Amway eSpring Zařízení na úpravu pitné vody s přídavným kohoutkem (model 2025)	n_kuchyne
+122940W	11914	ano	Amway eSpring Zařízení na úpravu pitné vody s rozbočovačem (model 2025)	n_kuchyne
+E0001PC	11917	ano	Amway L.O.C. Víceúčelový čisticí prostředek 1 l	konc,bezfos,bezchlor,biorozl,d_univ
