@@ -65,15 +65,15 @@ window.KEA = window.KEA || {};
     hlavice:    { kat: [1768, KOS], heu: 2544, zbo: 4543, f: { 1132: 157 } },
     sadaust:    { kat: [1768, KOS], heu: 1448, zbo: 2828, f: { 1132: 157 } },
     // Výživa (Doplňky stravy 1687 › Vitamíny a minerály 1708, Imunitní systém 1918, Sportovní výživa 1951, Kontrola hmotnosti 1954)
-    vit:      { kat: [1708, DOPL], heu: 1544, zbo: 354 },
-    imun:     { kat: [1918, 1708, DOPL], heu: 1544, zbo: 354 },
-    dopl:     { kat: [DOPL], heu: 1544, zbo: 354 },
-    kloub:    { kat: [DOPL], heu: 1544, zbo: 1647 },
-    probio:   { kat: [DOPL], heu: 1544, zbo: 3749 },
-    deti:     { kat: [1708, DOPL], heu: 1544, zbo: 354 },
-    sportmin: { kat: [1951, 1708, DOPL], heu: 1544, zbo: 354 },
-    sportost: { kat: [1951, DOPL], heu: 2035, zbo: 354 },
-    protein:  { kat: [1951, DOPL], heu: 2036, zbo: 1649 }
+    vit:      { kat: [1708, DOPL], heu: 1544, zbo: 354, dph: 12 },
+    imun:     { kat: [1918, 1708, DOPL], heu: 1544, zbo: 354, dph: 12 },
+    dopl:     { kat: [DOPL], heu: 1544, zbo: 354, dph: 12 },
+    kloub:    { kat: [DOPL], heu: 1544, zbo: 1647, dph: 12 },
+    probio:   { kat: [DOPL], heu: 1544, zbo: 3749, dph: 12 },
+    deti:     { kat: [1708, DOPL], heu: 1544, zbo: 354, dph: 12 },
+    sportmin: { kat: [1951, 1708, DOPL], heu: 1544, zbo: 354, dph: 12 },
+    sportost: { kat: [1951, DOPL], heu: 2035, zbo: 354, dph: 12 },
+    protein:  { kat: [1951, DOPL], heu: 2036, zbo: 1649, dph: 12 }
   };
   // kód → [typ, balení (množství, jednotka: ml|g|tableta|null), filtr Objem (id hodnoty) | null, text Objem/Hmotnost]
   const P = {
@@ -225,6 +225,7 @@ window.KEA = window.KEA || {};
     fd.set('manufacturerId', String(ZNACKA)); fd.set('visibility', '0'); fd.set('code', x.code);
     fd.set('pricelistPrice[1]', String(Math.round(ucet * 1.15))); fd.set('standardPrice', ''); fd.set('purchasePrice', String(ucet).replace('.', ','));
     fd.set('actionPrice', ''); fd.set('actionFrom', ''); fd.set('actionUntil', '');
+    if (c.dph === 12) { fd.set('pricelistVatRate[1]', '1:1'); fd.set('purchasePriceVatRate', '1:12'); } // doplňky stravy a potraviny 12 %
     fd.set('stocksAmount[1]', skladem ? '20' : '0'); fd.set('availabilityId', '-4');
     if (c.bal) { fd.set('packageAmount', String(c.bal[0])); fd.set('packageUnitId', String(UNIT[c.bal[1]])); fd.set('measureAmount', '100'); fd.set('measureUnitId', String(UNIT[c.bal[1]])); }
     else { fd.set('packageAmount', ''); fd.set('packageUnitId', ''); fd.set('measureAmount', ''); fd.set('measureUnitId', ''); }
