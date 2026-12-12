@@ -1585,7 +1585,8 @@
 "v": [
 [
 "vyz",
-"auto"
+"auto",
+"auto+<p>ZLOŽENIE: sladidlá (xylitol (pšenica), steviol-glykozidy zo stévie), inulín, maltodextrín, kyseliny (kyselina jablčná, kyselina citrónová), prírodné arómy, extrakt z rumančeka (Matricaria recutita L. 1,3 % a Chamaemelum nobile, okvetné lístky a púčiky 0,1 %), extrakt z čiernych ríbezlí (Ribes nigrum L., ovocie 0,5 %), farbivo (antokyány), extrakt zo spiruliny 0,4 %, trehalóza***, triglyceridy so stredne dlhým reťazcom, D-alfa-tokoferylacetát, modifikovaný škrob, protihrudkujúca látka (oxid kremičitý), regulátor kyslosti (citrany sodné), antioxidant (kyselina L-askorbová).</p><p>*** trehalóza je zdrojom glukózy</p>"
 ]
 ],
 "o": [
@@ -1904,7 +1905,10 @@
 "Obsahuje sóju a lepok (pšenica)"
 ]
 ],
-"nv": "auto",
+"nv": [
+"auto",
+"<p>Podľa potreby pridajte jednu vrchovatú 15 ml lyžicu prášku (približne 10 g) do vody, mlieka alebo iného nápoja jeden alebo viackrát denne. Dôkladne premiešajte alebo silno pretrepte v pevne uzavretej nádobe 1 minútu. Takisto môžete prášok nasypať do cereálií alebo primiešať do polievok, šalátov a ďalších jedál.</p>"
+],
 "nvt": "davk",
 "nu": [
 "<p>Není vhodné pro děti do 3 let. Nádobu důkladně uzavírejte. Uchovávejte na chladném, suchém místě. Výrobek obsahuje přírodní složky z rostlin a může při přepravě sesednout. Čistá hmotnost je zaručena. Hlavní význam má pestrá a vyvážená strava a zdravý životní styl.</p>",

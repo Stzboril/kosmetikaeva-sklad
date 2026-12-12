@@ -40,7 +40,7 @@ window.KEA = window.KEA || {};
     for (const v of (x.v || [])) {
       const [key, czIds, skIds, from] = v;
       const ids = L === 'cs' ? czIds : (skIds || czIds);
-      let inner = ids === 'auto' ? auto(src, from || x.c, (key === 'slozeni' || key === 'vyz') ? 'slozeni' : key) : typeof ids === 'string' ? ids : bloky(src, from || x.c, ids);
+      let inner = (typeof ids === 'string' && ids.startsWith('auto+')) ? ids.slice(5) + auto(src, from || x.c, 'slozeni') : ids === 'auto' ? auto(src, from || x.c, (key === 'slozeni' || key === 'vyz') ? 'slozeni' : key) : typeof ids === 'string' ? ids : bloky(src, from || x.c, ids);
       if (key === 'nebezp' && x.hz) inner += '<div class="product-icons" data-icons="' + x.hz + '">&nbsp;</div>';
       parts.push(det(T[key][li], inner));
     }

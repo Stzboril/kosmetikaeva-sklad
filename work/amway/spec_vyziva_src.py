@@ -344,7 +344,8 @@ add('128152CS', 'dopl', ['Amway Nutrilite OxiBeauty Powder Drink 30 sáčků', '
       '1 vrecúško denne do 150 – 250 ml vody', '30 vrecúšok na 30 dní']],
     ['Balení: 30 sáčků (na 30 dní)', 'Balenie: 30 vrecúšok (na 30 dní)'],
     ['Nutrilite OxiBeauty Powder Drink – nápoj s vitaminem E, heřmánkem a černým rybízem. 30 sáčků na 30 dní.',
-     'Nutrilite OxiBeauty Powder Drink – nápoj s vitamínom E, harmančekom a čiernymi ríbezľami. 30 vrecúšok na 30 dní.'], forma='sac')
+     'Nutrilite OxiBeauty Powder Drink – nápoj s vitamínom E, harmančekom a čiernymi ríbezľami. 30 vrecúšok na 30 dní.'],
+    v=[['vyz', 'auto', 'auto+<p>ZLOŽENIE: sladidlá (xylitol (pšenica), steviol-glykozidy zo stévie), inulín, maltodextrín, kyseliny (kyselina jablčná, kyselina citrónová), prírodné arómy, extrakt z rumančeka (Matricaria recutita L. 1,3 % a Chamaemelum nobile, okvetné lístky a púčiky 0,1 %), extrakt z čiernych ríbezlí (Ribes nigrum L., ovocie 0,5 %), farbivo (antokyány), extrakt zo spiruliny 0,4 %, trehalóza***, triglyceridy so stredne dlhým reťazcom, D-alfa-tokoferylacetát, modifikovaný škrob, protihrudkujúca látka (oxid kremičitý), regulátor kyslosti (citrany sodné), antioxidant (kyselina L-askorbová).</p><p>*** trehalóza je zdrojom glukózy</p>']], forma='sac')
 add('128151CZ', 'dopl', ['Amway Nutrilite OxiBeauty Supplement 60 tablet', 'Amway Nutrilite OxiBeauty Supplement 60 tabliet'],
     ['Ranní tablety s mědí, aronií a šalvějí', 'Ranné tablety s meďou, aróniou a šalviou'],
     ['<strong>Nutrilite™ OxiBeauty™ Supplement</strong> se užívá ráno – dvě tablety obsahují měď, 200 mg výtažku z aronie a 27 mg výtažku ze šalvěje (komplex PhytoVibrant™). Měď přispívá k ochraně buněk před oxidativním stresem.',
@@ -418,6 +419,7 @@ add('110415CS', 'sport', ['Amway Nutrilite All Plant Protein 450 g', 'Amway Nutr
     ['Hmotnost: 450 g', 'Hmotnosť: 450 g'],
     ['Nutrilite All Plant Protein – rostlinný protein ze sóji, pšenice a hrachu, 8 g bílkovin v porci. 450 g.',
      'Nutrilite All Plant Protein – rastlinný proteín zo sóje, pšenice a hrachu, 8 g bielkovín v porcii. 450 g.'],
+    nv=['auto', '<p>Podľa potreby pridajte jednu vrchovatú 15 ml lyžicu prášku (približne 10 g) do vody, mlieka alebo iného nápoja jeden alebo viackrát denne. Dôkladne premiešajte alebo silno pretrepte v pevne uzavretej nádobe 1 minútu. Takisto môžete prášok nasypať do cereálií alebo primiešať do polievok, šalátov a ďalších jedál.</p>'],
     nu=['<p>Není vhodné pro děti do 3 let. Nádobu důkladně uzavírejte. Uchovávejte na chladném, suchém místě. Výrobek obsahuje přírodní složky z rostlin a může při přepravě sesednout. Čistá hmotnost je zaručena. Hlavní význam má pestrá a vyvážená strava a zdravý životní styl.</p>', 'auto'], forma='pra')
 DX_U = ['<strong>Nutrilite™ DOUBLE X™</strong> je multivitaminový doplněk stravy ze tří druhů tablet – s vitaminy, s minerálními látkami a s fytonutrienty z rostlin všech pěti barevných skupin. Rostlinné složky pocházejí z farem Nutrilite™ nebo s certifikací NutriCert™. Vitamin C a vitamin D přispívají k normální funkci imunitního systému.',
         '<strong>Nutrilite™ DOUBLE X™</strong> je multivitamínový doplnok stravy z troch druhov tabliet – s vitamínmi, s minerálnymi látkami a s fytonutrientmi z rastlín všetkých piatich farebných skupín. Rastlinné zložky pochádzajú z fariem Nutrilite™ alebo s certifikáciou NutriCert™. Vitamín C a vitamín D prispievajú k normálnej funkcii imunitného systému.']
