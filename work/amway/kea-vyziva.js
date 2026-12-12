@@ -11,7 +11,7 @@ window.KEA = window.KEA || {};
   const WARN_ANY = /(mimo dosah|náhradou pestré|náhradou pestrej|nepřekračujte|neprekračujte|nevhodné pro|nevhodné pre|těhotn|tehotn|kojící|dojčiac|poraďte se s lékařem|poraďte sa s lekárom|po poradě s lékařem|po porade s lekárom|chladném a suchém|chladnom a suchom|pevně zavírejte|pevne zatvárajte|hlavní význam má|hlavný význam má|obsahuje kofein|obsahuje kofeín|zvýšený obsah kofeinu|zvýšený obsah kofeínu|alergen)/i;
   const DOS_START = /^(užívejte|užívajte|užívat|užívať|doporučen[éá] dávk|odporúčan[éá] dávk|dávkování:|dávkovanie:|\d+(,\d+)? ?(tablet|kapsl|sáč|tyčin|odměr|odmerk|lžič|lyžič|g |ml)|1x|2x|rozmíchejte|rozmiešajte|smíchejte|zmiešajte|nasypte|vsypte|přidejte|pridajte|dospělí|dospelí|děti|deti)/i;
   const CLAIM = /(přispív|prispiev|podporuj|podporu |pomáhá|pomáha|posiluj|posilň|chrání|chráni|imunit|antioxida|volným radik|voľným radik)/i;
-  const isComp = b => /(slož|zlož|výživov|nutri|obsah živin)/i.test(b.h || '');
+  const isComp = b => b.id[0] !== 'o' && /(slož|zlož|výživov|výživn|nutričn|obsah živin)/i.test(b.h || '');
   function items(blocks) {
     const out = [];
     for (const b of blocks) {
@@ -36,7 +36,7 @@ window.KEA = window.KEA || {};
     const compBlocks = new Set();
     for (const b of blocks) {
       const hasTab = /<table/i.test(b.html), hasSlo = /(SLOŽENÍ|ZLOŽENIE|Složení:|Zloženie:)/.test(b.html);
-      if (isComp(b) || hasTab || hasSlo) compBlocks.add(b.id);
+      if (b.id[0] !== 'o' && (isComp(b) || hasTab || hasSlo)) compBlocks.add(b.id);
     }
     // 2) dávkování a upozornění
     let mode = null;
@@ -50,7 +50,7 @@ window.KEA = window.KEA || {};
       if (compBlocks.has(x.b) && x.tag !== 'LI' && !WARN_START.test(t)) { mode = null; continue; }
       if (WARN_START.test(t)) { mode = 'warn'; }
       if (mode === 'dos' && LBL_ANY.test(t) && !DOS_START.test(t) && !WARN_ANY.test(t)) { mode = null; continue; }
-      if (mode === 'dos' && WARN_ANY.test(t) && !DOS_START.test(t)) mode = 'warn';
+      if (mode === 'dos' && WARN_START.test(t)) mode = 'warn';
       if (!mode && DOS_START.test(t) && t.length < 400 && !CLAIM.test(t)) mode = 'dos1';
       if (mode === 'dos' || mode === 'dos1') { res.davkovani.push(x.html); x.used = 1; if (mode === 'dos1') mode = null; continue; }
       if (mode === 'warn') {
