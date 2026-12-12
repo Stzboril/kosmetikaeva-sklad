@@ -5,7 +5,7 @@ window.KEA = window.KEA || {};
   const SABLONA = 9726;          // skrytý vzor (kopie je hned skrytá)
   const ZNACKA = 55;             // Amway
   // kategorie e-shopu: [výchozí, …další], Heureka, Zboží, filtry {idHodnoty: idParametru}
-  const KOS = 1693, DOM = 1690, PRANI = 1717, NADOBI_MYTI = 1720, KUCH_NADOBI = 1945, VODA = 1948;
+  const KOS = 1693, DOPL = 1687, DOM = 1690, PRANI = 1717, NADOBI_MYTI = 1720, KUCH_NADOBI = 1945, VODA = 1948;
   const K_ = {
     aplik:    { kat: [1741, DOM], heu: 465, zbo: 5478 },
     pumpa:    { kat: [1741, DOM], heu: 4940, zbo: 5478 },
@@ -63,7 +63,17 @@ window.KEA = window.KEA || {};
     kartacek:   { kat: [1768, KOS], heu: 1460, zbo: 4542, f: { 1132: 157 } },
     elkart:     { kat: [1768, KOS], heu: 187, zbo: 205, f: { 1132: 157 } },
     hlavice:    { kat: [1768, KOS], heu: 2544, zbo: 4543, f: { 1132: 157 } },
-    sadaust:    { kat: [1768, KOS], heu: 1448, zbo: 2828, f: { 1132: 157 } }
+    sadaust:    { kat: [1768, KOS], heu: 1448, zbo: 2828, f: { 1132: 157 } },
+    // Výživa (Doplňky stravy 1687 › Vitamíny a minerály 1708, Imunitní systém 1918, Sportovní výživa 1951, Kontrola hmotnosti 1954)
+    vit:      { kat: [1708, DOPL], heu: 1544, zbo: 354 },
+    imun:     { kat: [1918, 1708, DOPL], heu: 1544, zbo: 354 },
+    dopl:     { kat: [DOPL], heu: 1544, zbo: 354 },
+    kloub:    { kat: [DOPL], heu: 1544, zbo: 1647 },
+    probio:   { kat: [DOPL], heu: 1544, zbo: 3749 },
+    deti:     { kat: [1708, DOPL], heu: 1544, zbo: 354 },
+    sportmin: { kat: [1951, 1708, DOPL], heu: 1544, zbo: 354 },
+    sportost: { kat: [1951, DOPL], heu: 2035, zbo: 354 },
+    protein:  { kat: [1951, DOPL], heu: 2036, zbo: 1649 }
   };
   // kód → [typ, balení (množství, jednotka: ml|g|tableta|null), filtr Objem (id hodnoty) | null, text Objem/Hmotnost]
   const P = {
@@ -138,11 +148,50 @@ window.KEA = window.KEA || {};
     '124110E': ['kartacek', null, null, ['Balení', '4 ks']],
     '125897D': ['mydlotuhe', [900, 'g'], null, ['Balení', '6 × 150 g']],
     '125894CS': ['mydlotek', [250, 'ml'], 1156, ['Objem', '250 ml']],
-    '126855E': ['mydlotek', [400, 'ml'], 1168, ['Objem', '400 ml']]
+    '126855E': ['mydlotek', [400, 'ml'], 1168, ['Objem', '400 ml']],
+    // Výživa: [typ, balení, objem, text, další filtry {idHodnoty: idParametru}]
+    '109741CS': ['imun', null, null, ['Balení', '60 tablet'], { 1132: 157, 1210: 169 }],
+    '109743CS': ['imun', null, null, ['Balení', '180 tablet'], { 1132: 157, 1210: 169 }],
+    '110178CZ': ['vit', null, null, ['Balení', '60 tablet'], { 1132: 157, 1210: 169 }],
+    '119797CZ': ['vit', null, null, ['Balení', '90 tablet'], { 1132: 157, 1210: 169 }],
+    '110606CS': ['vit', null, null, ['Balení', '180 tablet'], { 1132: 157, 1210: 169 }],
+    '110605CS': ['vit', null, null, ['Balení', '90 tablet'], { 1132: 157, 1210: 169 }],
+    '100295CS': ['vit', null, null, ['Balení', '120 tablet'], { 1132: 157, 1210: 169 }],
+    '100305CS': ['vit', null, null, ['Balení', '90 tablet'], { 1132: 157, 1210: 169 }],
+    'A5847CS': ['deti', null, null, ['Balení', '80 tablet'], { 1255: 157, 1210: 169 }],
+    '100930CS': ['deti', null, null, ['Balení', '120 tablet'], { 1255: 157, 1210: 169 }],
+    '125167CZ': ['vit', null, null, ['Balení', '90 tablet'], { 1132: 157, 1210: 169 }],
+    '125166CZ': ['vit', null, null, ['Balení', '45 tablet'], { 1132: 157, 1210: 169 }],
+    '121062D': ['sportmin', null, null, ['Balení', '30 sáčků'], { 1132: 157, 1471: 169 }],
+    'A0191CS': ['dopl', null, null, ['Balení', '60 kapslí'], { 1132: 157, 1171: 169 }],
+    '126132CS': ['dopl', null, null, ['Balení', '30 kapslí'], { 1132: 157, 1171: 169 }],
+    '100280CS': ['dopl', null, null, ['Balení', '180 kapslí'], { 1132: 157, 1171: 169 }],
+    '100296CS': ['dopl', null, null, ['Balení', '60 tablet'], { 1132: 157, 1210: 169 }],
+    'A5986CS': ['dopl', null, null, ['Balení', '120 tablet'], { 1132: 157, 1210: 169 }],
+    '109705CS': ['dopl', null, null, ['Balení', '120 tablet'], { 1132: 157, 1210: 169 }],
+    'A8005CS': ['dopl', null, null, ['Balení', '100 kapslí'], { 1132: 157, 1171: 169 }],
+    '100108CS': ['kloub', null, null, ['Balení', '150 kapslí'], { 1132: 157, 1171: 169 }],
+    'A4042CS': ['vit', null, null, ['Balení', '110 tablet'], { 1132: 157, 1210: 169 }],
+    '101831CZ': ['dopl', null, null, ['Balení', '60 tablet (46 g)'], { 1132: 157, 1210: 169 }],
+    'A8004CS': ['dopl', null, null, ['Balení', '100 kapslí'], { 1135: 157, 1171: 169 }],
+    '124321CS': ['vit', null, null, ['Balení', '60 kapslí'], { 1132: 157, 1171: 169 }],
+    '101593CZ': ['sportost', null, null, ['Balení', '60 tablet'], { 1132: 157, 1210: 169 }],
+    '122447CS': ['deti', null, null, ['Balení', '30 žvýkacích tablet (45 g)'], { 1255: 157, 1210: 169 }],
+    '123046CZ': ['deti', null, null, ['Balení', '30 sáčků po 1 g'], { 1255: 157, 1471: 169 }],
+    '128149CZ': ['dopl', null, null, ['Balení', '60 tablet (na 30 dní)'], { 1132: 157, 1210: 169 }],
+    '128152CS': ['dopl', null, null, ['Balení', '30 sáčků (na 30 dní)'], { 1132: 157, 1471: 169 }],
+    '128151CZ': ['dopl', null, null, ['Balení', '60 tablet (na 30 dní)'], { 1132: 157, 1210: 169 }],
+    '127620CS': ['dopl', null, null, ['Balení', '60 kapslí (na 1 měsíc)'], { 1132: 157, 1171: 169 }],
+    '128057CZ': ['vit', null, null, ['Balení', '30 tablet'], { 1117: 157, 1210: 169 }],
+    '120571CZ': ['probio', null, null, ['Balení', '30 sáčků'], { 1132: 157, 1471: 169 }],
+    '128195CZ': ['dopl', [177, 'g'], null, ['Balení', '177 g (na 30 dní)'], { 1132: 157, 1432: 169 }],
+    '110415CS': ['protein', [450, 'g'], null, ['Hmotnost', '450 g'], { 1132: 157, 1432: 169 }],
+    '121576CZ': ['vit', null, null, ['Balení', '186 tablet na 31 dní, krabička a 3 sáčky'], { 1132: 157, 1210: 169 }],
+    '292409CZ': ['vit', null, null, ['Balení', '372 tablet na 2 × 31 dní, bez krabičky'], { 1132: 157, 1210: 169 }]
   };
   const UNIT = { ml: -10, g: -7, tableta: -18 };
   const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, ' a ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  K.cfg = code => { const p = P[code]; if (!p) return null; return { typ: p[0], ...K_[p[0]], bal: p[1] || null, objem: p[2] || null, text: p[3] || null }; };
+  K.cfg = code => { const p = P[code]; if (!p) return null; return { typ: p[0], ...K_[p[0]], bal: p[1] || null, objem: p[2] || null, text: p[3] || null, f2: p[4] || null }; };
   async function formular(url) {
     const h = await fetch(url).then(r => r.text());
     const f = new DOMParser().parseFromString(h, 'text/html');
@@ -185,7 +234,7 @@ window.KEA = window.KEA || {};
     fd.set('internalNote', 'Amway ' + x.code + ' – založeno 12. 12. 2026 (Claude), nákupní = cena z účtu Amway');
     fd.delete('pageId[]'); for (const k of c.kat) fd.append('pageId[]', String(k)); fd.set('defaultCategoryId', String(c.kat[0]));
     for (const k of [...fd.keys()]) if (/^informationParameterId/.test(k)) fd.delete(k);
-    const f = { ...(c.f || {}) }; if (c.objem) f[c.objem] = 166;
+    const f = { ...(c.f || {}), ...(c.f2 || {}) }; if (c.objem) f[c.objem] = 166;
     for (const [hid, pid] of Object.entries(f)) fd.set('informationParameterId[' + hid + ']', String(pid));
     for (const k of ['textPropertyName[]', 'textPropertyValue[]', 'textPropertyDescription[]', 'relatedProducts[]', 'alternativeProducts[]', 'productGifts[]']) fd.delete(k);
     const tp = []; if (c.text) tp.push(c.text); tp.push(['Výrobce', 'Amway']);
