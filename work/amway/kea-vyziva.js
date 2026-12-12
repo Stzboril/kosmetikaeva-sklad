@@ -49,6 +49,7 @@ window.KEA = window.KEA || {};
       if (sl) { mode = /upozorn/i.test(sl[0]) ? 'warn' : 'dos'; res[mode === 'dos' ? 'davkovani' : 'upozorneni'].push('<p>' + sl[1].replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</p>'); x.used = 1; continue; }
       if (compBlocks.has(x.b) && x.tag !== 'LI' && !WARN_START.test(t)) { mode = null; continue; }
       if (WARN_START.test(t)) { mode = 'warn'; }
+      if (mode === 'dos' && LBL_ANY.test(t) && !DOS_START.test(t) && !WARN_ANY.test(t)) { mode = null; continue; }
       if (mode === 'dos' && WARN_ANY.test(t) && !DOS_START.test(t)) mode = 'warn';
       if (!mode && DOS_START.test(t) && t.length < 400 && !CLAIM.test(t)) mode = 'dos1';
       if (mode === 'dos' || mode === 'dos1') { res.davkovani.push(x.html); x.used = 1; if (mode === 'dos1') mode = null; continue; }
