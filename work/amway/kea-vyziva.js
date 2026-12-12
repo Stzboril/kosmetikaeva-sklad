@@ -64,7 +64,7 @@ window.KEA = window.KEA || {};
       for (const e of [...root.children]) {
         const t = norm(e.textContent);
         if (WARN_START.test(t) || LBL_DOS.test(t) || LBL_WARN.test(t) || splitLabel(t)) continue;
-        if (e.tagName !== 'TABLE' && CLAIM.test(t) && !/^(SLOŽENÍ|ZLOŽENIE|\*)/i.test(t)) { res.pozn.push('tvrzení ve složení vynecháno: ' + t.slice(0, 80)); continue; }
+        if (e.tagName !== 'TABLE' && CLAIM.test(t) && !/^(SLOŽENÍ|ZLOŽENIE|PRÍSADY|SLOŽKY|ZLOŽKY|\*)/i.test(t) && (t.match(/,/g) || []).length < 5) { res.pozn.push('tvrzení ve složení vynecháno: ' + t.slice(0, 80)); continue; }
         if (res.davkovani.includes(e.outerHTML) || res.upozorneni.includes(e.outerHTML)) continue;
         res.slozeni.push(e.outerHTML);
       }
