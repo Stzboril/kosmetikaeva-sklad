@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 12.12.2026 v 05:32.
+Kontrola u dodavatelů proběhla 12.12.2026 v 20:36.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 421 viditelných produktů
@@ -6,23 +6,7 @@ Kontrola u dodavatelů proběhla 12.12.2026 v 05:32.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (15 produktů)
-
-- ✅ zase skladem → 20 ks: [LR Aloe Vera Hydratační Balzám na Rty 4,8g](https://www.kosmetikaeva.eu/usta-a-zuby/lr-aloe-vera-tycinka-na-rty-4-8g/) (20676)
-- ✅ zase skladem → 20 ks: [LR Aloe Vera CBD Masážní roll-on 50 ml](https://www.kosmetikaeva.eu/cbd/lr-aloe-vera-cbd-masazni-roll-on-550-ml/) (20826 - 1)
-- ✅ zase skladem → 20 ks: [Essens Home Perfume - Silken Motion 150 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/essens-home-perfume-silken-motion-150-ml/) (HPS08)
-- ✅ zase skladem → 20 ks: [Essens m046 parfém pánský 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfem-m046-50-ml/) (M04650X)
-- ✅ zase skladem → 20 ks: [Essens m903 parfém pánský 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfem-m903-50-ml/) (M90350X)
-- ✅ zase skladem → 20 ks: [Essens Second Skin podkladová báze pod make-up 30 ml](https://www.kosmetikaeva.eu/oblicej-2/essens-second-skin-podkladova-baze-pod-make-up-30-ml/) (SSPRIM01)
-- ✅ zase skladem → 20 ks: [Essens w124 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w124-50-ml/) (W12450)
-- ✅ zase skladem → 20 ks: [Essens w200 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w200-50-ml/) (W20050X)
-- ✅ zase skladem → 20 ks: [Essens w201 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w201-50-ml/) (W20150X)
-- ✅ zase skladem → 20 ks: [Essens Passenger Princess parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-passenger-princess-50-ml/) (W91450X)
-- ❌ není skladem → 0 ks: [LR Into Jungle parfémovaná voda pánská Objem: 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/lr-into-jungle-edp-pro-muze/?variantId=54435) (30711-1)
-- ❌ Nedostupné → 0 ks: [Essens Klasická matná rtěnka 08 3,5 g](https://www.kosmetikaeva.eu/rty/essens-klasicka-matna-rtenka-08/) (CLASSY08N)
-- ❌ Nedostupné → 0 ks: [Essens Ultrasonický aroma difuzér - bílý](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/essens-ultrasonicky-aroma-difuzer-bily/) (ESOIL97)
-- ❌ Nedostupné → 0 ks: [Essens Tekuté oční stíny 04 6 ml](https://www.kosmetikaeva.eu/oci/essens-tekute-ocni-stiny-04-6-ml/) (LGEYE04)
-- ❌ dodavatel ho nenašel → 0 ks: [Essens Set Aloe Vera Soft Spray 3 × 100 ml](https://www.kosmetikaeva.eu/specialni-pece/essens-set-aloe-vera-soft-spray-3--100-ml/) (SAVE05)
+Beze změn – sklad na e-shopu odpovídá dodavatelům.
 
 ## Ceny ke schválení
 
