@@ -73,7 +73,10 @@ window.KEA = window.KEA || {};
     deti:     { kat: [1708, DOPL], heu: 1544, zbo: 354, dph: 12 },
     sportmin: { kat: [1951, 1708, DOPL], heu: 1544, zbo: 354, dph: 12 },
     sportost: { kat: [1951, DOPL], heu: 2035, zbo: 354, dph: 12 },
-    protein:  { kat: [1951, DOPL], heu: 2036, zbo: 1649, dph: 12 }
+    protein:  { kat: [1951, DOPL], heu: 2036, zbo: 1649, dph: 12 },
+    bar:      { kat: [1951, DOPL], heu: 3424, zbo: 1644, dph: 12 },
+    shake:    { kat: [1951, DOPL], heu: 2036, zbo: 1654, dph: 12 },
+    iont:     { kat: [1951, DOPL], heu: 2030, zbo: 1653, dph: 12 }
   };
   // kód → [typ, balení (množství, jednotka: ml|g|tableta|null), filtr Objem (id hodnoty) | null, text Objem/Hmotnost]
   const P = {
@@ -187,7 +190,18 @@ window.KEA = window.KEA || {};
     '128195CZ': ['dopl', [177, 'g'], null, ['Balení', '177 g (na 30 dní)'], { 1132: 157, 1432: 169 }],
     '110415CS': ['protein', [450, 'g'], null, ['Hmotnost', '450 g'], { 1132: 157, 1432: 169 }],
     '121576CZ': ['vit', null, null, ['Balení', '186 tablet na 31 dní, krabička a 3 sáčky'], { 1132: 157, 1210: 169 }],
-    '292409CZ': ['vit', null, null, ['Balení', '372 tablet na 2 × 31 dní, bez krabičky'], { 1132: 157, 1210: 169 }]
+    '292409CZ': ['vit', null, null, ['Balení', '372 tablet na 2 × 31 dní, bez krabičky'], { 1132: 157, 1210: 169 }],
+    '127731I': ['bar', null, null, ['Balení', '14 tyčinek × 50 g (700 g)'], { 1132: 157 }],
+    '127730I': ['bar', null, null, ['Balení', '14 tyčinek × 50 g (700 g)'], { 1132: 157 }],
+    '341520D': ['bar', null, null, ['Balení', '14 tyčinek × 50 g (700 g)'], { 1132: 157 }],
+    '342765I': ['bar', null, null, ['Balení', '12 tyčinek × 50 g (600 g)'], { 1132: 157 }],
+    '321579D': ['shake', null, null, ['Balení', '14 sáčků × 67,1 g (939 g)'], { 1132: 157, 1432: 169 }],
+    '342052D': ['shake', null, null, ['Balení', '14 sáčků × 68,2 g'], { 1132: 157, 1432: 169 }],
+    '121606D': ['protein', [700, 'g'], null, ['Hmotnost', '700 g'], { 1132: 157, 1432: 169 }],
+    '126754CS': ['sportost', [219, 'g'], null, ['Hmotnost', '219 g'], { 1132: 157, 1432: 169 }],
+    '128619CZ': ['sportost', [264, 'g'], null, ['Hmotnost', '264 g (60 porcí)'], { 1132: 157, 1432: 169 }],
+    '121604D': ['iont', null, null, ['Balení', '15 sáčků × 25 g (375 g)'], { 1132: 157, 1471: 169 }],
+    '121602D': ['sportost', null, null, ['Balení', '15 sáčků × 30 g (450 g)'], { 1132: 157, 1471: 169 }]
   };
   const UNIT = { ml: -10, g: -7, tableta: -18 };
   const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, ' a ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
