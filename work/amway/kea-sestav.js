@@ -14,7 +14,7 @@ window.KEA = window.KEA || {};
     tech: ['Technické údaje', 'Technické údaje']
   };
   const H3 = ['Detailní popis produktu', 'Podrobný popis'];
-  const DISTR = ['<strong>Distributor:</strong> Amway Česká republika a Slovensko, s.r.o.', '<strong>Distribútor:</strong> Amway Česká republika a Slovensko, s.r.o.'];
+  const DISTR = ['<strong>Distributor:</strong> Amway Česká republika a Slovensko s.r.o., Jankovcova 1596/14a, 170 00 Praha 7 - Holešovice', '<strong>Distribútor:</strong> Amway Česká republika a Slovensko s.r.o., Jankovcova 1596/14a, 170 00 Praha 7 - Holešovice, Česká republika'];
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const det = (title, inner) => '<details><summary>' + title + '</summary>' + inner + '</details>';
   function bloky(src, code, ids) {
