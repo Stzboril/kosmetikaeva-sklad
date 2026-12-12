@@ -5,7 +5,7 @@ window.KEA = window.KEA || {};
   const SABLONA = 9726;          // skrytý vzor (kopie je hned skrytá)
   const ZNACKA = 55;             // Amway
   // kategorie e-shopu: [výchozí, …další], Heureka, Zboží, filtry {idHodnoty: idParametru}
-  const DOM = 1690, PRANI = 1717, NADOBI_MYTI = 1720, KUCH_NADOBI = 1945, VODA = 1948;
+  const KOS = 1693, DOM = 1690, PRANI = 1717, NADOBI_MYTI = 1720, KUCH_NADOBI = 1945, VODA = 1948;
   const K_ = {
     aplik:    { kat: [1741, DOM], heu: 465, zbo: 5478 },
     pumpa:    { kat: [1741, DOM], heu: 4940, zbo: 5478 },
@@ -35,7 +35,35 @@ window.KEA = window.KEA || {};
     espring:  { kat: [VODA, DOM], heu: 220, zbo: 5585 },
     filtr:    { kat: [VODA, DOM], heu: 6982, zbo: 1474 },
     vodadil:  { kat: [VODA, DOM], heu: 213, zbo: 1474 },
-    lahev:    { kat: [VODA, DOM], heu: 2502, zbo: 1499 }
+    lahev:    { kat: [VODA, DOM], heu: 2502, zbo: 1499 },
+    // Osobní péče (Kosmetika 1693); filtr Pro koho: 1132 Unisex, 1255 Děti
+    sampon:     { kat: [1786, KOS], heu: 1509, zbo: 342, f: { 1132: 157 } },
+    samponlupy: { kat: [1786, KOS], heu: 1505, zbo: 342, f: { 1132: 157 } },
+    kondic:     { kat: [1786, KOS], heu: 1502, zbo: 340, f: { 1132: 157 } },
+    tonvypad:   { kat: [1786, KOS], heu: 1507, zbo: 2809, f: { 1132: 157 } },
+    tonikum:    { kat: [1786, KOS], heu: 1510, zbo: 343, f: { 1132: 157 } },
+    kura:       { kat: [1786, KOS], heu: 1510, zbo: 343, f: { 1132: 157 } },
+    serum:      { kat: [1786, KOS], heu: 1510, zbo: 343, f: { 1132: 157 } },
+    deo:        { kat: [1924, KOS], heu: 1486, zbo: 327, f: { 1132: 157 } },
+    mleko:      { kat: [1924, KOS], heu: 1492, zbo: 333, f: { 1132: 157 } },
+    nohy:       { kat: [1936, KOS], heu: 1489, zbo: 10388, f: { 1132: 157 } },
+    ruce:       { kat: [1927, KOS], heu: 1490, zbo: 330, f: { 1132: 157 } },
+    sprch:      { kat: [1804, KOS], heu: 1491, zbo: 332, f: { 1132: 157 } },
+    rty:        { kat: [1921, KOS], heu: 4429, zbo: 313, f: { 1132: 157 } },
+    mydlotuhe:  { kat: [1801, KOS], heu: 7503, zbo: 10334, f: { 1132: 157 } },
+    mydlotek:   { kat: [1801, KOS], heu: 7521, zbo: 10340, f: { 1132: 157 } },
+    opal:       { kat: [1780, KOS], heu: 1482, zbo: 10292, f: { 1132: 157 } },
+    babygel:    { kat: [1774, 1804, KOS], heu: 4524, zbo: 9735, f: { 1255: 157 } },
+    babymleko:  { kat: [1774, 1924, KOS], heu: 4529, zbo: 333, f: { 1255: 157 } },
+    pasta:      { kat: [1768, KOS], heu: 1462, zbo: 2775, f: { 1132: 157 } },
+    pastadeti:  { kat: [1768, 1774, KOS], heu: 1462, zbo: 2775, f: { 1255: 157 } },
+    sprej:      { kat: [1768, KOS], heu: 1458, zbo: 4697, f: { 1132: 157 } },
+    voda:       { kat: [1768, KOS], heu: 1459, zbo: 2771, f: { 1132: 157 } },
+    nit:        { kat: [1768, KOS], heu: 1461, zbo: 2774, f: { 1132: 157 } },
+    kartacek:   { kat: [1768, KOS], heu: 1460, zbo: 4542, f: { 1132: 157 } },
+    elkart:     { kat: [1768, KOS], heu: 187, zbo: 205, f: { 1132: 157 } },
+    hlavice:    { kat: [1768, KOS], heu: 2544, zbo: 4543, f: { 1132: 157 } },
+    sadaust:    { kat: [1768, KOS], heu: 1448, zbo: 2828, f: { 1132: 157 } }
   };
   // kód → [typ, balení (množství, jednotka: ml|g|tableta|null), filtr Objem (id hodnoty) | null, text Objem/Hmotnost]
   const P = {
@@ -57,7 +85,60 @@ window.KEA = window.KEA || {};
     '122940W': ['espring'], '122941W': ['espring'], '100186E': ['filtr'], '122943E': ['filtr'], '127063E': ['filtr'],
     '125627E': ['vodadil'], '127064E': ['vodadil'], '127065E': ['vodadil'], WTI0420E: ['vodadil'], WTI0706Z: ['vodadil'], WTI0417Z: ['vodadil'],
     '102996P': ['vodadil'], WTI0426Z: ['vodadil'], WTI0423Z: ['vodadil'], WTI0421Z: ['vodadil'], '127068E': ['vodadil'], WTI1109E: ['vodadil'],
-    '329780': ['lahev', [500, 'ml'], 1174, ['Objem', '500 ml']]
+    '329780': ['lahev', [500, 'ml'], 1174, ['Objem', '500 ml']],
+    // Osobní péče
+    '125901D': ['opal', [100, 'ml'], 1147, ['Objem', '100 ml']],
+    '126455P': ['sampon', [280, 'ml'], 1564, ['Objem', '280 ml']],
+    '126456E': ['sampon', [750, 'ml'], 1261, ['Objem', '750 ml']],
+    '126463P': ['samponlupy', [280, 'ml'], 1564, ['Objem', '280 ml']],
+    '126464E': ['samponlupy', [750, 'ml'], 1261, ['Objem', '750 ml']],
+    '126459P': ['kondic', [280, 'ml'], 1564, ['Objem', '280 ml']],
+    '126636E': ['kondic', [750, 'ml'], 1261, ['Objem', '750 ml']],
+    '126466D': ['tonvypad', [120, 'ml'], 1474, ['Objem', '120 ml']],
+    '126457P': ['sampon', [280, 'ml'], 1564, ['Objem', '280 ml']],
+    '126458E': ['sampon', [750, 'ml'], 1261, ['Objem', '750 ml']],
+    '126308P': ['babygel', [400, 'ml'], 1168, ['Objem', '400 ml']],
+    '126309P': ['babymleko', [400, 'ml'], 1168, ['Objem', '400 ml']],
+    '126454P': ['kondic', [280, 'ml'], 1564, ['Objem', '280 ml']],
+    '126635E': ['kondic', [750, 'ml'], 1261, ['Objem', '750 ml']],
+    '126468D': ['tonikum', [100, 'ml'], 1147, ['Objem', '100 ml']],
+    '126465D': ['kura', [250, 'ml'], 1156, ['Objem', '250 ml']],
+    '126467D': ['serum', [100, 'ml'], 1147, ['Objem', '100 ml']],
+    '126452P': ['sampon', [280, 'ml'], 1564, ['Objem', '280 ml']],
+    '126453E': ['sampon', [750, 'ml'], 1261, ['Objem', '750 ml']],
+    '125898W': ['deo', [200, 'ml'], 1138, ['Objem', '200 ml']],
+    '125896P': ['deo', [100, 'ml'], 1147, ['Objem', '100 ml']],
+    '125899D': ['nohy', [100, 'ml'], 1147, ['Objem', '100 ml']],
+    '125902D': ['ruce', [75, 'ml'], 1153, ['Objem', '75 ml']],
+    '125891P': ['mleko', [400, 'ml'], 1168, ['Objem', '400 ml']],
+    '125892P': ['sprch', [400, 'ml'], 1168, ['Objem', '400 ml']],
+    '125915E': ['sprch', [1000, 'ml'], 1204, ['Objem', '1000 ml']],
+    '125893P': ['mleko', [400, 'ml'], 1168, ['Objem', '400 ml']],
+    '126451P': ['kondic', [280, 'ml'], 1564, ['Objem', '280 ml']],
+    '126634E': ['kondic', [750, 'ml'], 1261, ['Objem', '750 ml']],
+    '126462P': ['kondic', [280, 'ml'], 1564, ['Objem', '280 ml']],
+    '126449P': ['sampon', [280, 'ml'], 1564, ['Objem', '280 ml']],
+    '126450E': ['sampon', [750, 'ml'], 1261, ['Objem', '750 ml']],
+    '126460P': ['sampon', [280, 'ml'], 1564, ['Objem', '280 ml']],
+    '126461E': ['sampon', [750, 'ml'], 1261, ['Objem', '750 ml']],
+    '125900D': ['rty', [4, 'g'], null, ['Hmotnost', '4 g']],
+    '125913E': ['mydlotuhe', [250, 'g'], null, ['Hmotnost', '250 g']],
+    '125890P': ['sprch', [400, 'ml'], 1168, ['Objem', '400 ml']],
+    '125914E': ['sprch', [1000, 'ml'], 1204, ['Objem', '1000 ml']],
+    '120519D': ['pastadeti', [85, 'g'], null, ['Hmotnost', '85 g']],
+    '124111P': ['sprej', [14, 'ml'], 1567, ['Objem', '14 ml']],
+    '124112E': ['nit', null, null, ['Balení', '2 × 50 m']],
+    '127706E': ['hlavice', null, null, ['Balení', '3 ks']],
+    '317878': ['sadaust', null, null, ['Balení', '1 sada']],
+    '124108E': ['voda', [72, 'ml'], 1570, ['Objem', '72 ml']],
+    '124106E': ['pasta', [200, 'g'], null, ['Hmotnost', '200 g']],
+    '124107E': ['pasta', [50, 'g'], null, ['Hmotnost', '50 g']],
+    '325927': ['elkart', null, null, ['Balení', 'kartáček, hlavice, UV pouzdro']],
+    '124109E': ['kartacek', null, null, ['Balení', '4 ks']],
+    '124110E': ['kartacek', null, null, ['Balení', '4 ks']],
+    '125897D': ['mydlotuhe', [900, 'g'], null, ['Balení', '6 × 150 g']],
+    '125894CS': ['mydlotek', [250, 'ml'], 1156, ['Objem', '250 ml']],
+    '126855E': ['mydlotek', [400, 'ml'], 1168, ['Objem', '400 ml']]
   };
   const UNIT = { ml: -10, g: -7, tableta: -18 };
   const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, ' a ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
