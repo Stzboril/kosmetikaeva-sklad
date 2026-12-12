@@ -469,7 +469,8 @@ add('342765I', 'bar', ['Amway XS High Protein Bar čokoláda a banán 12 × 50 g
     ['Balení: 12 tyčinek × 50 g (600 g)', 'Balenie: 12 tyčiniek × 50 g (600 g)'],
     ['XS High Protein Bar s čokoládovo-banánovou příchutí – 18 g bílkovin, vitaminy B a D, zinek. 12 × 50 g.',
      'XS High Protein Bar s čokoládovo-banánovou príchuťou – 18 g bielkovín, vitamíny B a D, zinok. 12 × 50 g.'],
-    nv=P('Vychutnejte si ji vždy, když chcete sytou svačinku – v práci, po cvičení, v autě nebo na cestách.', 'Vychutnajte si ju kedykoľvek, keď máte chuť na občerstvenie – v práci, po cvičení, v aute alebo na cestách.'), nu=None)
+    nv=P('Vychutnejte si ji vždy, když chcete sytou svačinku – v práci, po cvičení, v autě nebo na cestách.', 'Vychutnajte si ju kedykoľvek, keď máte chuť na občerstvenie – v práci, po cvičení, v aute alebo na cestách.'), nu=None,
+    flag='na amway.sk je složení jen anglicky; u Amway vyprodáno')
 SHAKE_B = [['Koktejl 40-30-30: 40 % energie ze sacharidů, 30 % z bílkovin, 30 % z tuků', 'Bez přidávání mléka – stačí 250 ml vody', '1 sáček: hořčík 150 mg (40 % RHP), vitamin C, E, B1 a B6',
             'Hořčík přispívá k normální činnosti svalů', 'Snídaně v rámci programu Nutrilite™ Energy Program'],
            ['Kokteil 40-30-30: 40 % energie zo sacharidov, 30 % z bielkovín, 30 % z tukov', 'Bez pridávania mlieka – stačí 250 ml vody', '1 vrecúško: horčík 150 mg (40 % RVH), vitamín C, E, B1 a B6',
