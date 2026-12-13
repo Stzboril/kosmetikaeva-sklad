@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-12T06:28+02:00",
+"cas": "2026-12-13T08:27+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -250,7 +250,7 @@
 "20676-101": {
 "cena": 199.0,
 "nazev": "Aloe Vera Hydratační balzám na rty",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "20677-401": {
@@ -568,7 +568,7 @@
 "28100-201": {
 "cena": 725.0,
 "nazev": "LR ZEITGARD PowerLIFT",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "28101-1": {
@@ -580,7 +580,7 @@
 },
 "cena": null,
 "nazev": "LR ZEITGARD PowerLIFT Série 2 ks",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "28172": {

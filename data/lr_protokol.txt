@@ -1,6 +1,6 @@
-2026-12-12T05:28+01:00
+2026-12-13T07:27+01:00
 pokus 1
-Stahování: WebFetch selhal u prvních 3 stránek (PROVENANCE_REQUIRED), proto vestavěný prohlížeč aplikace Claude, AJAX výpis /dataN?data=KategorieProduktyAjax (všechny karty každé kategorie, čteno z DOM); 12 karet bez „Cena“ (partnerské sady) vynecháno. Soubor řádků složen z dosavadního data/lr.json a rozdílů (605 karet, 235 kódů; změna: 30734-1 a 30711-1 nově není skladem).
+Stahování: WebFetch u prvních 3 stránek vrátil jen prvních 40 karet (zdraví má 58, krása 173), u dalších stránek RATE_LIMIT_EXCEEDED nebo uložené kopie z října 2026 (proti-starnuti, zdravi-reseni, sera) – nepoužito. Proto vestavěný prohlížeč aplikace Claude, AJAX výpis /dataN?data=KategorieProduktyAjax (všechny karty každé kategorie = rowMax, čteno z DOM); 12 karet bez „Cena“ (partnerské sady) vynecháno. Soubor řádků složen z dosavadního data/lr.json a rozdílů (605 karet, 235 kódů; změna: 28101-1, 28100-201 a 20676-101 nově není skladem).
 https://www.lr-czech.com/zdravi – 54 řádků
 https://www.lr-czech.com/krasa – 171 řádků
 https://www.lr-czech.com/aloe-vera-care – 48 řádků
@@ -17,11 +17,14 @@ https://www.lr-czech.com/sera – 17 řádků
 https://www.lr-czech.com/pece-o-telo-zuby – 4 řádků
 https://www.lr-czech.com/specialiste – 37 řádků
 Ověření „není skladem“ (štítek přímo v DOM karty daného kódu):
+20676-101 – ANO
 20856-1 – ANO
 23113-101 – ANO
 23114-101 – ANO
 27172-1 – ANO
+28100-201 – ANO
+28101-1 – ANO
 28283-1 – ANO
 30711-1 – ANO
 30734-1 – ANO
-Uloženo 235 produktů LR, z toho není skladem: 7, v akci: 58
+Uloženo 235 produktů LR, z toho není skladem: 10, v akci: 58
