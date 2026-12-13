@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 12.12.2026 v 20:36.
+Kontrola u dodavatelů proběhla 13.12.2026 v 07:28.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 421 viditelných produktů
@@ -6,7 +6,11 @@ Kontrola u dodavatelů proběhla 12.12.2026 v 20:36.
 
 ## Sklad
 
-Beze změn – sklad na e-shopu odpovídá dodavatelům.
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (3 produktů)
+
+- ❌ není skladem → 0 ks: [LR Aloe Vera Hydratační Balzám na Rty 4,8g](https://www.kosmetikaeva.eu/usta-a-zuby/lr-aloe-vera-tycinka-na-rty-4-8g/) (20676)
+- ❌ není skladem → 0 ks: [LR ZEITGARD PowerLIFT Pleťový krém 30 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-powerlift-pletovy-krem-30-ml/) (28100-201)
+- ❌ není skladem → 0 ks: [LR ZEITGARD PowerLIFT Série 2 × 30 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-powerlift-serie-2x30-ml/) (28101-1)
 
 ## Ceny ke schválení
 
