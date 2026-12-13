@@ -1075,7 +1075,7 @@
 "akce": null,
 "cena": 739.0,
 "kod": "19659",
-"nazev": "Eurona set Kompletní péče o zimní a funkční oblečení + modrý sportovní šátek zdarma",
+"nazev": "Eurona prací prostředek na péřové bundy 250 ml + prací prostředek na sportovní oblečení 250 ml + impregnace na softshell 250 ml + prostředek na praní…",
 "url": "https://www.kosmetikaeva.eu/specialni-praci-prostredky/eurona-set-kompletni-pece-o-zimni-a-funkcni-obleceni-modry-sportovni-satek-zdarma/",
 "znacka": "Eurona"
 },
@@ -1083,7 +1083,7 @@
 "akce": null,
 "cena": 739.0,
 "kod": "19660",
-"nazev": "Eurona set Kompletní péče o zimní a funkční oblečení + růžový sportovní šátek zdarma",
+"nazev": "Eurona prací prostředek na péřové bundy 250 ml + prací prostředek na sportovní oblečení 250 ml + impregnace na softshell 250 ml + prostředek na praní…",
 "url": "https://www.kosmetikaeva.eu/specialni-praci-prostredky/eurona-set-kompletni-pece-o-zimni-a-funkcni-obleceni-ruzovy-sportovni-satek-zdarma/",
 "znacka": "Eurona"
 },
@@ -1219,7 +1219,7 @@
 "akce": null,
 "cena": 449.0,
 "kod": "20446-1",
-"nazev": "LR Aloe Vera Gel pro precizní oholení 150 ml",
+"nazev": "LR Health Beauty Aloe Vera gel na holení 150 ml",
 "url": "https://www.kosmetikaeva.eu/pro-muze/lr-aloe-vera-gel-pro-precizni-oholeni-150-ml/",
 "znacka": "LR"
 },
@@ -1686,6 +1686,8 @@
 "znacka": "LR"
 },
 "23114-101": {
+"akce": null,
+"cena": 659.0,
 "kod": "23114-101",
 "nazev": "LR Aloe Vera Sun SPF 50 Anti-aging opalovací fluid 50 ml",
 "url": "https://www.kosmetikaeva.eu/opalovani/lr-aloe-vera-sun-spf-50-anti-aging-opalovaci-fluid-50-ml/",
@@ -1873,7 +1875,7 @@
 "akce": null,
 "cena": 399.0,
 "kod": "27178-1",
-"nazev": "LR Aloe Vera Mint & Melon Krémový gel na tělo 200 ml",
+"nazev": "LR Health Beauty Aloe Vera Mint & Melon krémový gel na tělo 200 ml",
 "url": "https://www.kosmetikaeva.eu/telo-2/lr-aloe-vera-mint-melon-kremovy-gel-na-telo-200-ml/",
 "znacka": "LR"
 },
@@ -2383,7 +2385,7 @@
 "akce": null,
 "cena": 14699.0,
 "kod": "29069-99",
-"nazev": "LR ZEITGARD Signature Kompletní série Skin Tone 1",
+"nazev": "LR Health Beauty ZEITGARD Signature Kompletní série dekorativní kosmetiky Skin Tone 1 dárková sada",
 "url": "https://www.kosmetikaeva.eu/oblicej-2/lr-zeitgard-signature-kompletni-serie-skin-tone-1/",
 "znacka": "LR"
 },
@@ -2759,7 +2761,7 @@
 "akce": null,
 "cena": 1699.0,
 "kod": "30734-1",
-"nazev": "LR Into Jungle Pečující set – EdP 50 ml + šampon + roll-on parfém",
+"nazev": "LR Into Jungle parfémovaná voda 50 ml + vlasový a tělový šampon 200 ml + roll-on parfém dárková sada",
 "url": "https://www.kosmetikaeva.eu/panske-parfemy/lr-into-jungle-pecujici-set-edp-50-ml-sampon-roll-on-parfem/",
 "znacka": "LR"
 },
@@ -4529,7 +4531,7 @@
 "akce": null,
 "cena": 1869.0,
 "kod": "69462",
-"nazev": "Eurona set Provoňte svůj domov – 4 vonné svíčky + parfemovaná deka zdarma",
+"nazev": "Eurona Designová vonná svíčka Key to Miracles 200 g + CERNY LAVENDER 200 g + LUCKY BELLS 200 g + O´Jingle 200 g dárková sada",
 "url": "https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-set-provonte-svuj-domov-4-vonne-svicky-parfemovana-deka-zdarma/",
 "znacka": "Eurona"
 },
@@ -4609,7 +4611,7 @@
 "akce": null,
 "cena": 1929.0,
 "kod": "70102-1",
-"nazev": "LR ZEITGARD PRO Anti-aging hlavice",
+"nazev": "LR Health Beauty Zeitgard Pro Anti-aging hlavice",
 "url": "https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-pro-anti-aging-hlavice/",
 "znacka": "LR"
 },
@@ -4617,7 +4619,7 @@
 "akce": null,
 "cena": 1929.0,
 "kod": "70103-1",
-"nazev": "LR ZEITGARD PRO Hlavice pro péči o tělo",
+"nazev": "LR Health Beauty Zeitgard Pro hlavice pro péči o tělo",
 "url": "https://www.kosmetikaeva.eu/telo-2/lr-zeitgard-pro-hlavice-pro-peci-o-telo/",
 "znacka": "LR"
 },
@@ -4649,7 +4651,7 @@
 "akce": null,
 "cena": 769.0,
 "kod": "70107-1",
-"nazev": "LR ZEITGARD PRO Čisticí hlavice",
+"nazev": "LR Health Beauty Zeitgard Pro čisticí hlavice",
 "url": "https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-pro-cistici-hlavice/",
 "znacka": "LR"
 },
@@ -4847,7 +4849,7 @@
 },
 "80360-499": {
 "akce": 1259.0,
-"cena": 1399.0,
+"cena": 1259.0,
 "kod": "80360-499",
 "nazev": "LR LIFETAKT Colostrum Kapsle 60 kapslí",
 "url": "https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-compact-60-kapsli-3/",
@@ -4881,7 +4883,7 @@
 "akce": 3149.0,
 "cena": 3899.0,
 "kod": "80389-101",
-"nazev": "LR LIFETAKT Colostrum Kapsle Série 3 x 60 kapslí",
+"nazev": "LR Lifetakt Colostrum 3 x 60 kapslí",
 "url": "https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-compact-serie-3-x-60-kapsli/",
 "znacka": "LR"
 },
@@ -7059,7 +7061,7 @@
 "akce": null,
 "cena": 459.0,
 "kod": "DRAMA02",
-"nazev": "Essens Voděodolná zhušťující řasenka 13 ml",
+"nazev": "Essens Voděodolná zhušťující řasenka černá 13 ml",
 "url": "https://www.kosmetikaeva.eu/oci/essens-vodeodolna-zhustujici-rasenka-13-ml/",
 "znacka": "Essens"
 },
@@ -8983,7 +8985,7 @@
 "akce": null,
 "cena": 859.0,
 "kod": "SETCH54",
-"nazev": "Essens Aloe Vera Set pleťový krém + Soft Spray Plus",
+"nazev": "Essens Aloe Vera Hydratační pleťový krém 50 ml + Aloe Vera Soft Spray Plus 100 ml dárková sada",
 "url": "https://www.kosmetikaeva.eu/oblicej-3/essens-aloe-vera-set-pletovy-krem-soft-spray-plus/",
 "znacka": "Essens"
 },
