@@ -12,7 +12,8 @@ Pravidla (dohodnutá s majitelem e-shopu):
   * dodavatel nemá skladem (nebo produkt nenašel) a e-shop ano -> sklad 0
   * prodejní cena = doporučená cena výrobce − 8 %, zaokrouhleno nahoru na Kč končící 9,
     nikdy ne nad doporučenou cenu
-  * Just a Nahrin se nezpracovávají vůbec
+  * Just a Nahrin se nekontrolují (sklad ani ceny); jen jejich seznam pro stránku Fyzický sklad
+    (data/eshop_just.json) a počet doma, který sleduje sklad e-shopu oběma směry (majitel 14. 12. 2026)
   * produkt v akci (má akční cenu) -> cena se nenavrhuje
   * LR Sprej první pomoci a parfémy LR -> cena ani akce se nenavrhuje (jen sklad)
   * fyzický sklad majitele (data/fyzicky_sklad.csv): když se kusy na e-shopu prodají, počet se sníží i tam;
@@ -45,6 +46,14 @@ SKLAD_FEED = ESHOP + "/heureka/export/availability.xml"
 G = "{http://base.google.com/ns/1.0}"
 SNIMEK = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "eshop_produkty.json")
 SLEDOVANE = {"Eurona", "Essens", "LR"}
+# JUST a Nahrin kontrola nehlídá (sklad ani ceny). Jen jejich seznam pro stránku Fyzický sklad
+# (data/eshop_just.json) a počet doma, který sleduje sklad e-shopu oběma směry – kusy doma = sklad
+# v Shoptetu, dodávky JUST zadává majitel rovnou v Shoptetu (rozhodnutí majitele 14. 12. 2026).
+# Samostatný soubor, ne eshop_produkty.json: ten čte i aplikace Dodavatelé a JUST kódy by se jí
+# pletly s kódy Eurony.
+JEN_SEZNAM = {"just": "Just", "nahrin": "Nahrin"}  # první slovo značky ve feedu (malými) -> značka na stránce
+JUST_SNIMEK = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "eshop_just.json")
+ESHOP_JUST = {}   # kód -> {kod, nazev, znacka, url, cena, akce, sklad, presny}
 NOVY_SKLAD = 20
 # Parfémy Essens 50 ml (w…, m…, u…) starší řady (doporučená cena do 600 Kč) mají pevnou cenu 499 Kč
 # podle rozhodnutí majitele (11. 10. 2026). Novější řada (doporučená 635 Kč) jde podle pravidla −8 % (589 Kč).
@@ -86,9 +95,19 @@ def eshop_produkty():
     r = requests.get(GOOGLE_FEED, timeout=120, headers=ua)
     r.raise_for_status()
     out = {}
+    just_feed = {}
     for it in ET.fromstring(r.content).iter("item"):
         kod = (it.findtext(G + "id") or "").strip()
         znacka = (it.findtext(G + "brand") or "").strip()
+        prvni = (znacka.split() or [""])[0].lower()
+        if kod and prvni in JEN_SEZNAM:  # JUST / Nahrin: jen do seznamu pro stránku, do kontroly ne
+            just_feed[kod.upper()] = {
+                "kod": kod, "nazev": (it.findtext("title") or "").strip(), "znacka": JEN_SEZNAM[prvni],
+                "cena": cislo(it.findtext(G + "price")), "akce": cislo(it.findtext(G + "sale_price")),
+                "url": (it.findtext("link") or "").strip(),
+                "sklad": 1 if (it.findtext(G + "availability") or "") == "in stock" else 0,
+            }
+            continue
         if not kod or znacka not in SLEDOVANE:
             continue
         out[kod.upper()] = {
@@ -102,15 +121,36 @@ def eshop_produkty():
         }
     if len(out) < 300:
         raise RuntimeError(f"E-shop feed: podezřele málo produktů ({len(out)})")
+    # JUST / Nahrin: zapamatovaný seznam (i vyprodané, které Google feed vynechává) + dnešní feed
+    znam_j = json.load(open(JUST_SNIMEK, encoding="utf-8")) if os.path.exists(JUST_SNIMEK) else {}
+    for k, z in znam_j.items():
+        ESHOP_JUST[k] = {**z, "sklad": None}
+    for k, p in just_feed.items():
+        ESHOP_JUST[k] = {**ESHOP_JUST.get(k, {}), **p}
     # přesné počty kusů z Heureka feedu dostupnosti
     r = requests.get(SKLAD_FEED, timeout=120, headers=ua)
+    dostupnost = set()
     if r.ok:
         for it in ET.fromstring(r.content).iter("item"):
             kod = (it.get("id") or "").strip().upper()
             q = cislo(it.findtext("stock_quantity"))
+            if q is not None:
+                dostupnost.add(kod)
             if kod in out and q is not None:
                 out[kod]["sklad"] = int(q)
                 out[kod]["presny"] = True  # přesný počet kusů (ne jen skladem / není skladem)
+            elif kod in ESHOP_JUST and q is not None:
+                ESHOP_JUST[kod]["sklad"] = int(q)
+                ESHOP_JUST[kod]["presny"] = True
+    # JUST / Nahrin, které nejsou v žádném feedu (vyprodané nebo skryté), mají na e-shopu 0 ks.
+    # Jen když se feed dostupnosti opravdu načetl – jinak by výpadek feedu „vynuloval“ všechno.
+    if len(dostupnost) >= 300:
+        for k, p in ESHOP_JUST.items():
+            if k not in just_feed and k not in dostupnost:
+                p["sklad"], p["presny"] = 0, True
+    with open(JUST_SNIMEK, "w", encoding="utf-8") as f:
+        json.dump({k: {x: p.get(x) for x in ("kod", "nazev", "znacka", "url", "cena", "akce")}
+                   for k, p in ESHOP_JUST.items()}, f, ensure_ascii=False, indent=0, sort_keys=True)
 
     # Google feed vynechává vyprodané produkty (a např. CBD). Bez nich by se vyprodaný produkt
     # už nikdy nenaskladnil -> pamatujeme si všechny produkty (data/eshop_produkty.json)
@@ -222,9 +262,25 @@ def srovnej_fyzicky(eshop, videno):
     Při skladu 0 se počet smaže a produkt se vrací do běžné kontroly (dodavatel má -> 20).
     Nikdy se nezvyšuje – přidat kusy může jen majitel na stránce. Bez předchozí zapamatované
     hodnoty se nic nemění (nově zadané kusy, které ještě nejsou naimportované v Shoptetu).
+    JUST a Nahrin (ESHOP_JUST): kusy doma = sklad e-shopu, takže se počet doma řídí skladem e-shopu
+    oběma směry – prodej ho sníží, naskladnění v Shoptetu (dodávka Marcelino) zvýší, i u výrobku,
+    který doma zatím nebyl. Mění se jen tehdy, když se sklad e-shopu od minulé kontroly pohnul a liší se
+    od počtu doma stejným směrem; počet zadaný na stránce, který ještě není v Shoptetu, zůstane.
     Vrací (nové zapamatované sklady, seznam změn [(kód, název, bylo doma, nově doma)])."""
     nove, zmeny = {}, []
+    for kod, p in ESHOP_JUST.items():
+        if not p.get("presny"):
+            if kod in videno:
+                nove[kod] = videno[kod]
+            continue
+        ted_ks, doma = max(0, int(p["sklad"])), FYZ_KS.get(kod, 0)
+        bylo = videno.get(kod)
+        if bylo is not None and ted_ks != bylo and ted_ks != doma and (ted_ks < bylo) == (ted_ks < doma):
+            zmeny.append((kod, p.get("nazev", ""), doma, ted_ks))
+        nove[kod] = ted_ks
     for kod, ks in FYZ_KS.items():
+        if kod in ESHOP_JUST:
+            continue
         p = eshop.get(kod)
         if p is None or not (p.get("presny") or p["sklad"] <= 0):
             if kod in videno:  # skrytý produkt nebo neznámý přesný počet: nic neměnit
@@ -243,13 +299,22 @@ def srovnej_fyzicky(eshop, videno):
         cesta_f = cesta(*FYZ_SOUBOR.split("/"))
         with open(cesta_f, encoding="utf-8-sig", newline="") as f:
             radky = f.read().split("\n")
+        nalezeno = set()
         for i, r in enumerate(radky):
             casti = r.rstrip("\r").rsplit(";", 2)  # název může obsahovat středník -> dělíme zprava
             if len(casti) == 3 and casti[1].strip().upper() in na:
                 n = na[casti[1].strip().upper()]
+                nalezeno.add(casti[1].strip().upper())
                 radky[i] = f"{casti[0]};{casti[1]};{n if n > 0 else ''}" + ("\r" if r.endswith("\r") else "")
+        # JUST / Nahrin, který v souboru ještě není (naskladněný v Shoptetu): nový řádek
+        while radky and not radky[-1].strip():
+            radky.pop()
+        for kod, nazev, _, n in zmeny:
+            if kod not in nalezeno and n > 0:
+                jm = nazev.replace(";", ",").replace('"', "")
+                radky.append(f"{jm};{ESHOP_JUST.get(kod, {}).get('kod') or kod};{n}")
         with open(cesta_f, "w", encoding="utf-8-sig", newline="") as f:
-            f.write("\n".join(radky))
+            f.write("\n".join(radky) + "\n")
         for kod, _, _, n in zmeny:
             if n > 0:
                 FYZ_KS[kod] = n
@@ -510,10 +575,12 @@ def main():
         z.append("Beze změn – sklad na e-shopu odpovídá dodavatelům.")
     if fyz_zmeny:
         z += ["", "## Fyzický sklad", "",
-              "Prodané kusy odečtené ze stránky Fyzický sklad (podle skladu na e-shopu):", ""]
+              "Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu "
+              "(prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):", ""]
         for kod, nazev, bylo, nove_ks in fyz_zmeny:
             z.append(f"- {nazev.replace('|', '/')} ({kod}): doma {bylo} → {nove_ks} ks"
-                     + (" – doprodáno, dál se řídí dodavatelem" if nove_ks == 0 else ""))
+                     + (" – doprodáno, dál se řídí dodavatelem" if nove_ks == 0 and kod not in ESHOP_JUST
+                        else " – doprodáno" if nove_ks == 0 else ""))
     z += ["", "## Ceny ke schválení", ""]
     if ceny:
         velke = sum(1 for c in ceny if abs(c[4]) >= 20)
