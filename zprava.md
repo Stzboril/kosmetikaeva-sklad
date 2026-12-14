@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 13.12.2026 v 20:01.
+Kontrola u dodavatelů proběhla 14.12.2026 v 05:32.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -6,12 +6,20 @@ Kontrola u dodavatelů proběhla 13.12.2026 v 20:01.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (4 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (6 produktů)
 
 - ✅ zase skladem → 20 ks: [LR Aloe Vera Multi-aktivní Denní krém 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-denni-krem-50-ml/) (20674-1)
+- ✅ zase skladem → 20 ks: [Eurona Jemný čisticí prostředek na pravou kůži 500 ml](https://www.kosmetikaeva.eu/specialni-cistici-prostredky/eurona-jemny-cistici-prostredek-na-pravou-kuzi-500-ml/) (3358)
 - ✅ zase skladem → 20 ks: [Eurona Pumpička na parfém na praní](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-pumpicka-na-parfem-na-prani/) (4446)
+- ✅ zase skladem → 20 ks: [Přírodní regenerační balzám na tlapky Eurona Šťastná tlapka! 50 ml](https://www.kosmetikaeva.eu/pro-zvirata/eurona-prirodni-regeneracni-balzam-na-tlapky-stastna-tlapka-50-ml/) (AC0004)
 - ❌ dodavatel ho nenašel → 0 ks: [Essens Aromatická visačka VIP Diamond](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/essens-aromaticka-visacka-vip-diamond/) (179008)
 - ❌ dodavatel ho nenašel → 0 ks: [Essens Second Skin podkladová báze pod make-up 30 ml](https://www.kosmetikaeva.eu/oblicej-2/essens-second-skin-podkladova-baze-pod-make-up-30-ml/) (SSPRIM01)
+
+## Fyzický sklad
+
+Prodané kusy odečtené ze stránky Fyzický sklad (podle skladu na e-shopu):
+
+- Eurona Jemný čisticí prostředek na pravou kůži 500 ml (3358): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
 
 ## Ceny ke schválení
 
@@ -129,12 +137,13 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Body Mist Dragon Kiss 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-dragon-kiss-95-ml/) (WLMT12M)
 - [Essens Body Mist Morning Mimosa 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-morning-mimosa-95-ml/) (WLMT13M)
 
-## Nové u dodavatele (8)
+## Nové u dodavatele (9)
 
 Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu nejsou. Navržená cena = doporučená − 8 % podle pravidla.
 
 | Výrobce | Produkt | Kód | Skladem | Doporučená | Navržená | Od |
 |---|---|---|:-:|--:|--:|--:|
+| LR | [LR ZEITGARD Racine Série Q10](https://www.lr-czech.com/krasa) | 28503-101 | ✅ | – | – | 14.12. |
 | Eurona | [S vůní Diwa Romantica](https://www.euronabycerny.com/p/38160/set-1252ca01793418) | 38160 | ✅ | 398 Kč | 369 Kč | 11.12. |
 | Eurona | [S vůní Večernice](https://www.euronabycerny.com/p/38159/set-1087ca01663101) | 38159 | ✅ | 398 Kč | 369 Kč | 11.12. |
 | Eurona | [S vůní Černý hrozen](https://www.euronabycerny.com/p/38158/set-1088ca01643093) | 38158 | ✅ | 408 Kč | 379 Kč | 11.12. |
@@ -144,4 +153,4 @@ Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu ne
 | LR | [LR LIFETAKT Colostrum Liquid Série 6 ks](https://www.lr-czech.com/zdravi) | 96567-99 | ✅ | – | – | 01.12. |
 | LR | [LR Lifetakt 5in1 Volitelná Série](https://www.lr-czech.com/krasa) | 81141 | ✅ | – | – | 01.12. |
 
-Celkem dodavatelé nabízejí 26 produktů, které na e-shopu nejsou (Eurona 9, Essens 12, LR 5) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
+Celkem dodavatelé nabízejí 27 produktů, které na e-shopu nejsou (Eurona 9, Essens 12, LR 6) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
