@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 14.12.2026 v 10:45.
+Kontrola u dodavatelů proběhla 14.12.2026 v 21:47.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -6,9 +6,31 @@ Kontrola u dodavatelů proběhla 14.12.2026 v 10:45.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (1 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (3 produktů)
 
-- ✅ zase skladem → 20 ks: [Přírodní regenerační balzám na tlapky Eurona Šťastná tlapka! 50 ml](https://www.kosmetikaeva.eu/pro-zvirata/eurona-prirodni-regeneracni-balzam-na-tlapky-stastna-tlapka-50-ml/) (AC0004)
+- ✅ zase skladem → 20 ks: [Essens m007 parfém pánský 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfem-m007-50-ml/) (M00750)
+- ✅ zase skladem → 20 ks: [Essens w137 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w137-50-ml/) (W13750)
+- ❌ není skladem → 0 ks: [Eurona PŘÍRODNÍ PEELINGY Rozjasňující tělový peeling s hřejivým účinkem 150 ml](https://www.kosmetikaeva.eu/telo-2/eurona-prirodni-peelingy-rozjasnujici-telovy-peeling-s-hrejivym-ucinkem-150-ml/) (CC6763)
+
+## Fyzický sklad
+
+Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
+
+- Just Jalovcový krém Objem: 60 ml (5143/60): doma 5 → 10 ks
+- Just Bodyfresh Objem: 60 ml (5171): doma 2 → 5 ks
+- Just Bodyfresh Objem: 100 ml (5171B): doma 1 → 0 ks – doprodáno
+- Just Guduchi roll-on 10 ml (5333): doma 4 → 6 ks
+- Just Gardenia roll-on 10 ml (5427): doma 2 → 4 ks
+- Just Balance & Joy 10 ml (5489): doma 0 → 2 ks
+- Just VJ Odličovač 150 ml (6095): doma 1 → 2 ks
+- Just Sérum na kuperózu 30 ml (6267): doma 4 → 3 ks
+- Just Tymiánový krém Objem: 60 ml (8833/60): doma 3 → 6 ks
+- Just Olej z 31 léčivých bylin Objem: 20 ml (8836/20): doma 11 → 18 ks
+- Just Arnikový krém-gel Objem: 60 ml (8848/60): doma 1 → 4 ks
+- Just Deo Intim mycí gel Objem: 250 ml (9466/250): doma 0 → 5 ks
+- Essens m007 parfém pánský 50 ml (M00750): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
+- Essens w127 parfém dámský 50 ml (W12750): doma 3 → 2 ks
+- Essens w130 parfém dámský 50 ml (W13050): doma 6 → 5 ks
 
 ## Ceny ke schválení
 

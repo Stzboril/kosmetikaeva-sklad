@@ -155,7 +155,7 @@ Essens Lesk na rty pro větší objem 04 6 ml;MGLOSS04;
 Essens Lesk na rty pro větší objem 05 6 ml;MGLOSS05;
 Essens m001 parfém pánský 50 ml;M00150;
 Essens m003 parfém pánský 50 ml;M00350;
-Essens m007 parfém pánský 50 ml;M00750;1
+Essens m007 parfém pánský 50 ml;M00750;
 Essens m008 parfém pánský 50 ml;M00850;2
 Essens m013 parfém pánský 50 ml;M01350;
 Essens m014 parfém pánský 50 ml;M01450;1
@@ -338,8 +338,8 @@ Essens w116 parfém dámský 50 ml;W11650;1
 Essens w117 parfém dámský 50 ml;W11750;2
 Essens w118 parfém dámský 50 ml;W11850;
 Essens w124 parfém dámský 50 ml;W12450;1
-Essens w127 parfém dámský 50 ml;W12750;3
-Essens w130 parfém dámský 50 ml;W13050;6
+Essens w127 parfém dámský 50 ml;W12750;2
+Essens w130 parfém dámský 50 ml;W13050;5
 Essens w134 parfém dámský 50 ml;W13450;
 Essens w137 parfém dámský 50 ml;W13750;
 Essens w138 parfém dámský 50 ml;W13850;
@@ -1025,7 +1025,7 @@ Just Arnikový krém-gel 3 ml vzorek;5176B;
 Just Arnikový krém-gel 30 ml;5176A;
 Just Arnikový krém-gel 60 ml;5176;
 Just Arnikový krém-gel Objem: 100 ml;8848/100;3
-Just Arnikový krém-gel Objem: 60 ml;8848/60;1
+Just Arnikový krém-gel Objem: 60 ml;8848/60;4
 Just Aroma Care Relax osvěžovač vzduchu 100 ml;2002;
 Just Aroma Care Vitality sprchový peeling 150 ml;ACV-PEEL-150;1
 Just Aroma sprej Alpský vánek 100 ml;6061/100;2
@@ -1033,15 +1033,15 @@ Just Aroma sprej Lesní vánek 100 ml;369/100;1
 Just Baby & Kids mycí balzám na tělo a vlásky 200 ml;6186;2
 Just Baby & Kids pečující a ochranný krém 100 ml;6187;
 Just Bakteriostatický gel na ruce 250 ml;5981;
-Just Balance & Joy 10 ml;5489;
+Just Balance & Joy 10 ml;5489;2
 Just Balzám na dřevo 200 ml;5459;
 Just Balzám na nohy 250 ml;5168;
 Just Balzám na rty 2 x 10 ml bílá;6030;1
 Just Balzám po opalování 250 ml;5598;1
 Just Balzám z 31 bylin 10 ml;6029;
 Just Bodyfresh – 30 ml;5071A;
-Just Bodyfresh Objem: 100 ml;5171B;1
-Just Bodyfresh Objem: 60 ml;5171;2
+Just Bodyfresh Objem: 100 ml;5171B;
+Just Bodyfresh Objem: 60 ml;5171;5
 Just Bylinná ústní voda 75 ml;5458;2
 JUST Calmoderm Tělové mléko 200 ml;9811;
 Just Care & Repair Oil 40 ml;5430;3
@@ -1053,7 +1053,7 @@ Just Dárková sada Sprchové trio;JUST-TRIO;
 Just Dárková sada Zima;9771;
 Just Deo Intim 125 ml;5150;
 Just Deo Intim mycí gel – 125 ml;9466/125;
-Just Deo Intim mycí gel – 250 ml;9466/250;
+Just Deo Intim mycí gel – 250 ml;9466/250;5
 Just Deo Intim mycí gel Objem: 10 ml;9466/10;13
 Just Deo Plus Classic 75 ml;5175;
 Just Deo Plus Fresh 75 ml;5461;1
@@ -1078,9 +1078,9 @@ Just Eukalyptový olej – 20 ml;7396/20;
 Just for Men Gel na holení 100 ml;9233;1
 Just for Men sprchový gel 250 ml;848/250;2
 Just for Men sprchový gel Meisterwurz 125 ml + 2 in 1 Face Care 30 ml + kosmetická taštička dárková sada;9774;
-Just Gardenia roll-on 10 ml;5427;2
+Just Gardenia roll-on 10 ml;5427;4
 Just Gel po holení s protěží alpskou 60 ml;5013A;
-Just Guduchi roll-on 10 ml;5333;4
+Just Guduchi roll-on 10 ml;5333;6
 Just Háček na tašky do auta;JUST-HACEK-AUTO;
 Just Harmonizující koupel 250 ml;5251;1
 Just Herbal Active Fluid roll-on 50 ml;9799;1
@@ -1093,7 +1093,7 @@ Just Jalovcový krém 3 ml vzorek;5628;
 Just Jalovcový krém 30 ml;5143A;
 Just Jalovcový krém 60 ml;5143;
 Just Jalovcový krém Objem: 100 ml;5143/100;5
-Just Jalovcový krém Objem: 60 ml;5143/60;5
+Just Jalovcový krém Objem: 60 ml;5143/60;10
 Just Kostivalový krém-gel – 30 ml;5084/30;
 Just Kostivalový krém-gel – 5 ml;5084/5;
 Just Kostivalový krém-gel Objem: 100 ml;5084/100;5
@@ -1152,7 +1152,7 @@ Just Olej pro péči o pokožku 125 ml;5178;2
 Just Olej z 31 léčivých bylin – 75 ml;8836/75;5
 Just Olej z 31 léčivých bylin 20 ml;5173;
 Just Olej z 31 léčivých bylin 50 ml;5138;
-Just Olej z 31 léčivých bylin Objem: 20 ml;8836/20;11
+Just Olej z 31 léčivých bylin Objem: 20 ml;8836/20;18
 Just Olej z 31 léčivých bylin Objem: 50 ml;8836/50;7
 Just Olej z jedle sibiřské 10 ml;5098;4
 Just Olej zimní večer 10 ml;5952;
@@ -1179,7 +1179,7 @@ Just San´Activ krém 30 ml;5172A;
 Just San´Activ šampon 250 ml;5067;3
 Just Santalová esence 75 ml;5329;5
 Just SENSITIVE PURE 2 V 1 100 ml;5483;
-Just Sérum na kuperózu 30 ml;6267;4
+Just Sérum na kuperózu 30 ml;6267;3
 Just Sérum na ruce 30 ml;5500;
 Just Set pro volný dech - Eucasol 30 ml + Tymiánový krém 100 ml;7306;
 Just Set Svěží nohy i na cestách;9097;
@@ -1228,7 +1228,7 @@ Just Tvarující fluid na problematické partie 200 ml;7213;
 Just Tymiánová esence 75 ml;5326;3
 Just Tymiánový elixír 250 ml;4708;
 Just Tymiánový krém – 10 ml;8833/10;
-Just Tymiánový krém – 60 ml;8833/60;3
+Just Tymiánový krém – 60 ml;8833/60;6
 Just Tymiánový krém 30 ml;5142A;
 Just Tymiánový krém 60 ml;5142;
 Just Tymiánový krém Objem: 100 ml;8833/100;22
@@ -1265,7 +1265,7 @@ Just VJ Maska 10 ml vzorek;6144;
 Just VJ Noční krém 10 ml vzorek;6081A;
 Just VJ Noční krém Objem: 10 ml;6065/10;
 Just VJ Noční krém Objem: 50 ml;6065/50;1
-Just VJ Odličovač 150 ml;6095;1
+Just VJ Odličovač 150 ml;6095;2
 Just VJ Osvěžující pleťová maska s krémovou texturou Objem: 10 ml;7687/10;
 Just VJ Osvěžující pleťová maska s krémovou texturou Objem: 75 ml;7687/75;
 Just VJ Peeling 50 ml;6097;
