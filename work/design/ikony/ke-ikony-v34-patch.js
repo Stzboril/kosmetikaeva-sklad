@@ -1,0 +1,2 @@
+/* ke-ikony-v34 (14. 12. 2026) = v33 + Just Éterický olej Deep Relax 10 ml (id 12223, kód 6244); vloženo na konec mapy P. SHA-256 e122ef7fd048382391cc070210aeb0652d07a6847b4e53cd25f7fed53706d61b, 205 692 B */
+"12223":"ch,s_levan,s_herm,u_relax,d_esolej"
