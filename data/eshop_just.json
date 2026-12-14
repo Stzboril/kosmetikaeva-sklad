@@ -1,10 +1,10 @@
 {
 "2001": {
 "akce": null,
-"cena": null,
+"cena": 478.0,
 "kod": "2001",
 "nazev": "Just Pet care šampon pro domácí zvířata 200 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/pro-zvirata/just-pet-care-sampon-pro-domaci-zvirata-200-ml/",
 "znacka": "Just"
 },
 "2002": {
@@ -22,6 +22,30 @@
 "nazev": "Just Aroma sprej Lesní vánek 100 ml",
 "url": null,
 "znacka": "Just"
+},
+"4447": {
+"akce": 1220.0,
+"cena": 1349.0,
+"kod": "4447",
+"nazev": "Nahrin Narosan Tropic doplněk stravy 500 ml",
+"url": "https://www.kosmetikaeva.eu/vitaminy-a-mineraly/nahrin-narosan-tropic-doplnek-stravy-500-ml/",
+"znacka": "Nahrin"
+},
+"4451": {
+"akce": null,
+"cena": 1349.0,
+"kod": "4451",
+"nazev": "Nahrin Dýňový sirup 250 ml",
+"url": "https://www.kosmetikaeva.eu/vitaminy-a-mineraly/nahrin-dynovy-sirup-250-ml/",
+"znacka": "Nahrin"
+},
+"4526": {
+"akce": null,
+"cena": 699.0,
+"kod": "4526",
+"nazev": "Nahrin Horský jalovec 500 g",
+"url": "https://www.kosmetikaeva.eu/vitaminy-a-mineraly/nahrin-horsky-jalovec-500-g/",
+"znacka": "Nahrin"
 },
 "4708": {
 "akce": null,
@@ -65,10 +89,10 @@
 },
 "5044": {
 "akce": null,
-"cena": null,
+"cena": 675.0,
 "kod": "5044",
 "nazev": "Just Alpský bylinný balzám 13 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/specialni-pece/just-alpsky-bylinny-balzam-13-ml/",
 "znacka": "Just"
 },
 "5049": {
@@ -121,10 +145,10 @@
 },
 "5058/100": {
 "akce": null,
-"cena": null,
+"cena": 1069.0,
 "kod": "5058/100",
-"nazev": "Just Lamelloderm krém – 100 ml",
-"url": null,
+"nazev": "Just Lamelloderm krém Objem: 100 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-lamelloderm-krem-100-ml/?variantId=54016",
 "znacka": "Just"
 },
 "5058/3": {
@@ -137,34 +161,34 @@
 },
 "5060": {
 "akce": null,
-"cena": null,
+"cena": 789.0,
 "kod": "5060",
 "nazev": "Just Šampon proti lupům 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/vlasy/just-sampon-proti-lupum-250-ml/",
 "znacka": "Just"
 },
 "5061": {
 "akce": null,
-"cena": null,
+"cena": 699.0,
 "kod": "5061",
 "nazev": "Just Šampon na mastné vlasy 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/vlasy/just-sampon-na-mastne-vlasy-250-ml/",
 "znacka": "Just"
 },
 "5062": {
 "akce": null,
-"cena": null,
+"cena": 799.0,
 "kod": "5062",
 "nazev": "Just Šampon na poškozené vlasy 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/vlasy/just-sampon-na-poskozene-vlasy-250-ml/",
 "znacka": "Just"
 },
 "5063": {
 "akce": null,
-"cena": null,
+"cena": 699.0,
 "kod": "5063",
 "nazev": "Just Šampon na hebké vlasy 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/vlasy/just-sampon-na-hebke-vlasy-250-ml/",
 "znacka": "Just"
 },
 "5065": {
@@ -177,10 +201,10 @@
 },
 "5067": {
 "akce": null,
-"cena": null,
+"cena": 699.0,
 "kod": "5067",
 "nazev": "Just San´Activ šampon 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/vlasy/just-san--activ-sampon-250-ml/",
 "znacka": "Just"
 },
 "5071A": {
@@ -193,10 +217,10 @@
 },
 "5084/100": {
 "akce": null,
-"cena": null,
+"cena": 669.0,
 "kod": "5084/100",
-"nazev": "Just Kostivalový krém-gel – 100 ml",
-"url": null,
+"nazev": "Just Kostivalový krém-gel Objem: 100 ml",
+"url": "https://www.kosmetikaeva.eu/telo-2/just-kostivalovy-krem-gel-100-ml/?variantId=53788",
 "znacka": "Just"
 },
 "5084/30": {
@@ -217,34 +241,34 @@
 },
 "5084/60": {
 "akce": null,
-"cena": null,
+"cena": 475.0,
 "kod": "5084/60",
-"nazev": "Just Kostivalový krém-gel – 60 ml",
-"url": null,
+"nazev": "Just Kostivalový krém-gel Objem: 60 ml",
+"url": "https://www.kosmetikaeva.eu/telo-2/just-kostivalovy-krem-gel-100-ml/?variantId=53791",
 "znacka": "Just"
 },
 "5085": {
 "akce": null,
-"cena": null,
+"cena": 899.0,
 "kod": "5085",
 "nazev": "Just Nosní sprej 100 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-nosni-sprej-100-ml/",
 "znacka": "Just"
 },
 "5098": {
 "akce": null,
-"cena": null,
+"cena": 289.0,
 "kod": "5098",
 "nazev": "Just Olej z jedle sibiřské 10 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-olej-z-jedle-sibirske-10-ml/",
 "znacka": "Just"
 },
 "5100": {
 "akce": null,
-"cena": null,
+"cena": 707.0,
 "kod": "5100",
 "nazev": "Just Zubní pasta a gel (60 ml pasta, 90 ml gel)",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/usta-a-zuby/just-zubni-pasta-a-gel--60-ml-pasta--90-ml-gel/",
 "znacka": "Just"
 },
 "5102": {
@@ -273,10 +297,10 @@
 },
 "5122": {
 "akce": null,
-"cena": null,
+"cena": 719.0,
 "kod": "5122",
-"nazev": "Just TEA TREE šampon s manukou a rosalinou – 250 ml",
-"url": null,
+"nazev": "Just TEA TREE šampon s manukou a rosalinou Objem: 250 ml",
+"url": "https://www.kosmetikaeva.eu/vlasy/just-tea-tree-sampon-s-manukou-a-rosalinou-250-ml/?variantId=56672",
 "znacka": "Just"
 },
 "5122_125": {
@@ -313,10 +337,10 @@
 },
 "5124": {
 "akce": null,
-"cena": null,
+"cena": 689.0,
 "kod": "5124",
 "nazev": "Just TEA TREE olej s manukou a rosalinou 10 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-tea-tree-olej-s-manukou-a-rosalinou-10-ml/",
 "znacka": "Just"
 },
 "5124A": {
@@ -329,10 +353,10 @@
 },
 "5136": {
 "akce": null,
-"cena": null,
+"cena": 589.0,
 "kod": "5136",
 "nazev": "Just Tělový balzám s arnikou a vilínem 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/telo-2/just-telovy-balzam-250-ml/",
 "znacka": "Just"
 },
 "5138": {
@@ -353,10 +377,10 @@
 },
 "5140": {
 "akce": null,
-"cena": null,
+"cena": 899.0,
 "kod": "5140",
 "nazev": "Just San’Activ koupel 500 g",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/specialni-pece/just-san-activ-koupel-500-g/",
 "znacka": "Just"
 },
 "5142": {
@@ -401,10 +425,10 @@
 },
 "5143/100": {
 "akce": null,
-"cena": null,
+"cena": 649.0,
 "kod": "5143/100",
-"nazev": "Just Jalovcový krém – 100 ml",
-"url": null,
+"nazev": "Just Jalovcový krém Objem: 100 ml",
+"url": "https://www.kosmetikaeva.eu/telo-2/just-jalovcovy-krem-100-ml/?variantId=53680",
 "znacka": "Just"
 },
 "5143/30": {
@@ -417,10 +441,10 @@
 },
 "5143/60": {
 "akce": null,
-"cena": null,
+"cena": 539.0,
 "kod": "5143/60",
-"nazev": "Just Jalovcový krém – 60 ml",
-"url": null,
+"nazev": "Just Jalovcový krém Objem: 60 ml",
+"url": "https://www.kosmetikaeva.eu/telo-2/just-jalovcovy-krem-100-ml/?variantId=53689",
 "znacka": "Just"
 },
 "5143A": {
@@ -473,10 +497,10 @@
 },
 "5144/60": {
 "akce": null,
-"cena": null,
+"cena": 499.0,
 "kod": "5144/60",
-"nazev": "Just Měsíčkový krém – 60 ml",
-"url": null,
+"nazev": "Just Měsíčkový krém Objem: 60 ml",
+"url": "https://www.kosmetikaeva.eu/ruce-a-nohy-2/just-mesickovy-krem-100-ml/?variantId=53716",
 "znacka": "Just"
 },
 "5144A": {
@@ -584,19 +608,19 @@
 "znacka": "Just"
 },
 "5151": {
-"akce": null,
-"cena": null,
+"akce": 619.0,
+"cena": 659.0,
 "kod": "5151",
 "nazev": "Just Mandlové mléko 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/telo-2/just-mandlove-mleko-250-ml/",
 "znacka": "Just"
 },
 "5157": {
 "akce": null,
-"cena": null,
+"cena": 789.0,
 "kod": "5157",
-"nazev": "Just Sprej proti insektům 75 ml",
-"url": null,
+"nazev": "Just Sprej proti insektům - repelent 75 ml",
+"url": "https://www.kosmetikaeva.eu/repelentni-naramky/just-sprej-proti-insektum-75-ml/",
 "znacka": "Just"
 },
 "5159": {
@@ -625,26 +649,26 @@
 },
 "5170": {
 "akce": null,
-"cena": null,
+"cena": 549.0,
 "kod": "5170",
 "nazev": "Just Pedibon 75 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/kremy-na-nohy/just-pedibon-75-ml/",
 "znacka": "Just"
 },
 "5171": {
 "akce": null,
-"cena": null,
+"cena": 339.0,
 "kod": "5171",
-"nazev": "Just Bodyfresh – 60 ml",
-"url": null,
+"nazev": "Just Bodyfresh Objem: 60 ml",
+"url": "https://www.kosmetikaeva.eu/specialni-pece/just-bodyfresh-60-ml/?variantId=56527",
 "znacka": "Just"
 },
 "5171B": {
 "akce": null,
-"cena": null,
+"cena": 519.0,
 "kod": "5171B",
-"nazev": "Just Bodyfresh – 100 ml",
-"url": null,
+"nazev": "Just Bodyfresh Objem: 100 ml",
+"url": "https://www.kosmetikaeva.eu/specialni-pece/just-bodyfresh-60-ml/?variantId=56533",
 "znacka": "Just"
 },
 "5172/10": {
@@ -745,10 +769,10 @@
 },
 "5180": {
 "akce": null,
-"cena": null,
+"cena": 529.0,
 "kod": "5180",
 "nazev": "Just Sprchový gel mléko med rýže 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/just-sprchovy-gel-mleko-med-ryze-250-ml/",
 "znacka": "Just"
 },
 "5181": {
@@ -761,122 +785,122 @@
 },
 "5182": {
 "akce": null,
-"cena": null,
+"cena": 247.0,
 "kod": "5182",
-"nazev": "Just Pomerančový olej 10 ml",
-"url": null,
+"nazev": "Just Pomerančový vonný olej 10 ml",
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-pomerancovy-olej-10-ml/",
 "znacka": "Just"
 },
 "5184": {
 "akce": null,
-"cena": null,
+"cena": 389.0,
 "kod": "5184",
 "nazev": "Just Levandulový olej 10 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-levandulovy-olej-10-ml/",
 "znacka": "Just"
 },
 "5187": {
 "akce": null,
-"cena": null,
+"cena": 599.0,
 "kod": "5187",
 "nazev": "Just Antistress Activator 10 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-antistress-activator-10-ml/",
 "znacka": "Just"
 },
 "5190": {
 "akce": null,
-"cena": null,
+"cena": 899.0,
 "kod": "5190",
 "nazev": "Just Slézová sprchová pěna 300 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/just-slezova-sprchova-pena-300-ml/",
 "znacka": "Just"
 },
 "5249": {
 "akce": null,
-"cena": null,
+"cena": 599.0,
 "kod": "5249",
 "nazev": "Just Mořská koupel 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/just-morska-koupel-250-ml/",
 "znacka": "Just"
 },
 "5251": {
 "akce": null,
-"cena": null,
+"cena": 649.0,
 "kod": "5251",
 "nazev": "Just Harmonizující koupel 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/just-harmonizujici-koupel-250-ml/",
 "znacka": "Just"
 },
 "5325": {
 "akce": null,
-"cena": null,
+"cena": 879.0,
 "kod": "5325",
 "nazev": "Just Meduňková esence 75 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-medunkova-esence-75-ml/",
 "znacka": "Just"
 },
 "5326": {
 "akce": null,
-"cena": null,
+"cena": 879.0,
 "kod": "5326",
 "nazev": "Just Tymiánová esence 75 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/specialni-pece/just-tymianova-esence-75-ml/",
 "znacka": "Just"
 },
 "5327": {
 "akce": null,
-"cena": null,
+"cena": 879.0,
 "kod": "5327",
 "nazev": "Just Jalovcová esence 75 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-jalovcova-esence-75-ml/",
 "znacka": "Just"
 },
 "5329": {
 "akce": null,
-"cena": null,
+"cena": 879.0,
 "kod": "5329",
 "nazev": "Just Santalová esence 75 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-santalova-esence-75-ml/",
 "znacka": "Just"
 },
 "5330": {
 "akce": null,
-"cena": null,
+"cena": 879.0,
 "kod": "5330",
 "nazev": "Just Echinaceová esence 75 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-echinaceova-esence-75-ml/",
 "znacka": "Just"
 },
 "5333": {
 "akce": null,
-"cena": null,
+"cena": 749.0,
 "kod": "5333",
 "nazev": "Just Guduchi roll-on 10 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-guduchi-roll-on-10-ml/",
 "znacka": "Just"
 },
 "5348": {
 "akce": null,
-"cena": null,
+"cena": 689.0,
 "kod": "5348",
 "nazev": "Just Alpská koupel 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/specialni-pece/just-alpska-koupel-250-ml/",
 "znacka": "Just"
 },
 "5368": {
 "akce": null,
-"cena": null,
+"cena": 499.0,
 "kod": "5368",
 "nazev": "Just Deo roll-on alpský len 50 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/telo-2/just-deo-roll-on-alpsky-len-50-ml/",
 "znacka": "Just"
 },
 "5371": {
 "akce": null,
-"cena": null,
+"cena": 649.0,
 "kod": "5371",
 "nazev": "Just Osvěžovač vzduchu – citrusy 200 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/just-osvezovac-vzduchu---citrusy-200-ml/",
 "znacka": "Just"
 },
 "5381": {
@@ -913,10 +937,10 @@
 },
 "5396": {
 "akce": null,
-"cena": null,
+"cena": 719.0,
 "kod": "5396",
 "nazev": "Just Detox tělový peeling 150 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/telo-2/just-detox-telovy-peeling-150-ml/",
 "znacka": "Just"
 },
 "5397": {
@@ -937,18 +961,18 @@
 },
 "5427": {
 "akce": null,
-"cena": null,
+"cena": 829.0,
 "kod": "5427",
 "nazev": "Just Gardenia roll-on 10 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-gardenia-roll-on-10-ml/",
 "znacka": "Just"
 },
 "5430": {
 "akce": null,
-"cena": null,
+"cena": 689.0,
 "kod": "5430",
 "nazev": "Just Care & Repair Oil 40 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/telo-2/just-care-repair-oil-40-ml/",
 "znacka": "Just"
 },
 "5439": {
@@ -961,18 +985,18 @@
 },
 "5456": {
 "akce": null,
-"cena": null,
+"cena": 489.0,
 "kod": "5456",
 "nazev": "Just 3 Mint-Mix 10 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-3-mint-mix-10-ml/",
 "znacka": "Just"
 },
 "5458": {
 "akce": null,
-"cena": null,
+"cena": 519.0,
 "kod": "5458",
 "nazev": "Just Bylinná ústní voda 75 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/usta-a-zuby/just-bylinna-ustni-voda-75-ml/",
 "znacka": "Just"
 },
 "5459": {
@@ -993,10 +1017,10 @@
 },
 "5462": {
 "akce": null,
-"cena": null,
+"cena": 718.0,
 "kod": "5462",
 "nazev": "Just Oční sprej 18 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-ocni-sprej-18-ml/",
 "znacka": "Just"
 },
 "5463": {
@@ -1057,10 +1081,10 @@
 },
 "5547": {
 "akce": null,
-"cena": null,
+"cena": 639.0,
 "kod": "5547",
-"nazev": "Just Deo Plus Sensual 75 ml",
-"url": null,
+"nazev": "Just Deo Plus Sensual 75 ml deodorant sprej",
+"url": "https://www.kosmetikaeva.eu/telo-2/just-deo-plus-sensual-75-ml/",
 "znacka": "Just"
 },
 "5563": {
@@ -1081,10 +1105,10 @@
 },
 "5580": {
 "akce": null,
-"cena": null,
+"cena": 728.0,
 "kod": "5580",
 "nazev": "Just Sprchový gel aloe vera, jasmín, cedr 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/just-sprchovy-gel-aloe-vera-jasmin-cedr-250-ml/",
 "znacka": "Just"
 },
 "5583": {
@@ -1113,26 +1137,26 @@
 },
 "5595": {
 "akce": null,
-"cena": null,
+"cena": 899.0,
 "kod": "5595",
 "nazev": "Just Opalovací mléko SPF 50 125 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/opalovani/just-opalovaci-mleko-spf-50-125-ml/",
 "znacka": "Just"
 },
 "5596": {
 "akce": null,
-"cena": null,
+"cena": 899.0,
 "kod": "5596",
 "nazev": "Just Opalovací krém SPF 30 2 x 30 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/opalovani/just-opalovaci-krem-spf-30-2-x-30-ml/",
 "znacka": "Just"
 },
 "5598": {
 "akce": null,
-"cena": null,
+"cena": 999.0,
 "kod": "5598",
 "nazev": "Just Balzám po opalování 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/opalovani/just-balzam-po-opalovani-250-ml/",
 "znacka": "Just"
 },
 "5599B": {
@@ -1225,10 +1249,10 @@
 },
 "6030": {
 "akce": null,
-"cena": null,
+"cena": 389.0,
 "kod": "6030",
-"nazev": "Just Balzám na rty 2 x 10 ml",
-"url": null,
+"nazev": "Just Balzám na rty 2 x 10 ml bílá",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-balzam-na-rty-2-x-10-ml/",
 "znacka": "Just"
 },
 "6043": {
@@ -1239,36 +1263,44 @@
 "url": null,
 "znacka": "Just"
 },
+"6056": {
+"akce": null,
+"cena": 469.0,
+"kod": "6056",
+"nazev": "Nahrin Bodlákový olej se lnem a pšeničnými klíčky 500 ml",
+"url": "https://www.kosmetikaeva.eu/oleje/nahrin-bodlakovy-olej-500-ml/",
+"znacka": "Nahrin"
+},
 "6061/100": {
 "akce": null,
-"cena": null,
+"cena": 699.0,
 "kod": "6061/100",
 "nazev": "Just Aroma sprej Alpský vánek 100 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/just-aroma-sprej-alpsky-vanek-100-ml/",
 "znacka": "Just"
 },
 "6064": {
 "akce": null,
-"cena": null,
+"cena": 789.0,
 "kod": "6064",
 "nazev": "Just VJ Tonik 150 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-vj-tonik-150-ml/",
 "znacka": "Just"
 },
 "6065/10": {
 "akce": null,
-"cena": null,
+"cena": 159.0,
 "kod": "6065/10",
-"nazev": "Just VJ Noční krém – 10 ml",
-"url": null,
+"nazev": "Just VJ Noční krém Objem: 10 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-vj-nocni-krem-50-ml/?variantId=54004",
 "znacka": "Just"
 },
 "6065/50": {
 "akce": null,
-"cena": null,
+"cena": 1149.0,
 "kod": "6065/50",
-"nazev": "Just VJ Noční krém – 50 ml",
-"url": null,
+"nazev": "Just VJ Noční krém Objem: 50 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-vj-nocni-krem-50-ml/?variantId=54001",
 "znacka": "Just"
 },
 "6066/30": {
@@ -1281,10 +1313,10 @@
 },
 "6066/50": {
 "akce": null,
-"cena": null,
+"cena": 1169.0,
 "kod": "6066/50",
-"nazev": "Just VJ Denní krém – 50 ml",
-"url": null,
+"nazev": "Just VJ Denní krém Objem: 50 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-vj-denni-krem/?variantId=54501",
 "znacka": "Just"
 },
 "6081A": {
@@ -1297,10 +1329,10 @@
 },
 "6087": {
 "akce": null,
-"cena": null,
+"cena": 1269.0,
 "kod": "6087",
 "nazev": "Just VJ Sérum 30 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-vj-serum-30-ml/",
 "znacka": "Just"
 },
 "6094": {
@@ -1313,10 +1345,10 @@
 },
 "6095": {
 "akce": null,
-"cena": null,
+"cena": 719.0,
 "kod": "6095",
 "nazev": "Just VJ Odličovač 150 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-vj-odlicovac-150-ml/",
 "znacka": "Just"
 },
 "6097": {
@@ -1337,11 +1369,19 @@
 },
 "6098/50": {
 "akce": null,
-"cena": null,
+"cena": 1189.0,
 "kod": "6098/50",
-"nazev": "Just VJ 24h krém – 50 ml",
-"url": null,
+"nazev": "Just VJ 24h krém Objem: 50 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-vj-24h-krem-50-ml/?variantId=54007",
 "znacka": "Just"
+},
+"6142": {
+"akce": null,
+"cena": 659.0,
+"kod": "6142",
+"nazev": "Nahrin Kyselina listová komplex doplněk stravy 60 tablet",
+"url": "https://www.kosmetikaeva.eu/vitaminy-a-mineraly/nahrin-tablety-s-kyselinou-listovou-doplnek-stravy-60-tablet/",
+"znacka": "Nahrin"
 },
 "6144": {
 "akce": null,
@@ -1361,10 +1401,10 @@
 },
 "6186": {
 "akce": null,
-"cena": null,
+"cena": 629.0,
 "kod": "6186",
 "nazev": "Just Baby & Kids mycí balzám na tělo a vlásky 200 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/pro-deti/just-baby-kids-myci-balzam-na-telo-a-vlasky-200-ml/",
 "znacka": "Just"
 },
 "6187": {
@@ -1377,42 +1417,50 @@
 },
 "6207": {
 "akce": null,
-"cena": null,
+"cena": 429.0,
 "kod": "6207",
 "nazev": "Just Care Intim pečující gel 30 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/telo-2/just-care-intim-pecujici-gel-30-ml/",
 "znacka": "Just"
 },
 "6231": {
 "akce": null,
-"cena": null,
+"cena": 729.0,
 "kod": "6231",
-"nazev": "Just Deo Plus Intense 75 ml",
-"url": null,
+"nazev": "Just Deo Plus Intense 75 ml deodorant sprej",
+"url": "https://www.kosmetikaeva.eu/telo-2/just-deo-plus-intense-75-ml/",
 "znacka": "Just"
+},
+"6250": {
+"akce": null,
+"cena": 679.0,
+"kod": "6250",
+"nazev": "Nahrin Vitamin D3 Complex 60 kapslí",
+"url": "https://www.kosmetikaeva.eu/vitaminy-a-mineraly/nahrin-vitamin-d3-complex-60-kapsli/",
+"znacka": "Nahrin"
 },
 "6267": {
 "akce": null,
-"cena": null,
+"cena": 589.0,
 "kod": "6267",
 "nazev": "Just Sérum na kuperózu 30 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/ruce-a-nohy-2/just-serum-na-kuperozu-30-ml/",
 "znacka": "Just"
 },
 "6268": {
 "akce": null,
-"cena": null,
+"cena": 749.0,
 "kod": "6268",
 "nazev": "JUST Tělové mléko heřmánek a vanilka 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/telo-2/just-telove-mleko-hermanek-a-vanilka-250-ml/",
 "znacka": "Just"
 },
 "6278": {
 "akce": null,
-"cena": null,
+"cena": 789.0,
 "kod": "6278",
 "nazev": "Just Tymiánový olej 10 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-tymianovy-olej-10-ml/",
 "znacka": "Just"
 },
 "6869": {
@@ -1472,19 +1520,19 @@
 "znacka": "Just"
 },
 "7390/50": {
-"akce": null,
-"cena": null,
+"akce": 529.0,
+"cena": 529.0,
 "kod": "7390/50",
-"nazev": "Just Eucasol sprej – 50 ml",
-"url": null,
+"nazev": "Just Eucasol sprej Objem: 50 ml",
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-eucasol-sprej-50-ml/?variantId=54214",
 "znacka": "Just"
 },
 "7390/75": {
 "akce": null,
-"cena": null,
+"cena": 695.0,
 "kod": "7390/75",
-"nazev": "Just Eucasol sprej – 75 ml",
-"url": null,
+"nazev": "Just Eucasol sprej Objem: 75 ml",
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-eucasol-sprej-50-ml/?variantId=54728",
 "znacka": "Just"
 },
 "7396/10": {
@@ -1503,12 +1551,28 @@
 "url": null,
 "znacka": "Just"
 },
+"7498/10": {
+"akce": null,
+"cena": 29.0,
+"kod": "7498/10",
+"nazev": "Nahrin Narosan pomerančový doplněk stravy Objem: 10 ml",
+"url": "https://www.kosmetikaeva.eu/vitaminy-a-mineraly/nahrin-narosan-pomerancovy-doplnek-stravy-500-ml/?variantId=54202",
+"znacka": "Nahrin"
+},
+"7498/500": {
+"akce": null,
+"cena": 1359.0,
+"kod": "7498/500",
+"nazev": "Nahrin Narosan pomerančový doplněk stravy Objem: 500 ml",
+"url": "https://www.kosmetikaeva.eu/vitaminy-a-mineraly/nahrin-narosan-pomerancovy-doplnek-stravy-500-ml/?variantId=54205",
+"znacka": "Nahrin"
+},
 "7618/10": {
 "akce": null,
-"cena": null,
+"cena": 99.0,
 "kod": "7618/10",
-"nazev": "Just Appenzellský bylinný krém – 10 ml",
-"url": null,
+"nazev": "Just Appenzellský bylinný krém Objem: 10 ml",
+"url": "https://www.kosmetikaeva.eu/specialni-pece/just-appenzellsky-bylinny-krem-50-ml/?variantId=53662",
 "znacka": "Just"
 },
 "7618/30": {
@@ -1521,34 +1585,34 @@
 },
 "7618/50": {
 "akce": null,
-"cena": null,
+"cena": 529.0,
 "kod": "7618/50",
-"nazev": "Just Appenzellský bylinný krém – 50 ml",
-"url": null,
+"nazev": "Just Appenzellský bylinný krém Objem: 50 ml",
+"url": "https://www.kosmetikaeva.eu/specialni-pece/just-appenzellsky-bylinny-krem-50-ml/?variantId=53668",
 "znacka": "Just"
 },
 "7669/30": {
 "akce": null,
-"cena": null,
+"cena": 899.0,
 "kod": "7669/30",
-"nazev": "Just VJ 24h krém – 30 ml",
-"url": null,
+"nazev": "Just VJ 24h krém Objem: 30 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-vj-24h-krem-50-ml/?variantId=54504",
 "znacka": "Just"
 },
 "7687/10": {
 "akce": null,
-"cena": null,
+"cena": 165.0,
 "kod": "7687/10",
-"nazev": "Just VJ Maska – 10 ml",
-"url": null,
+"nazev": "Just VJ Osvěžující pleťová maska s krémovou texturou Objem: 10 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-vj-maska-75-ml/?variantId=54698",
 "znacka": "Just"
 },
 "7687/75": {
 "akce": null,
-"cena": null,
+"cena": 949.0,
 "kod": "7687/75",
-"nazev": "Just VJ Maska – 75 ml",
-"url": null,
+"nazev": "Just VJ Osvěžující pleťová maska s krémovou texturou Objem: 75 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-vj-maska-75-ml/?variantId=54701",
 "znacka": "Just"
 },
 "7717/100": {
@@ -1569,10 +1633,10 @@
 },
 "848/250": {
 "akce": null,
-"cena": null,
+"cena": 749.0,
 "kod": "848/250",
 "nazev": "Just for Men sprchový gel 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/just-for-men-sprchovy-gel-250-ml/",
 "znacka": "Just"
 },
 "8833/10": {
@@ -1585,18 +1649,18 @@
 },
 "8833/100": {
 "akce": null,
-"cena": null,
+"cena": 769.0,
 "kod": "8833/100",
-"nazev": "Just Tymiánový krém – 100 ml",
-"url": null,
+"nazev": "Just Tymiánový krém Objem: 100 ml",
+"url": "https://www.kosmetikaeva.eu/telo-2/just-tymianovy-krem-100-ml/?variantId=53944",
 "znacka": "Just"
 },
 "8833/30": {
 "akce": null,
-"cena": null,
+"cena": 349.0,
 "kod": "8833/30",
-"nazev": "Just Tymiánový krém – 30 ml",
-"url": null,
+"nazev": "Just Tymiánový krém Objem: 30 ml",
+"url": "https://www.kosmetikaeva.eu/telo-2/just-tymianovy-krem-100-ml/?variantId=53938",
 "znacka": "Just"
 },
 "8833/60": {
@@ -1609,18 +1673,18 @@
 },
 "8836/20": {
 "akce": null,
-"cena": null,
+"cena": 539.0,
 "kod": "8836/20",
-"nazev": "Just Olej z 31 léčivých bylin – 20 ml",
-"url": null,
+"nazev": "Just Olej z 31 léčivých bylin Objem: 20 ml",
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-olej-z-31-lecivych-bylin-75-ml/?variantId=53959",
 "znacka": "Just"
 },
 "8836/50": {
 "akce": null,
-"cena": null,
+"cena": 1199.0,
 "kod": "8836/50",
-"nazev": "Just Olej z 31 léčivých bylin – 50 ml",
-"url": null,
+"nazev": "Just Olej z 31 léčivých bylin Objem: 50 ml",
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-olej-z-31-lecivych-bylin-75-ml/?variantId=53962",
 "znacka": "Just"
 },
 "8836/75": {
@@ -1633,10 +1697,10 @@
 },
 "8845": {
 "akce": null,
-"cena": null,
+"cena": 699.0,
 "kod": "8845",
 "nazev": "Just Lamelloderm sprchový gel 200 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/just-lamelloderm-sprchovy-gel-200-ml/",
 "znacka": "Just"
 },
 "8848/10": {
@@ -1649,10 +1713,10 @@
 },
 "8848/100": {
 "akce": null,
-"cena": null,
+"cena": 789.0,
 "kod": "8848/100",
-"nazev": "Just Arnikový krém-gel – 100 ml",
-"url": null,
+"nazev": "Just Arnikový krém-gel Objem: 100 ml",
+"url": "https://www.kosmetikaeva.eu/specialni-pece/just-arnikovy-krem-gel-100-ml/?variantId=54049",
 "znacka": "Just"
 },
 "8848/3 M": {
@@ -1673,10 +1737,10 @@
 },
 "8848/60": {
 "akce": null,
-"cena": null,
+"cena": 549.0,
 "kod": "8848/60",
-"nazev": "Just Arnikový krém-gel – 60 ml",
-"url": null,
+"nazev": "Just Arnikový krém-gel Objem: 60 ml",
+"url": "https://www.kosmetikaeva.eu/specialni-pece/just-arnikovy-krem-gel-100-ml/?variantId=54046",
 "znacka": "Just"
 },
 "8854/03": {
@@ -1745,34 +1809,34 @@
 },
 "8896/60": {
 "akce": null,
-"cena": null,
+"cena": 465.0,
 "kod": "8896/60",
-"nazev": "Just Levandulový krém – 60 ml",
-"url": null,
+"nazev": "Just Levandulový krém Objem: 60 ml",
+"url": "https://www.kosmetikaeva.eu/ruce-a-nohy-2/just-levandulovy-krem-100-ml/?variantId=53758",
 "znacka": "Just"
 },
 "8908": {
 "akce": null,
-"cena": null,
+"cena": 889.0,
 "kod": "8908",
 "nazev": "Just Levandulový sprej - 115 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/just-levandulovy-sprej-100-ml/",
 "znacka": "Just"
 },
 "8914": {
 "akce": null,
-"cena": null,
+"cena": 1099.0,
 "kod": "8914",
 "nazev": "Just Opalovací mléko SPF 15 ve spreji 200 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/opalovani/just-opalovaci-mleko-spf-15-ve-spreji-200-ml/",
 "znacka": "Just"
 },
 "9091": {
 "akce": null,
-"cena": null,
+"cena": 449.0,
 "kod": "9091",
-"nazev": "Just Mýdlo na ruce 250 ml",
-"url": null,
+"nazev": "Just Mýdlo na ruce hroznová jádra, citron, mandarinka a máta 250 ml",
+"url": "https://www.kosmetikaeva.eu/tekuta-mydla-2/just-mydlo-na-ruce-250-ml/",
 "znacka": "Just"
 },
 "9097": {
@@ -1785,18 +1849,18 @@
 },
 "9233": {
 "akce": null,
-"cena": null,
+"cena": 549.0,
 "kod": "9233",
-"nazev": "Just Gel na holení 100 ml",
-"url": null,
+"nazev": "Just for Men Gel na holení 100 ml",
+"url": "https://www.kosmetikaeva.eu/pro-muze/just-gel-na-holeni-100-ml/",
 "znacka": "Just"
 },
 "9349": {
 "akce": null,
-"cena": null,
+"cena": 649.0,
 "kod": "9349",
 "nazev": "Just Relaxační koupel 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/just-relaxacni-koupel-250-ml/",
 "znacka": "Just"
 },
 "9358": {
@@ -1825,10 +1889,10 @@
 },
 "9462/100": {
 "akce": null,
-"cena": null,
+"cena": 699.0,
 "kod": "9462/100",
-"nazev": "Just TEA TREE krém s manukou a rosalinou – 100 ml",
-"url": null,
+"nazev": "Just TEA TREE krém s manukou a rosalinou Objem: 100 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-tea-tree-krem-s-manukou-a-rosalinou-100-ml/?variantId=53728",
 "znacka": "Just"
 },
 "9462/30": {
@@ -1841,10 +1905,10 @@
 },
 "9462/60": {
 "akce": null,
-"cena": null,
+"cena": 499.0,
 "kod": "9462/60",
-"nazev": "Just TEA TREE krém s manukou a rosalinou – 60 ml",
-"url": null,
+"nazev": "Just TEA TREE krém s manukou a rosalinou Objem: 60 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-tea-tree-krem-s-manukou-a-rosalinou-100-ml/?variantId=53731",
 "znacka": "Just"
 },
 "9462A": {
@@ -1857,10 +1921,10 @@
 },
 "9466/10": {
 "akce": null,
-"cena": null,
+"cena": 39.0,
 "kod": "9466/10",
-"nazev": "Just Deo Intim mycí gel – 10 ml",
-"url": null,
+"nazev": "Just Deo Intim mycí gel Objem: 10 ml",
+"url": "https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/just-deo-intim-myci-gel-250-ml/?variantId=56368",
 "znacka": "Just"
 },
 "9466/125": {
@@ -1881,18 +1945,18 @@
 },
 "9472/100": {
 "akce": null,
-"cena": null,
+"cena": 779.0,
 "kod": "9472/100",
-"nazev": "Just Krém moruše a lékořice – 100 ml",
-"url": null,
+"nazev": "Just Krém moruše a lékořice Objem: 100 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-krem-moruse-a-lekorice-60-ml/?variantId=54721",
 "znacka": "Just"
 },
 "9472/60": {
 "akce": null,
-"cena": null,
+"cena": 569.0,
 "kod": "9472/60",
-"nazev": "Just Krém moruše a lékořice – 60 ml",
-"url": null,
+"nazev": "Just Krém moruše a lékořice Objem: 60 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-krem-moruse-a-lekorice-60-ml/?variantId=54718",
 "znacka": "Just"
 },
 "9660": {
@@ -1905,18 +1969,18 @@
 },
 "9702": {
 "akce": null,
-"cena": null,
+"cena": 749.0,
 "kod": "9702",
 "nazev": "Just Šampon pro světlé a šedivé vlasy 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/vlasy/just-sampon-pro-svetle-a-sedive-vlasy-250-ml/",
 "znacka": "Just"
 },
 "9705": {
 "akce": null,
-"cena": null,
+"cena": 799.0,
 "kod": "9705",
 "nazev": "JUST Šampon pro silné vlasy 250 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/vlasy/just-sampon-pro-silne-vlasy-250-ml/",
 "znacka": "Just"
 },
 "9726": {
@@ -1929,18 +1993,18 @@
 },
 "9732": {
 "akce": null,
-"cena": null,
+"cena": 599.0,
 "kod": "9732",
 "nazev": "Just Éterický olej Deep Focus 10 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/esencialni-oleje/just-etericky-olej-deep-focus-10-ml/",
 "znacka": "Just"
 },
 "9768": {
 "akce": null,
-"cena": null,
+"cena": 1199.0,
 "kod": "9768",
-"nazev": "Just Dárková sada Harmonie",
-"url": null,
+"nazev": "Just Dárková sada Harmonie - Sprchový gel se santalovým dřevem 125 ml + Tělové máslo se santalovým dřevem 100 ml + Deo Plus Intense Sandalwood 30 ml",
+"url": "https://www.kosmetikaeva.eu/telo-2/just-darkova-harmonie/",
 "znacka": "Just"
 },
 "9771": {
@@ -1953,18 +2017,18 @@
 },
 "9774": {
 "akce": null,
-"cena": null,
+"cena": 799.0,
 "kod": "9774",
-"nazev": "Just Dárková sada Pro něj",
-"url": null,
+"nazev": "Just for Men sprchový gel Meisterwurz 125 ml + 2 in 1 Face Care 30 ml + kosmetická taštička dárková sada",
+"url": "https://www.kosmetikaeva.eu/pro-muze/just-darkova-sada-pro-nej/",
 "znacka": "Just"
 },
 "9796": {
 "akce": null,
-"cena": null,
+"cena": 899.0,
 "kod": "9796",
 "nazev": "Just Vita +energy 30 x 2g",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/vitaminy-a-mineraly/just-vita--energy/",
 "znacka": "Just"
 },
 "9799": {
@@ -1985,10 +2049,10 @@
 },
 "9805": {
 "akce": null,
-"cena": null,
+"cena": 199.0,
 "kod": "9805",
 "nazev": "JUST Kovová láhev s rozprašovačem 300 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/specialni-cistici-prostredky/just-kovova-lahev-s-rozprasovacem-300-ml/",
 "znacka": "Just"
 },
 "9811": {
@@ -2001,34 +2065,34 @@
 },
 "ACV-PEEL-150": {
 "akce": null,
-"cena": null,
+"cena": 399.0,
 "kod": "ACV-PEEL-150",
 "nazev": "Just Aroma Care Vitality sprchový peeling 150 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/telo-2/just-aroma-care-vitality-sprchovy-peeling-150-ml/",
 "znacka": "Just"
 },
 "JUST-DIFUZER-ZL": {
 "akce": null,
-"cena": null,
+"cena": 809.0,
 "kod": "JUST-DIFUZER-ZL",
 "nazev": "Just Ultrazvukový difuzér na esenciální oleje – zlatý",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/just-ultrazvukovy-difuzer-na-esencialni-oleje-zlaty/",
 "znacka": "Just"
 },
 "JUST-HACEK-AUTO": {
 "akce": null,
-"cena": null,
+"cena": 399.0,
 "kod": "JUST-HACEK-AUTO",
 "nazev": "Just Háček na tašky do auta",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/pece-o-vozidlo/just-hacek-na-tasky-do-auta/",
 "znacka": "Just"
 },
 "JUST-MASLO-KAKAO": {
 "akce": null,
-"cena": null,
+"cena": 499.0,
 "kod": "JUST-MASLO-KAKAO",
 "nazev": "Just Tělové máslo kakao a jantar 150 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/telo-2/just-telove-maslo-kakao-a-jantar-150-ml/",
 "znacka": "Just"
 },
 "JUST-MASLO-MYRTA": {
@@ -2049,18 +2113,18 @@
 },
 "JUST-VK14": {
 "akce": null,
-"cena": null,
+"cena": 2599.0,
 "kod": "JUST-VK14",
 "nazev": "Just Vánoční kalendář 14 dárků",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/telo-2/just-vanocni-kalendar-14-darku/",
 "znacka": "Just"
 },
 "VJ6063": {
 "akce": null,
-"cena": null,
+"cena": 899.0,
 "kod": "VJ6063",
 "nazev": "Just VJ Čisticí krém 125 ml",
-"url": null,
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-vj-cistici-krem-125-ml/",
 "znacka": "Just"
 },
 "VJ6066": {
@@ -2081,18 +2145,18 @@
 },
 "VJ6099/10": {
 "akce": null,
-"cena": null,
+"cena": 199.0,
 "kod": "VJ6099/10",
-"nazev": "Just VJ Hydrogel – 10 ml",
-"url": null,
+"nazev": "Just VJ Hydrogel Objem: 10 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-vj-hydrogel-50-ml/?variantId=54692",
 "znacka": "Just"
 },
 "VJ6099/50": {
 "akce": null,
-"cena": null,
+"cena": 929.0,
 "kod": "VJ6099/50",
-"nazev": "Just VJ Hydrogel – 50 ml",
-"url": null,
+"nazev": "Just VJ Hydrogel Objem: 50 ml",
+"url": "https://www.kosmetikaeva.eu/oblicej-3/just-vj-hydrogel-50-ml/?variantId=54695",
 "znacka": "Just"
 }
 }

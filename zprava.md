@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 14.12.2026 v 05:32.
+Kontrola u dodavatelů proběhla 14.12.2026 v 09:54.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -6,20 +6,9 @@ Kontrola u dodavatelů proběhla 14.12.2026 v 05:32.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (6 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (1 produktů)
 
-- ✅ zase skladem → 20 ks: [LR Aloe Vera Multi-aktivní Denní krém 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-denni-krem-50-ml/) (20674-1)
-- ✅ zase skladem → 20 ks: [Eurona Jemný čisticí prostředek na pravou kůži 500 ml](https://www.kosmetikaeva.eu/specialni-cistici-prostredky/eurona-jemny-cistici-prostredek-na-pravou-kuzi-500-ml/) (3358)
-- ✅ zase skladem → 20 ks: [Eurona Pumpička na parfém na praní](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-pumpicka-na-parfem-na-prani/) (4446)
 - ✅ zase skladem → 20 ks: [Přírodní regenerační balzám na tlapky Eurona Šťastná tlapka! 50 ml](https://www.kosmetikaeva.eu/pro-zvirata/eurona-prirodni-regeneracni-balzam-na-tlapky-stastna-tlapka-50-ml/) (AC0004)
-- ❌ dodavatel ho nenašel → 0 ks: [Essens Aromatická visačka VIP Diamond](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/essens-aromaticka-visacka-vip-diamond/) (179008)
-- ❌ dodavatel ho nenašel → 0 ks: [Essens Second Skin podkladová báze pod make-up 30 ml](https://www.kosmetikaeva.eu/oblicej-2/essens-second-skin-podkladova-baze-pod-make-up-30-ml/) (SSPRIM01)
-
-## Fyzický sklad
-
-Prodané kusy odečtené ze stránky Fyzický sklad (podle skladu na e-shopu):
-
-- Eurona Jemný čisticí prostředek na pravou kůži 500 ml (3358): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
 
 ## Ceny ke schválení
 
@@ -33,26 +22,22 @@ Soubor k importu: [ceny.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 
 ## Akce podle LR
 
-Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (10 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
+Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (7 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
 
 | Produkt | Kód | Běžná | Akční | Akce LR | Platnost |
 |---|---|--:|--:|--:|---|
-| [LR Aloe Vera Hydratační Gelový Koncentrát 100 ml](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-koncentrat-100-ml/) | 20601-1 | 479 Kč | **460 Kč** | 460 Kč (Akce 08.-14. 12. 2026) | 08.12.–14.12. |
 | [LR Aloe Vera Hydratační Tělový balzám 200 ml](https://www.kosmetikaeva.eu/telo-2/lr-av-telovy-balzam-200-ml/) | 20639-102 | 579 Kč | **499 Kč** | 499 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR Aloe Vera Ochranný krém s propolisem Série 2 ks](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-ochranny-krem-s-propolisem-serie-2-ks/) | 20729-1 | 1179 Kč | **1019 Kč** | 1019 Kč (Akce 08.-14. 12. 2026) | 08.12.–14.12. |
-| [LR Aloe Vera Regenerační Krém DermaIntense 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-dermaintense-50-ml/) | 20606 | 1079 Kč | **875 Kč** | 875 Kč (Akce 08.-14. 12. 2026) | 08.12.–14.12. |
-| [LR Aloe Vera Regenerační Noční Krém 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-regeneracni-nocni-krem-50-ml/) | 20675-301 | 809 Kč | **649 Kč** | 649 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR Aloe Vera Zjemňující oční krém 15 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-zjemnujici-ocni-krem-15-ml/) | 20677-401 | 779 Kč | **629 Kč** | 629 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR LIFETAKT 5in1 Beauty Elixir 30 × 25 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-5in1-beauty-elixir-30--25-ml/) | 81140-98 | 3989 Kč | **3675 Kč** | 3675 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR LIFETAKT Colostrum Liquid Série 2 x 125 ml](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-direct-2-x-125-ml/) | 80363-599 | 2189 Kč | **2019 Kč** | 2019 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-serie-5--500-ml/) | 80945-19 | 2729 Kč | **2665 Kč** | 2665 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR Lifetakt Colostrum 3 x 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-compact-serie-3-x-60-kapsli/) | 80389-101 | 3899 Kč | **3399 Kč** | 3399 Kč (Akce 08.-14. 12. 2026) | 08.12.–14.12. |
 
-## Dodavatel produkt nenašel (84)
+## Dodavatel produkt nenašel (83)
 
 Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10. 2026): co výrobce už na webu nemá, na e-shopu nebude – po ověření u výrobce (vyhledávání na jeho webu) produkt skrýt. Vyprodané zboží, které výrobce na webu má, zůstává viditelné se skladem 0.
 
-- [Eurona ADINÉ Parfém na praní 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-adine-parfem-na-prani-250-ml/) (1264)
 - [Eurona Black Pearl Parfém na praní 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-black-pearl-parfem-na-prani-250-ml/) (1265)
 - [Eurona The Garden of Dreams Parfém na praní 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-the-garden-of-dreams-parfem-na-prani-250-ml/) (1268)
 - [Eurona Parfémová sašetka Thought Magic 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-parfemova-sasetka-thought-magic-125-ml/) (1278)
@@ -153,4 +138,4 @@ Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu ne
 | LR | [LR LIFETAKT Colostrum Liquid Série 6 ks](https://www.lr-czech.com/zdravi) | 96567-99 | ✅ | – | – | 01.12. |
 | LR | [LR Lifetakt 5in1 Volitelná Série](https://www.lr-czech.com/krasa) | 81141 | ✅ | – | – | 01.12. |
 
-Celkem dodavatelé nabízejí 27 produktů, které na e-shopu nejsou (Eurona 9, Essens 12, LR 6) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
+Celkem dodavatelé nabízejí 28 produktů, které na e-shopu nejsou (Eurona 9, Essens 13, LR 6) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
