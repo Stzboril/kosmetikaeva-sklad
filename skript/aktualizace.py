@@ -134,14 +134,16 @@ def eshop_produkty():
         for it in ET.fromstring(r.content).iter("item"):
             kod = (it.get("id") or "").strip().upper()
             q = cislo(it.findtext("stock_quantity"))
+            # feed dostupnosti píše u variant místo lomítka podtržítko (8833/30 -> 8833_30)
+            kj = kod if kod in ESHOP_JUST else kod.replace("_", "/")
             if q is not None:
-                dostupnost.add(kod)
+                dostupnost.update((kod, kj))
             if kod in out and q is not None:
                 out[kod]["sklad"] = int(q)
                 out[kod]["presny"] = True  # přesný počet kusů (ne jen skladem / není skladem)
-            elif kod in ESHOP_JUST and q is not None:
-                ESHOP_JUST[kod]["sklad"] = int(q)
-                ESHOP_JUST[kod]["presny"] = True
+            elif kj in ESHOP_JUST and q is not None:
+                ESHOP_JUST[kj]["sklad"] = int(q)
+                ESHOP_JUST[kj]["presny"] = True
     # JUST / Nahrin, které nejsou v žádném feedu (vyprodané nebo skryté), mají na e-shopu 0 ks.
     # Jen když se feed dostupnosti opravdu načetl – jinak by výpadek feedu „vynuloval“ všechno.
     if len(dostupnost) >= 300:
