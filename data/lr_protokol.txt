@@ -1,30 +1,21 @@
-2026-12-13T07:27+01:00
+2026-12-14T05:28+01:00
 pokus 1
-Stahování: WebFetch u prvních 3 stránek vrátil jen prvních 40 karet (zdraví má 58, krása 173), u dalších stránek RATE_LIMIT_EXCEEDED nebo uložené kopie z října 2026 (proti-starnuti, zdravi-reseni, sera) – nepoužito. Proto vestavěný prohlížeč aplikace Claude, AJAX výpis /dataN?data=KategorieProduktyAjax (všechny karty každé kategorie = rowMax, čteno z DOM); 12 karet bez „Cena“ (partnerské sady) vynecháno. Soubor řádků složen z dosavadního data/lr.json a rozdílů (605 karet, 235 kódů; změna: 28101-1, 28100-201 a 20676-101 nově není skladem).
-https://www.lr-czech.com/zdravi – 54 řádků
-https://www.lr-czech.com/krasa – 171 řádků
-https://www.lr-czech.com/aloe-vera-care – 48 řádků
-https://www.lr-czech.com/parfemy – 28 řádků
-https://www.lr-czech.com/proti-starnuti – 32 řádků
-https://www.lr-czech.com/pece-o-telo – 52 řádků
-https://www.lr-czech.com/zdravi-reseni – 28 řádků
-https://www.lr-czech.com/health-mission-top-produkty – 10 řádků
-https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem – 5 řádků
-https://www.lr-czech.com/denni-nocni-ocni – 25 řádků
-https://www.lr-czech.com/make-up – 26 řádků
-https://www.lr-czech.com/pece-o-plet – 68 řádků
-https://www.lr-czech.com/sera – 17 řádků
-https://www.lr-czech.com/pece-o-telo-zuby – 4 řádků
-https://www.lr-czech.com/specialiste – 37 řádků
-Ověření „není skladem“ (štítek přímo v DOM karty daného kódu):
-20676-101 – ANO
-20856-1 – ANO
-23113-101 – ANO
-23114-101 – ANO
-27172-1 – ANO
-28100-201 – ANO
-28101-1 – ANO
-28283-1 – ANO
-30711-1 – ANO
-30734-1 – ANO
-Uloženo 235 produktů LR, z toho není skladem: 10, v akci: 58
+WebFetch: první 3 stránky (zdravi, krasa, aloe-vera-care) selhaly shodně chybou PROVENANCE_REQUIRED – použit náhradní postup: vestavěný prohlížeč, AJAX výpis kategorií (sort=BEST), partner přihlášen. Karty po kategoriích (v závorce karty bez ceny – vynechány):
+https://www.lr-czech.com/zdravi – 58 (bez ceny 4; rowMax 58)
+https://www.lr-czech.com/krasa – 174 (bez ceny 2)
+https://www.lr-czech.com/aloe-vera-care – 49 (bez ceny 1)
+https://www.lr-czech.com/parfemy – 29 (bez ceny 1)
+https://www.lr-czech.com/proti-starnuti – 33
+https://www.lr-czech.com/pece-o-telo – 53 (bez ceny 1)
+https://www.lr-czech.com/zdravi-reseni – 29 (bez ceny 1)
+https://www.lr-czech.com/health-mission-top-produkty – 10
+https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem – 5
+https://www.lr-czech.com/denni-nocni-ocni – 26
+https://www.lr-czech.com/make-up – 26
+https://www.lr-czech.com/pece-o-plet – 69
+https://www.lr-czech.com/sera – 17
+https://www.lr-czech.com/pece-o-telo-zuby – 4
+https://www.lr-czech.com/specialiste – 39 (bez ceny 2)
+Celkem 609 karet s cenou, 236 kódů. Rozdíly proti data/lr.json z 13. 12.: nový kód 28503-101 LR ZEITGARD Racine Série Q10 (993 Kč, Akce 14.12.2026, skladem); zmizelé 0; změněné 0.
+Ověření „není skladem“: štítky čteny přímo z DOM karet (beze změny proti včerejšku).
+Uloženo 236 produktů LR, z toho není skladem: 10, v akci: 59

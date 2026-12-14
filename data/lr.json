@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-13T08:27+02:00",
+"cas": "2026-12-14T06:28+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -706,6 +706,18 @@
 "28502-1": {
 "cena": 355.0,
 "nazev": "LR ZEITGARD Racine Q10 Oční krém",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
+},
+"28503-101": {
+"akce": {
+"cena": 993.0,
+"do": "2026-12-14",
+"od": "2026-12-14",
+"stitek": "Akce 14.12.2026"
+},
+"cena": null,
+"nazev": "LR ZEITGARD Racine Série Q10",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
