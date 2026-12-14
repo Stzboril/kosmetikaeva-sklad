@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 14.12.2026 v 09:54.
+Kontrola u dodavatelů proběhla 14.12.2026 v 10:45.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -34,7 +34,7 @@ Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 | [LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-serie-5--500-ml/) | 80945-19 | 2729 Kč | **2665 Kč** | 2665 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR Lifetakt Colostrum 3 x 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-compact-serie-3-x-60-kapsli/) | 80389-101 | 3899 Kč | **3399 Kč** | 3399 Kč (Akce 08.-14. 12. 2026) | 08.12.–14.12. |
 
-## Dodavatel produkt nenašel (83)
+## Dodavatel produkt nenašel (80)
 
 Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10. 2026): co výrobce už na webu nemá, na e-shopu nebude – po ověření u výrobce (vyhledávání na jeho webu) produkt skrýt. Vyprodané zboží, které výrobce na webu má, zůstává viditelné se skladem 0.
 
@@ -85,7 +85,6 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Home Perfume - Floral Temptation 150 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/essens-home-perfume-floral-temptation-150-ml/) (HPS09)
 - [Essens m038 parfém pánský 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfem-m038-50-ml/) (M03850)
 - [Essens Sprchový gel pro muže m041 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-pro-muze-m041-150-ml/) (M041G)
-- [Essens Sprchový gel m045 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-m045-150-ml/) (M045GX)
 - [Essens Lesk na rty pro větší objem 03 6 ml](https://www.kosmetikaeva.eu/rty/essens-lesk-na-rty-pro-vetsi-objem-03-6-ml/) (MGLOSS03)
 - [Essens Lesk na rty pro větší objem 05 6 ml](https://www.kosmetikaeva.eu/rty/essens-lesk-na-rty-pro-vetsi-objem-05-6-ml/) (MGLOSS05)
 - [Essens Růžová voda 125 ml](https://www.kosmetikaeva.eu/oblicej-3/essens-ruzova-voda-125-ml/) (MHE07)
@@ -113,22 +112,22 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Second Skin make-up 35 ml barva: 08](https://www.kosmetikaeva.eu/oblicej-2/essens-second-skin-make-up-35-ml/?variantId=51445) (SSFND08)
 - [Essens Second Skin podkladová báze pod make-up 30 ml](https://www.kosmetikaeva.eu/oblicej-2/essens-second-skin-podkladova-baze-pod-make-up-30-ml/) (SSPRIM01)
 - [Essens w110 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w110-50-ml/) (W11050)
-- [Essens Sprchový gel w111 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-w111-150-ml/) (W111GX)
 - [Essens w134 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w134-50-ml/) (W13450)
-- [Essens Sprchový gel w142 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-w142-150-ml/) (W142GX)
 - [Essens Sprchový gel w187 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-w187-150-ml/) (W187GX)
 - [Essens Boudoir Second Skin parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-parfem-essens-boudoir-second-skin-50-ml/) (WBOUD01)
 - [Essens Body Mist Rio Pistachio 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-rio-pistachio-95-ml/) (WLMT11M)
 - [Essens Body Mist Dragon Kiss 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-dragon-kiss-95-ml/) (WLMT12M)
 - [Essens Body Mist Morning Mimosa 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-morning-mimosa-95-ml/) (WLMT13M)
 
-## Nové u dodavatele (9)
+## Nové u dodavatele (11)
 
 Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu nejsou. Navržená cena = doporučená − 8 % podle pravidla.
 
 | Výrobce | Produkt | Kód | Skladem | Doporučená | Navržená | Od |
 |---|---|---|:-:|--:|--:|--:|
 | LR | [LR ZEITGARD Racine Série Q10](https://www.lr-czech.com/krasa) | 28503-101 | ✅ | – | – | 14.12. |
+| Essens | High Protein Shake – čokoláda | VIBE02 | ✅ | 1285 Kč | 1189 Kč | 14.12. |
+| Essens | High Protein Shake – banán & jahoda | VIBE01 | ✅ | 1285 Kč | 1189 Kč | 14.12. |
 | Eurona | [S vůní Diwa Romantica](https://www.euronabycerny.com/p/38160/set-1252ca01793418) | 38160 | ✅ | 398 Kč | 369 Kč | 11.12. |
 | Eurona | [S vůní Večernice](https://www.euronabycerny.com/p/38159/set-1087ca01663101) | 38159 | ✅ | 398 Kč | 369 Kč | 11.12. |
 | Eurona | [S vůní Černý hrozen](https://www.euronabycerny.com/p/38158/set-1088ca01643093) | 38158 | ✅ | 408 Kč | 379 Kč | 11.12. |
@@ -138,4 +137,4 @@ Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu ne
 | LR | [LR LIFETAKT Colostrum Liquid Série 6 ks](https://www.lr-czech.com/zdravi) | 96567-99 | ✅ | – | – | 01.12. |
 | LR | [LR Lifetakt 5in1 Volitelná Série](https://www.lr-czech.com/krasa) | 81141 | ✅ | – | – | 01.12. |
 
-Celkem dodavatelé nabízejí 28 produktů, které na e-shopu nejsou (Eurona 9, Essens 13, LR 6) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
+Celkem dodavatelé nabízejí 30 produktů, které na e-shopu nejsou (Eurona 9, Essens 15, LR 6) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
