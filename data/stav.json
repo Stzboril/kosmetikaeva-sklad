@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-14T21:47+01:00",
+"cas": "2026-12-15T05:23+01:00",
 "fyzicky": {
 "1010": 1,
 "1020": 15,
@@ -263,7 +263,7 @@
 "6095": 2,
 "6097": 0,
 "6098/10": 0,
-"6098/50": 2,
+"6098/50": 1,
 "6134": 1,
 "6144": 0,
 "6161": 0,
@@ -287,7 +287,7 @@
 "7305": 0,
 "7306": 0,
 "7390/1-5": 0,
-"7390/50": 390,
+"7390/50": 379,
 "7390/75": 25,
 "7396/10": 2,
 "7396/20": 0,
@@ -305,7 +305,7 @@
 "8833/10": 0,
 "8833/100": 22,
 "8833/30": 6,
-"8833/60": 6,
+"8833/60": 2,
 "8836/20": 18,
 "8836/50": 6,
 "8836/75": 3,
@@ -319,7 +319,7 @@
 "8854/10": 0,
 "8854/100": 0,
 "8854/30": 0,
-"8854/60": 1,
+"8854/60": 0,
 "8896/10": 0,
 "8896/100": 0,
 "8896/30": 0,
@@ -391,7 +391,7 @@
 "W11450": 2,
 "W11550": 3,
 "W11650": 1,
-"W11750": 2,
+"W11750": 1,
 "W12450": 1,
 "W12750": 2,
 "W13050": 5,
@@ -1214,7 +1214,7 @@
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20601-1": {
-"dop": null,
+"dop": 515.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -1234,7 +1234,7 @@
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20606": {
-"dop": null,
+"dop": 1169.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -1385,7 +1385,7 @@
 },
 "20729-1": {
 "dop": null,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20730-1": {
@@ -1535,7 +1535,7 @@
 },
 "27091-101": {
 "dop": null,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "27172-1": {
@@ -1725,12 +1725,12 @@
 },
 "28500-101": {
 "dop": 405.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "28501-201": {
 "dop": 475.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "28502-1": {
@@ -3359,7 +3359,7 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80205-419": {
-"dop": 655.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
@@ -3374,7 +3374,7 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80331-499": {
-"dop": 1389.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
@@ -3394,7 +3394,7 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80360-499": {
-"dop": null,
+"dop": 1515.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
@@ -3415,7 +3415,7 @@
 },
 "80389-101": {
 "dop": null,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80527-19": {
@@ -3594,7 +3594,7 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81330-98": {
-"dop": 925.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
@@ -5270,7 +5270,7 @@
 },
 "M902GX": {
 "dop": 210.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-m902-d373819/"
 },
 "M90350X": {

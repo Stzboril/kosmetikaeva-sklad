@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 14.12.2026 v 21:47.
+Kontrola u dodavatelů proběhla 15.12.2026 v 05:23.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -6,31 +6,25 @@ Kontrola u dodavatelů proběhla 14.12.2026 v 21:47.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (3 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (8 produktů)
 
 - ✅ zase skladem → 20 ks: [Essens m007 parfém pánský 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfem-m007-50-ml/) (M00750)
 - ✅ zase skladem → 20 ks: [Essens w137 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w137-50-ml/) (W13750)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Aloe Vera Ochranný krém s propolisem Série 2 ks](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-ochranny-krem-s-propolisem-serie-2-ks/) (20729-1)
+- ❌ není skladem → 0 ks: [LR Milk & Honey tělový krém 200 ml + pěna do koupele 250 ml + krémové mýdlo 250 ml + krém na ruce 75 ml dárková sada](https://www.kosmetikaeva.eu/telo-2/lr-milk-honey-serie-pro-peci-o-telo-darkove-baleni/) (27091-101)
+- ❌ není skladem → 0 ks: [LR ZEITGARD Racine Q10 Denní krém 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-racine-q10-denni-krem-50-ml/) (28500-101)
+- ❌ není skladem → 0 ks: [LR ZEITGARD Racine Q10 Noční krém 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-racine-q10-nocni-krem-50-ml/) (28501-201)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Lifetakt Colostrum 3 x 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-compact-serie-3-x-60-kapsli/) (80389-101)
 - ❌ není skladem → 0 ks: [Eurona PŘÍRODNÍ PEELINGY Rozjasňující tělový peeling s hřejivým účinkem 150 ml](https://www.kosmetikaeva.eu/telo-2/eurona-prirodni-peelingy-rozjasnujici-telovy-peeling-s-hrejivym-ucinkem-150-ml/) (CC6763)
 
 ## Fyzický sklad
 
 Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
 
-- Just Jalovcový krém Objem: 60 ml (5143/60): doma 5 → 10 ks
-- Just Bodyfresh Objem: 60 ml (5171): doma 2 → 5 ks
-- Just Bodyfresh Objem: 100 ml (5171B): doma 1 → 0 ks – doprodáno
-- Just Guduchi roll-on 10 ml (5333): doma 4 → 6 ks
-- Just Gardenia roll-on 10 ml (5427): doma 2 → 4 ks
-- Just Balance & Joy 10 ml (5489): doma 0 → 2 ks
-- Just VJ Odličovač 150 ml (6095): doma 1 → 2 ks
-- Just Sérum na kuperózu 30 ml (6267): doma 4 → 3 ks
-- Just Tymiánový krém Objem: 60 ml (8833/60): doma 3 → 6 ks
-- Just Olej z 31 léčivých bylin Objem: 20 ml (8836/20): doma 11 → 18 ks
-- Just Arnikový krém-gel Objem: 60 ml (8848/60): doma 1 → 4 ks
-- Just Deo Intim mycí gel Objem: 250 ml (9466/250): doma 0 → 5 ks
-- Essens m007 parfém pánský 50 ml (M00750): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
-- Essens w127 parfém dámský 50 ml (W12750): doma 3 → 2 ks
-- Essens w130 parfém dámský 50 ml (W13050): doma 6 → 5 ks
+- Just VJ 24h krém Objem: 50 ml (6098/50): doma 2 → 1 ks
+- Just Tymiánový krém Objem: 60 ml (8833/60): doma 6 → 2 ks
+- Just Krém na ruce Objem: 60 ml (8854/60): doma 3 → 0 ks – doprodáno
+- Essens w117 parfém dámský 50 ml (W11750): doma 2 → 1 ks
 
 ## Ceny ke schválení
 
@@ -44,19 +38,20 @@ Soubor k importu: [ceny.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 
 ## Akce podle LR
 
-Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (7 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
+Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (8 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
 
 | Produkt | Kód | Běžná | Akční | Akce LR | Platnost |
 |---|---|--:|--:|--:|---|
 | [LR Aloe Vera Hydratační Tělový balzám 200 ml](https://www.kosmetikaeva.eu/telo-2/lr-av-telovy-balzam-200-ml/) | 20639-102 | 579 Kč | **499 Kč** | 499 Kč (Měsíční akce) | 01.12.–31.12. |
-| [LR Aloe Vera Ochranný krém s propolisem Série 2 ks](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-ochranny-krem-s-propolisem-serie-2-ks/) | 20729-1 | 1179 Kč | **1019 Kč** | 1019 Kč (Akce 08.-14. 12. 2026) | 08.12.–14.12. |
 | [LR Aloe Vera Zjemňující oční krém 15 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-zjemnujici-ocni-krem-15-ml/) | 20677-401 | 779 Kč | **629 Kč** | 629 Kč (Měsíční akce) | 01.12.–31.12. |
+| [LR Figuactiv Bylinný odtučňovací čaj 250 g](https://www.kosmetikaeva.eu/kava-a-caj/lr-figuactiv-bylinny-odtucnovaci-caj-250-g/) | 80205-419 | 609 Kč | **455 Kč** | 455 Kč (Akce 15.-21. 12. 2026) | 15.12.–21.12. |
 | [LR LIFETAKT 5in1 Beauty Elixir 30 × 25 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-5in1-beauty-elixir-30--25-ml/) | 81140-98 | 3989 Kč | **3675 Kč** | 3675 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR LIFETAKT Colostrum Liquid Série 2 x 125 ml](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-direct-2-x-125-ml/) | 80363-599 | 2189 Kč | **2019 Kč** | 2019 Kč (Měsíční akce) | 01.12.–31.12. |
+| [LR LIFETAKT Liver Support Kapsle 30 ks](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-liver-support-kapsle-30-ks/) | 81330-98 | 859 Kč | **785 Kč** | 785 Kč (Akce 15.-21. 12. 2026) | 15.12.–21.12. |
 | [LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-serie-5--500-ml/) | 80945-19 | 2729 Kč | **2665 Kč** | 2665 Kč (Měsíční akce) | 01.12.–31.12. |
-| [LR Lifetakt Colostrum 3 x 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-compact-serie-3-x-60-kapsli/) | 80389-101 | 3899 Kč | **3399 Kč** | 3399 Kč (Akce 08.-14. 12. 2026) | 08.12.–14.12. |
+| [LR LIFETAKT Reishi Plus Kapsle 30 kapslí](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-reishi-plus-30-kapsli/) | 80331-499 | 1279 Kč | **1179 Kč** | 1179 Kč (Akce 15.-21. 12. 2026) | 15.12.–21.12. |
 
-## Dodavatel produkt nenašel (80)
+## Dodavatel produkt nenašel (82)
 
 Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10. 2026): co výrobce už na webu nemá, na e-shopu nebude – po ověření u výrobce (vyhledávání na jeho webu) produkt skrýt. Vyprodané zboží, které výrobce na webu má, zůstává viditelné se skladem 0.
 
@@ -65,6 +60,7 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Eurona Parfémová sašetka Thought Magic 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-parfemova-sasetka-thought-magic-125-ml/) (1278)
 - [Essens Aromatická visačka VIP Diamond](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/essens-aromaticka-visacka-vip-diamond/) (179008)
 - [LR Aloe Vera Men Care Set – Antistresový krém 100 ml + 4v1 Šampon 250 ml](https://www.kosmetikaeva.eu/pro-muze/lr-aloe-vera-men-care-set/) (20454-1)
+- [LR Aloe Vera Ochranný krém s propolisem Série 2 ks](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-ochranny-krem-s-propolisem-serie-2-ks/) (20729-1)
 - [LR Aloe Vera Ochranný deo roll-on 2 ks](https://www.kosmetikaeva.eu/telo-2/lr-aloe-vera-ochranny-deo-roll-on-2-ks/) (20757-1)
 - [LR Aloe Vera Nutri-Repair Vlasová Série – Šampon 200 ml + Kondicionér 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-aloe-vera-nutri-repair-vlasova-serie/) (20881-1)
 - [LR L-Recapin Série – Tonikum 200 ml + Šampon 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-l-recapin-serie-tonikum-sampon/) (27004-1)
@@ -76,6 +72,7 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Blanc č. 5 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-parfem-blanc-by-essens-c--5-parfem-pro-zeny-50-ml/) (4ELB05)
 - [LR LIFETAKT Reishi Plus Kapsle Série 2 ks](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-reishi-plus-kapsle-serie-2-ks/) (80155-99)
 - [LR Lifetakt Woman Phyto 3 x 90 kapslí](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-woman-phyto-kapsle-serie-3-ks/) (80352-499)
+- [LR Lifetakt Colostrum 3 x 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-compact-serie-3-x-60-kapsli/) (80389-101)
 - [LR LIFETAKT Cistus Incanus Kapsle Série 2 × 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-cistus-incanus-kapsle-serie-2-60-kapsli/) (80528-199)
 - [LR LIFETAKT Cistus Incanus Winter Cure Set (5 × kapsle + Drinking Gel Immune Plus)](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-cistus-incanus-winter-cure-set-5-kapsle-drinking-gel-immune-plus/) (97386-99)
 - [Essens Tekutá matná rtěnka 6 ml barva: 03](https://www.kosmetikaeva.eu/rty/essens-tekuta-matna-rtenka-6-ml/?variantId=51484) (ADML03)
@@ -141,22 +138,19 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Body Mist Dragon Kiss 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-dragon-kiss-95-ml/) (WLMT12M)
 - [Essens Body Mist Morning Mimosa 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-morning-mimosa-95-ml/) (WLMT13M)
 
-## Nové u dodavatele (11)
+## Nové u dodavatele (8)
 
 Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu nejsou. Navržená cena = doporučená − 8 % podle pravidla.
 
 | Výrobce | Produkt | Kód | Skladem | Doporučená | Navržená | Od |
 |---|---|---|:-:|--:|--:|--:|
-| LR | [LR ZEITGARD Racine Série Q10](https://www.lr-czech.com/krasa) | 28503-101 | ✅ | – | – | 14.12. |
+| LR | [LR LIFETAKT Liver Support Série 3 ks](https://www.lr-czech.com/zdravi) | 97373-98 | ✅ | – | – | 15.12. |
+| LR | [LR LIFETAKT Reishi Plus Kapsle Série 3 ks](https://www.lr-czech.com/zdravi) | 96556-99 | ✅ | – | – | 15.12. |
 | Essens | High Protein Shake – čokoláda | VIBE02 | ✅ | 1285 Kč | 1189 Kč | 14.12. |
 | Essens | High Protein Shake – banán & jahoda | VIBE01 | ✅ | 1285 Kč | 1189 Kč | 14.12. |
 | Eurona | [S vůní Diwa Romantica](https://www.euronabycerny.com/p/38160/set-1252ca01793418) | 38160 | ✅ | 398 Kč | 369 Kč | 11.12. |
 | Eurona | [S vůní Večernice](https://www.euronabycerny.com/p/38159/set-1087ca01663101) | 38159 | ✅ | 398 Kč | 369 Kč | 11.12. |
 | Eurona | [S vůní Černý hrozen](https://www.euronabycerny.com/p/38158/set-1088ca01643093) | 38158 | ✅ | 408 Kč | 379 Kč | 11.12. |
 | Eurona | [S vůní Levandule](https://www.euronabycerny.com/p/38157/set-1092ca01683081) | 38157 | ✅ | 408 Kč | 379 Kč | 11.12. |
-| LR | [Aloe Vera Relaxační hřejivé mléko Série 2 ks](https://www.lr-czech.com/krasa) | 20728-1 | ✅ | – | – | 08.12. |
-| LR | [Aloe Vera Sprej první pomoci Série 2 ks](https://www.lr-czech.com/krasa) | 20625-10 | ✅ | – | – | 08.12. |
-| LR | [LR LIFETAKT Colostrum Liquid Série 6 ks](https://www.lr-czech.com/zdravi) | 96567-99 | ✅ | – | – | 01.12. |
-| LR | [LR Lifetakt 5in1 Volitelná Série](https://www.lr-czech.com/krasa) | 81141 | ✅ | – | – | 01.12. |
 
-Celkem dodavatelé nabízejí 30 produktů, které na e-shopu nejsou (Eurona 9, Essens 15, LR 6) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
+Celkem dodavatelé nabízejí 29 produktů, které na e-shopu nejsou (Eurona 9, Essens 15, LR 5) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
