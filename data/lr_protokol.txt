@@ -1,21 +1,21 @@
-2026-12-14T05:28+01:00
+2026-12-15T05:22+01:00
 pokus 1
 WebFetch: první 3 stránky (zdravi, krasa, aloe-vera-care) selhaly shodně chybou PROVENANCE_REQUIRED – použit náhradní postup: vestavěný prohlížeč, AJAX výpis kategorií (sort=BEST), partner přihlášen. Karty po kategoriích (v závorce karty bez ceny – vynechány):
-https://www.lr-czech.com/zdravi – 58 (bez ceny 4; rowMax 58)
-https://www.lr-czech.com/krasa – 174 (bez ceny 2)
-https://www.lr-czech.com/aloe-vera-care – 49 (bez ceny 1)
-https://www.lr-czech.com/parfemy – 29 (bez ceny 1)
-https://www.lr-czech.com/proti-starnuti – 33
-https://www.lr-czech.com/pece-o-telo – 53 (bez ceny 1)
+https://www.lr-czech.com/zdravi – 55 (bez ceny 4; rowMax 59)
+https://www.lr-czech.com/krasa – 168 (bez ceny 2)
+https://www.lr-czech.com/aloe-vera-care – 48 (bez ceny 1)
+https://www.lr-czech.com/parfemy – 28 (bez ceny 1)
+https://www.lr-czech.com/proti-starnuti – 32
+https://www.lr-czech.com/pece-o-telo – 49 (bez ceny 1)
 https://www.lr-czech.com/zdravi-reseni – 29 (bez ceny 1)
 https://www.lr-czech.com/health-mission-top-produkty – 10
 https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem – 5
-https://www.lr-czech.com/denni-nocni-ocni – 26
+https://www.lr-czech.com/denni-nocni-ocni – 25
 https://www.lr-czech.com/make-up – 26
-https://www.lr-czech.com/pece-o-plet – 69
+https://www.lr-czech.com/pece-o-plet – 68
 https://www.lr-czech.com/sera – 17
 https://www.lr-czech.com/pece-o-telo-zuby – 4
-https://www.lr-czech.com/specialiste – 39 (bez ceny 2)
-Celkem 609 karet s cenou, 236 kódů. Rozdíly proti data/lr.json z 13. 12.: nový kód 28503-101 LR ZEITGARD Racine Série Q10 (993 Kč, Akce 14.12.2026, skladem); zmizelé 0; změněné 0.
-Ověření „není skladem“: štítky čteny přímo z DOM karet (beze změny proti včerejšku).
-Uloženo 236 produktů LR, z toho není skladem: 10, v akci: 59
+https://www.lr-czech.com/specialiste – 37 (bez ceny 2)
+Celkem 601 karet s cenou, 233 kódů. Rozdíly proti data/lr.json ze 14. 12.: nové 97373-98 Liver Support Série 3 ks (2079, Akce 15.-21. 12. 2026), 96556-99 Reishi Plus Kapsle Série 3 ks (3119, Akce 15.-21. 12. 2026); zmizelé 20625-10, 20728-1, 20729-1, 28503-101, 96559-99; změněné: 80360-799 (konec akce, 1515), 20606-101 (konec akce, 1169), 20601-301 (konec akce, 515), 81330-98 (nově akce 785), 80205-608 (nově akce 455), 80331-799 (nově akce 1179), 27091-101, 28500-101, 28501-201 (nově není skladem).
+Ověření „není skladem“: štítky čteny přímo z DOM karet (nově NE: 27091-101, 28500-101, 28501-201).
+Uloženo 233 produktů LR, z toho není skladem: 13, v akci: 56
