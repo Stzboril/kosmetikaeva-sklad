@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-15T06:22+02:00",
+"cas": "2026-12-16T06:28+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -400,7 +400,7 @@
 "27001": {
 "cena": 1590.0,
 "nazev": "L-Recapin Tonikum",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "27003-1": {
@@ -1330,6 +1330,12 @@
 },
 "cena": null,
 "nazev": "LR LIFETAKT Colostrum Liquid Série 2 ks",
+"skladem": true,
+"url": "https://www.lr-czech.com/zdravi"
+},
+"80389-499": {
+"cena": 4229.0,
+"nazev": "LR LIFETAKT Colostrum Kapsle Série 3 ks",
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
 },
