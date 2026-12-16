@@ -1,11 +1,15 @@
 {
 "Essens:179011": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-10-23"
 },
 "Essens:BAG68": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-11-13"
+},
+"Essens:BEARD02": {
+"naposledy": "2026-12-16",
+"od": "2026-12-16"
 },
 "Essens:BLUSH04": {
 "naposledy": "2026-11-18",
@@ -16,19 +20,19 @@
 "od": "2026-11-05"
 },
 "Essens:CLASSY01N": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "výchozí"
 },
 "Essens:CLASSY04N": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "výchozí"
 },
 "Essens:CLASSY05N": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "výchozí"
 },
 "Essens:CLASSY06N": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "výchozí"
 },
 "Essens:DRAMA02": {
@@ -40,7 +44,7 @@
 "od": "2026-12-04"
 },
 "Essens:HC04": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-11-05"
 },
 "Essens:LGEYE05": {
@@ -52,31 +56,31 @@
 "od": "2026-11-24"
 },
 "Essens:PB07": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-10-30"
 },
 "Essens:PB08": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-10-30"
 },
 "Essens:PB10": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-10-30"
 },
 "Essens:SSBB01N": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "výchozí"
 },
 "Essens:SSBB02N": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "výchozí"
 },
 "Essens:VIBE01": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-12-14"
 },
 "Essens:VIBE02": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-12-14"
 },
 "Essens:VIT31": {
@@ -84,7 +88,7 @@
 "od": "2026-11-23"
 },
 "Essens:W91550X": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-11-19"
 },
 "Eurona:1264": {
@@ -98,22 +102,6 @@
 "Eurona:1268": {
 "naposledy": "2026-11-18",
 "od": "2026-11-06"
-},
-"Eurona:19655": {
-"naposledy": "2026-11-15",
-"od": "2026-11-10"
-},
-"Eurona:19656": {
-"naposledy": "2026-11-15",
-"od": "2026-11-10"
-},
-"Eurona:19657": {
-"naposledy": "2026-11-15",
-"od": "2026-11-10"
-},
-"Eurona:19658": {
-"naposledy": "2026-11-15",
-"od": "2026-11-10"
 },
 "Eurona:19659": {
 "naposledy": "2026-11-18",
@@ -132,7 +120,7 @@
 "od": "2026-11-06"
 },
 "Eurona:3461": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "výchozí"
 },
 "Eurona:3489": {
@@ -152,27 +140,27 @@
 "od": "2026-11-06"
 },
 "Eurona:38157": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-12-11"
 },
 "Eurona:38158": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-12-11"
 },
 "Eurona:38159": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-12-11"
 },
 "Eurona:38160": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-12-11"
 },
 "Eurona:4412": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "výchozí"
 },
 "Eurona:4452": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-11-19"
 },
 "Eurona:6151": {
@@ -188,11 +176,11 @@
 "od": "2026-11-10"
 },
 "Eurona:69463": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-11-10"
 },
 "Eurona:69464": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-11-10"
 },
 "Eurona:69468": {
@@ -276,7 +264,7 @@
 "od": "výchozí"
 },
 "LR:28244-301": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "výchozí"
 },
 "LR:28503-101": {
@@ -288,11 +276,11 @@
 "od": "2026-11-15"
 },
 "LR:81141": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-12-01"
 },
 "LR:96556-99": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-12-15"
 },
 "LR:96559-99": {
@@ -300,11 +288,11 @@
 "od": "2026-12-08"
 },
 "LR:96567-99": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-12-01"
 },
 "LR:97373-98": {
-"naposledy": "2026-12-15",
+"naposledy": "2026-12-16",
 "od": "2026-12-15"
 }
 }
