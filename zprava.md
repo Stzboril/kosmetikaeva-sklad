@@ -1,67 +1,50 @@
-Kontrola u dodavatelů proběhla 16.12.2026 v 16:21.
+Kontrola u dodavatelů proběhla 17.12.2026 v 11:56.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
-- **LR:** zkontrolováno 257 viditelných produktů
+- **LR:** zkontrolováno 257 viditelných produktů – ⚠️ data LR jsou z 16.12.2026, dnešní stažení zatím neproběhlo (stačí napsat Claude „stáhni LR“)
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (15 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (6 produktů)
 
-- ✅ zase skladem → 20 ks: [Eurona Prostředek na ruční praní a na cesty, 250 ml](https://www.kosmetikaeva.eu/specialni-praci-prostredky/eurona-prostredek-na-rucni-prani-a-na-cesty--250-ml/) (1030)
-- ✅ zase skladem → 20 ks: [Essens Aromatická visačka VIP Diamond](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/essens-aromaticka-visacka-vip-diamond/) (179008)
-- ✅ zase skladem → 20 ks: [LR Lifetakt Colostrum 3 x 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-compact-serie-3-x-60-kapsli/) (80389-101)
-- ✅ zase skladem → 20 ks: [Přírodní regenerační balzám na tlapky Eurona Šťastná tlapka! 50 ml](https://www.kosmetikaeva.eu/pro-zvirata/eurona-prirodni-regeneracni-balzam-na-tlapky-stastna-tlapka-50-ml/) (AC0004)
-- ✅ zase skladem → 20 ks: [Essens Klasická matná rtěnka 08 3,5 g](https://www.kosmetikaeva.eu/rty/essens-klasicka-matna-rtenka-08/) (CLASSY08N)
-- ✅ zase skladem → 20 ks: [Essens Ultrasonický aroma difuzér - bílý](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/essens-ultrasonicky-aroma-difuzer-bily/) (ESOIL97)
-- ✅ zase skladem → 20 ks: [Essens Lesk na rty pro větší objem 03 6 ml](https://www.kosmetikaeva.eu/rty/essens-lesk-na-rty-pro-vetsi-objem-03-6-ml/) (MGLOSS03)
-- ✅ zase skladem → 20 ks: [Essens w105 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w105-50-ml/) (W10550)
-- ✅ zase skladem → 20 ks: [Essens w117 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w117-50-ml/) (W11750)
-- ✅ zase skladem → 20 ks: [Essens w148 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w148-50-ml/) (W14850)
-- ❌ není skladem → 0 ks: [Eurona Prací prostředek na jeansové a denimové oblečení 250 ml](https://www.kosmetikaeva.eu/specialni-praci-prostredky/eurona-praci-prostredek-na-jeansove-a-denimove-obleceni--250-ml/) (1039)
-- ❌ není skladem → 0 ks: [LR L-Recapin Tonikum 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-l-recapin-tonikum-200-ml/) (27001)
-- ❌ Nedostupné → 0 ks: [Essens Vosk na vousy a knír 12 g](https://www.kosmetikaeva.eu/pro-muze/essens-vosk-na-vousy-a-knir-12-g/) (BEARD03)
-- ❌ dodavatel ho nenašel → 0 ks: [Eurona Iconic Stars Luxusní kolekce aroma parfémů 6 × 5 ml](https://www.kosmetikaeva.eu/esencialni-oleje/eurona-iconic-stars-luxusni-kolekce-aroma-parfemu-6-x-5-ml/) (CA0163)
-- ❌ dodavatel ho nenašel → 0 ks: [Essens Aloe Vera Hydratační pleťový krém 50 ml + Aloe Vera Soft Spray Plus 100 ml dárková sada](https://www.kosmetikaeva.eu/oblicej-3/essens-aloe-vera-set-pletovy-krem-soft-spray-plus/) (SETCH54)
+- ✅ zase skladem → 20 ks: [Eurona Prací prostředek na sportovní oblečení a obuv, 250 ml](https://www.kosmetikaeva.eu/specialni-praci-prostredky/eurona-praci-prostredek-na-sportovni-obleceni-a-obuv--250-ml/) (1038)
+- ✅ zase skladem → 20 ks: [Essens Krém na ruce 100 ml](https://www.kosmetikaeva.eu/ruce-a-nohy-2/essens-krem-na-ruce-100-ml/) (HC01)
+- ✅ zase skladem → 20 ks: [Essens m014 parfém pánský 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/essens-pansky-parfem-m014-50-ml/) (M01450)
+- ❌ není skladem → 0 ks: [Eurona C CERNY HERBALIST LUČNÍ SEN čajová směs 50 g](https://www.kosmetikaeva.eu/kava-a-caj/eurona-c-cerny-herbalist-lucni-sen-cajova-smes-50-g/) (CH0015)
+- ❌ Nedostupné → 0 ks: [Essens Konturovací tužka na obličej 02 Medium 3,8 g](https://www.kosmetikaeva.eu/oblicej-2/essens-konturovaci-tuzka-na-oblicej-02-medium-3-8-g/) (CONS02)
+- ❌ Nedostupné → 0 ks: [Essens Sprchový gel w188 150 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-w188-150-ml/) (W188GX)
 
 ## Fyzický sklad
 
 Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
 
-- Just Slézový krém Objem: 60 ml (5145): doma 4 → 3 ks
-- Just Sprchový gel mléko med rýže 250 ml (5180): doma 2 → 1 ks
-- Just Antistress Activator 10 ml (5187): doma 3 → 2 ks
-- Just Guduchi roll-on 10 ml (5333): doma 5 → 4 ks
-- Just Sprchový gel aloe vera, jasmín, cedr 250 ml (5580): doma 1 → 0 ks – doprodáno
-- Just Eucasol sprej Objem: 50 ml (7390/50): doma 999 → 977 ks
-- Just Eucasol sprej Objem: 75 ml (7390/75): doma 21 → 20 ks
-- Just for Men sprchový gel 250 ml (848/250): doma 2 → 1 ks
-- Just Tymiánový krém Objem: 100 ml (8833/100): doma 21 → 19 ks
-- Just Tymiánový krém Objem: 30 ml (8833/30): doma 6 → 4 ks
-- Just Olej z 31 léčivých bylin Objem: 50 ml (8836/50): doma 4 → 1 ks
-- Essens m024 parfém pánský 50 ml (M02450): doma 2 → 1 ks
-- Essens w105 parfém dámský 50 ml (W10550): doma 2 → 0 ks – doprodáno, dál se řídí dodavatelem
-- Essens w117 parfém dámský 50 ml (W11750): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
-- Essens w148 parfém dámský 50 ml (W14850): doma 2 → 0 ks – doprodáno, dál se řídí dodavatelem
-- Eurona Prostředek na ruční praní a na cesty, 250 ml (1030): doma 2 → 0 ks – doprodáno, dál se řídí dodavatelem
-- LR Feel Shiny parfémovaná voda dámská Objem: 50 ml (30708-1): doma 2 → 1 ks
+- Just Slézový deo roll-on 50 ml (5042): doma 6 → 4 ks
+- Just TEA TREE olej s manukou a rosalinou 10 ml (5124): doma 8 → 7 ks
+- Just San´Activ krém Objem: 100 ml (5172/100): doma 10 → 8 ks
+- Just Meduňková esence 75 ml (5325): doma 2 → 1 ks
+- Just Guduchi roll-on 10 ml (5333): doma 4 → 3 ks
+- Just Eucasol sprej Objem: 50 ml (7390/50): doma 977 → 0 ks – doprodáno
+- Just Eucasol sprej Objem: 75 ml (7390/75): doma 20 → 19 ks
+- Just Tymiánový krém Objem: 100 ml (8833/100): doma 19 → 16 ks
+- Just Olej z 31 léčivých bylin Objem: 50 ml (8836/50): doma 1 → 0 ks – doprodáno
+- Just Šampon pro světlé a šedivé vlasy 250 ml (9702): doma 3 → 2 ks
+- Essens m014 parfém pánský 50 ml (M01450): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
+- Essens w114 parfém dámský 50 ml (W11450): doma 2 → 1 ks
+- Essens w127 parfém dámský 50 ml (W12750): doma 2 → 1 ks
+- Eurona Prací prostředek na sportovní oblečení a obuv, 250 ml (1038): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
+- LR Get Addicted parfémovaná voda pánská Objem: 50 ml (30717-1): doma 4 → 3 ks
 
 ## Ceny ke schválení
 
-Soubor k importu: [ceny.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/ceny.csv) (8 produktů). Pravidlo: doporučená cena − 8 %, zaokrouhleno nahoru na Kč končící 9. Produkty v akci, Just a Nahrin se nemění; u LR ani Sprej první pomoci a parfémy.
+Soubor k importu: [ceny.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/ceny.csv) (2 produktů). Pravidlo: doporučená cena − 8 %, zaokrouhleno nahoru na Kč končící 9. Produkty v akci, Just a Nahrin se nemění; u LR ani Sprej první pomoci a parfémy.
 
-⚠️ 3× změna o 20 % a víc – zkontrolujte, jestli nejde o sadu nebo jiné balení.
+⚠️ 2× změna o 20 % a víc – zkontrolujte, jestli nejde o sadu nebo jiné balení.
 
 | Výrobce | Produkt | Kód | Nyní | Nově | Doporučená | Změna |
 |---|---|---|--:|--:|--:|--:|
 | Essens | [Essens Sprchový gel Solar Noire 200 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-solar-noire-200-ml/) | LUX08G | 329 Kč | **959 Kč** | 1035 Kč | +191.5 % ⚠️ |
 | Essens | [Essens Sprchový gel Western Spirit 200 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/essens-sprchovy-gel-western-spirit-200-ml/) | LUX10G | 329 Kč | **959 Kč** | 1035 Kč | +191.5 % ⚠️ |
-| Eurona | [Eurona Cerny Cosmetix Gentless parfémovaná voda pánská 50 ml](https://www.kosmetikaeva.eu/panske-parfemy/eurona-cc-cerny-cosmetix-gentless-parfemovana-voda-pro-muze-50-ml/) | CC6784 | 1179 Kč | **1479 Kč** | 1599 Kč | +25.4 % ⚠️ |
-| Eurona | [Eurona CC Cernycafé KOLUMBIE Tolima La Orquidea zrnková káva 500 g](https://www.kosmetikaeva.eu/kava/eurona-cernycafe-kolumbie-tolima-la-orquidea-500-g/) | CE0004 | 489 Kč | **549 Kč** | 589 Kč | +12.3 % |
-| Eurona | [Eurona CC CERNY CAFÉ ESPRESSO směs zrnková káva 500 g](https://www.kosmetikaeva.eu/kava/eurona-cc-cerny-cafe-espresso-smes-500-g/) | CE0005 | 489 Kč | **549 Kč** | 589 Kč | +12.3 % |
-| Eurona | [Eurona CC CERNY CAFÉ ETIOPIE Sidamo zrnková káva 500 g](https://www.kosmetikaeva.eu/kava/eurona-cc-cerny-cafe-etiopie-sidamo-500-g/) | CE0006 | 489 Kč | **549 Kč** | 589 Kč | +12.3 % |
-| Eurona | [Eurona CC CERNY CAFÉ INDIE Chikmagalur zrnková káva 500 g](https://www.kosmetikaeva.eu/kava/eurona-cc-cerny-cafe-indie-chikmagalur-500-g/) | CE0007 | 489 Kč | **549 Kč** | 589 Kč | +12.3 % |
-| Eurona | [Eurona CC CERNY CAFÉ BRAZÍLIE Sul de Minas zrnková káva 500 g](https://www.kosmetikaeva.eu/kava/eurona-cc-cerny-cafe-brazilie-sul-de-minas-500-g/) | CE0008 | 489 Kč | **549 Kč** | 589 Kč | +12.3 % |
 
 ## Akce podle LR
 
