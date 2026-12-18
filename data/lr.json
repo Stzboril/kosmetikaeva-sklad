@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-16T06:28+02:00",
+"cas": "2026-12-18T07:28+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -520,7 +520,7 @@
 "28100-201": {
 "cena": 725.0,
 "nazev": "LR ZEITGARD PowerLIFT",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "28101-1": {
@@ -532,7 +532,7 @@
 },
 "cena": null,
 "nazev": "LR ZEITGARD PowerLIFT Série 2 ks",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "28172": {
@@ -646,7 +646,7 @@
 "28500-101": {
 "cena": 405.0,
 "nazev": "LR ZEITGARD Racine Q10 Denní krém",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "28501-201": {
@@ -688,7 +688,7 @@
 "29022-1": {
 "cena": 1389.0,
 "nazev": "LR ZEITGARD Signature Rozjasňující make-up – 01 Fair",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "29022-2": {
@@ -820,7 +820,7 @@
 "29069-99": {
 "cena": 15969.0,
 "nazev": "Signature Kompletní série",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "30700-1": {
@@ -1000,7 +1000,7 @@
 },
 "cena": null,
 "nazev": "Be Flirty EdP + Dárková taška malá",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "30715-1": {
@@ -1078,7 +1078,7 @@
 },
 "cena": null,
 "nazev": "Limitovaný Pečující set s vůní Be Flirty + Be Flirty Roll-on parfém",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "31010-1": {

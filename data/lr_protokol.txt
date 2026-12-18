@@ -1,4 +1,4 @@
-2026-12-16T05:28+01:00
+2026-12-18T06:28+01:00
 pokus 1
 WebFetch: první 3 stránky (zdravi, krasa, aloe-vera-care) selhaly shodně chybou PROVENANCE_REQUIRED – použit náhradní postup: vestavěný prohlížeč, AJAX výpis kategorií (sort=BEST), partner přihlášen. Karty po kategoriích (v závorce karty bez ceny – vynechány):
 https://www.lr-czech.com/zdravi – 56 (bez ceny 4; rowMax 60)
@@ -16,6 +16,6 @@ https://www.lr-czech.com/pece-o-plet – 68
 https://www.lr-czech.com/sera – 17
 https://www.lr-czech.com/pece-o-telo-zuby – 4
 https://www.lr-czech.com/specialiste – 38 (bez ceny 2)
-Celkem 604 karet s cenou, 234 kódů. Rozdíly proti data/lr.json z 15. 12.: nový 80389-499 LR LIFETAKT Colostrum Kapsle Série 3 ks (4229, bez akce); zmizelé žádné; změněné: 27001 L-Recapin Tonikum (nově není skladem).
-Ověření „není skladem“: štítky čteny přímo z DOM karet (nově NE: 27001).
-Uloženo 234 produktů LR, z toho není skladem: 14, v akci: 56
+Celkem 604 karet s cenou, 234 kódů. Rozdíly proti data/lr.json z 16. 12.: nové žádné; zmizelé žádné; změněné (jen dostupnost): nově není skladem 29022-1 Signature Rozjasňující make-up 01 Fair, 29069-99 Signature Kompletní série, 30714-1 Be Flirty EdP + Dárková taška malá, 30735-1 Pečující set Be Flirty; znovu skladem 28100-201 PowerLIFT, 28101-1 PowerLIFT Série 2 ks, 28500-101 Racine Q10 Denní krém.
+Ověření „není skladem“: štítky čteny přímo z DOM karet (nově NE: 29022-1, 29069-99, 30714-1, 30735-1).
+Uloženo 234 produktů LR, z toho není skladem: 15, v akci: 56
