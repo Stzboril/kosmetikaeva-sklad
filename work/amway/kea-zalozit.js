@@ -64,6 +64,25 @@ window.KEA = window.KEA || {};
     elkart:     { kat: [1768, KOS], heu: 187, zbo: 205, f: { 1132: 157 } },
     hlavice:    { kat: [1768, KOS], heu: 2544, zbo: 4543, f: { 1132: 157 } },
     sadaust:    { kat: [1768, KOS], heu: 1448, zbo: 2828, f: { 1132: 157 } },
+    // Krása – Artistry (Obličej 1921)
+    krem:     { kat: [1921, KOS], heu: 1466, zbo: 315, f: { 1132: 157 } },
+    spf:      { kat: [1921, KOS], heu: 1466, zbo: 315, f: { 1132: 157 } },
+    spf50:    { kat: [1921, 1780, KOS], heu: 1482, zbo: 10292, f: { 1132: 157 } },
+    gelprob:  { kat: [1921, KOS], heu: 1466, zbo: 315, f: { 1132: 157 } },
+    gelpristroj: { kat: [1921, KOS], heu: 1466, zbo: 315, f: { 1132: 157 } },
+    plserum:  { kat: [1921, KOS], heu: 1465, zbo: 317, f: { 1132: 157 } },
+    ocni:     { kat: [1921, KOS], heu: 1475, zbo: 312, f: { 1132: 157 } },
+    patch:    { kat: [1921, KOS], heu: 1475, zbo: 312, f: { 1132: 157 } },
+    platyn:   { kat: [1921, KOS], heu: 1468, zbo: 318, f: { 1132: 157 } },
+    maska:    { kat: [1921, KOS], heu: 1468, zbo: 318, f: { 1132: 157 } },
+    micel:    { kat: [1921, KOS], heu: 1470, zbo: 2814, f: { 1132: 157 } },
+    odlic:    { kat: [1921, KOS], heu: 1470, zbo: 2819, f: { 1132: 157 } },
+    pena:     { kat: [1921, KOS], heu: 1470, zbo: 2816, f: { 1132: 157 } },
+    tonik:    { kat: [1921, KOS], heu: 1470, zbo: 2815, f: { 1132: 157 } },
+    plsprej:  { kat: [1921, KOS], heu: 1470, zbo: 2815, f: { 1132: 157 } },
+    peeling:  { kat: [1921, KOS], heu: 1470, zbo: 2818, f: { 1132: 157 } },
+    ubrousky: { kat: [1921, KOS], heu: 1470, zbo: 1786, f: { 1132: 157 } },
+    olej:     { kat: [1921, KOS], heu: 1469, zbo: 2811, f: { 1132: 157 } },
     // Výživa (Doplňky stravy 1687 › Vitamíny a minerály 1708, Imunitní systém 1918, Sportovní výživa 1951, Kontrola hmotnosti 1954)
     vit:      { kat: [1708, DOPL], heu: 1544, zbo: 354, dph: 12 },
     imun:     { kat: [1918, 1708, DOPL], heu: 1544, zbo: 354, dph: 12 },
@@ -205,7 +224,7 @@ window.KEA = window.KEA || {};
   };
   const UNIT = { ml: -10, g: -7, tableta: -18 };
   const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, ' a ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  K.cfg = code => { const p = P[code]; if (!p) return null; return { typ: p[0], ...K_[p[0]], bal: p[1] || null, objem: p[2] || null, text: p[3] || null, f2: p[4] || null }; };
+  K.cfg = code => { const p = P[code] || (K.PX || {})[code]; if (!p) return null; return { typ: p[0], ...K_[p[0]], bal: p[1] || null, objem: p[2] || null, text: p[3] || null, f2: p[4] || null }; };
   async function formular(url) {
     const h = await fetch(url).then(r => r.text());
     const f = new DOMParser().parseFromString(h, 'text/html');
@@ -246,7 +265,7 @@ window.KEA = window.KEA || {};
     fd.set('ean', ''); fd.set('packageDimensions[weight]', ''); fd.set('xmlFeedName', '');
     fd.set('seoTitle', x.seo.cs); fd.set('metaDescription', x.meta.cs);
     fd.set('heurekaCategory', String(c.heu)); fd.set('zboziCzCategory', String(c.zbo));
-    fd.set('internalNote', 'Amway ' + x.code + ' – založeno 12. 12. 2026 (Claude), nákupní = cena z účtu Amway');
+    fd.set('internalNote', 'Amway ' + x.code + ' – založeno ' + (K.DATUM || '12. 12. 2026') + ' (Claude), nákupní = cena z účtu Amway');
     fd.delete('pageId[]'); for (const k of c.kat) fd.append('pageId[]', String(k)); fd.set('defaultCategoryId', String(c.kat[0]));
     for (const k of [...fd.keys()]) if (/^informationParameterId/.test(k)) fd.delete(k);
     const f = { ...(c.f || {}), ...(c.f2 || {}) }; if (c.objem) f[c.objem] = 166;
