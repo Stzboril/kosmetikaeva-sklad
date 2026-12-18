@@ -928,9 +928,7 @@
 /oblicej-3/amway-artistry-labs-pro-retinol-30-ml/
 /oblicej-3/amway-artistry-labs-rozjasnujici-system-serum-a-korektor-30-15-ml/
 /oblicej-3/amway-artistry-labs-rozjasnujici-serum-30-ml/
-/oblicej-3/amway-artistry-labs-nahradni-napln-systemu-pro-obnovu-textury-pleti-15-30-ml/
 /oblicej-3/amway-artistry-labs-serum-pro-obnovu-textury-pleti-30-ml/
-/oblicej-3/amway-artistry-derma-architect-booster-v-gelu-120-g/
 /sk/oblicej-3/amway-artistry-skin-nutrition-denni-serum-s-vitaminem-c-ha3-12-ml/
 /sk/oblicej-3/amway-artistry-skin-nutrition-zpevnujici-krem-s-vysokym-liftingovym-ucinkem-50-g/
 /sk/oblicej-3/amway-artistry-skin-nutrition-hydratacni-platynkova-maska-omega--5--22-ml/
@@ -970,6 +968,4 @@
 /sk/oblicej-3/amway-artistry-labs-pro-retinol-30-ml/
 /sk/oblicej-3/amway-artistry-labs-rozjasnujici-system-serum-a-korektor-30-15-ml/
 /sk/oblicej-3/amway-artistry-labs-rozjasnujici-serum-30-ml/
-/sk/oblicej-3/amway-artistry-labs-nahradni-napln-systemu-pro-obnovu-textury-pleti-15-30-ml/
 /sk/oblicej-3/amway-artistry-labs-serum-pro-obnovu-textury-pleti-30-ml/
-/sk/oblicej-3/amway-artistry-derma-architect-booster-v-gelu-120-g/
