@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-18T07:28+02:00",
+"cas": "2026-12-19T06:28+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -400,7 +400,7 @@
 "27001": {
 "cena": 1590.0,
 "nazev": "L-Recapin Tonikum",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "27003-1": {
@@ -598,7 +598,7 @@
 "28283-1": {
 "cena": 615.0,
 "nazev": "LR ZEITGARD Skin Fluid Vitamin Essence 7 x 2,5 ml",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "28314-201": {
@@ -652,7 +652,7 @@
 "28501-201": {
 "cena": 475.0,
 "nazev": "LR ZEITGARD Racine Q10 Noční krém",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "28502-1": {
@@ -688,7 +688,7 @@
 "29022-1": {
 "cena": 1389.0,
 "nazev": "LR ZEITGARD Signature Rozjasňující make-up – 01 Fair",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "29022-2": {
@@ -820,7 +820,7 @@
 "29069-99": {
 "cena": 15969.0,
 "nazev": "Signature Kompletní série",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "30700-1": {
@@ -1082,49 +1082,25 @@
 "url": "https://www.lr-czech.com/krasa"
 },
 "31010-1": {
-"akce": {
-"cena": 2959.0,
-"do": "2026-12-18",
-"od": "2026-12-04",
-"stitek": "Akce 04.-18. 12. 2026"
-},
-"cena": null,
+"cena": 3679.0,
 "nazev": "Glorious Elixir for women EdP",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "31011-1": {
-"akce": {
-"cena": 2739.0,
-"do": "2026-12-18",
-"od": "2026-12-04",
-"stitek": "Akce 04.-18. 12. 2026"
-},
-"cena": null,
+"cena": 3679.0,
 "nazev": "Glorious Elixir for men EdP",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "31012-1": {
-"akce": {
-"cena": 2739.0,
-"do": "2026-12-18",
-"od": "2026-12-04",
-"stitek": "Akce 04.-18. 12. 2026"
-},
-"cena": null,
+"cena": 3679.0,
 "nazev": "Famous Elixir for women EdP",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "31013-1": {
-"akce": {
-"cena": 2739.0,
-"do": "2026-12-18",
-"od": "2026-12-04",
-"stitek": "Akce 04.-18. 12. 2026"
-},
-"cena": null,
+"cena": 3679.0,
 "nazev": "Famous Elixir for men EdP",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
