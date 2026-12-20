@@ -1,4 +1,4 @@
-2026-12-19T05:28+01:00
+2026-12-20T05:28+01:00
 pokus 1
 WebFetch: první 3 stránky (zdravi, krasa, aloe-vera-care) selhaly shodně chybou PROVENANCE_REQUIRED – použit náhradní postup: vestavěný prohlížeč, AJAX výpis kategorií (sort=BEST), partner přihlášen. Karty po kategoriích (v závorce karty bez ceny – vynechány):
 https://www.lr-czech.com/zdravi – 56 (bez ceny 4; rowMax 60)
@@ -16,6 +16,6 @@ https://www.lr-czech.com/pece-o-plet – 68
 https://www.lr-czech.com/sera – 17
 https://www.lr-czech.com/pece-o-telo-zuby – 4
 https://www.lr-czech.com/specialiste – 38 (bez ceny 2)
-Celkem 604 karet s cenou, 234 kódů. Rozdíly proti data/lr.json z 18. 12.: nové žádné; zmizelé žádné; změněné: znovu skladem 27001 L-Recapin Tonikum, 29022-1 Signature Rozjasňující make-up 01 Fair, 28501-201 Racine Q10 Noční krém, 28283-1 Skin Fluid Vitamin Essence, 29069-99 Signature Kompletní série; skončila akce 04.-18. 12. u parfémů 31010-1, 31011-1, 31012-1, 31013-1 (Glorious/Famous Elixir EdP, běžná cena 3679).
-Ověření „není skladem“: štítky čteny přímo z DOM karet (nově NE: žádný).
-Uloženo 234 produktů LR, z toho není skladem: 10, v akci: 52
+Celkem 604 karet s cenou, 234 kódů. Rozdíly proti data/lr.json z 19. 12.: nové žádné; zmizelé žádné; změněné: nově není skladem 29022-1 Signature Rozjasňující make-up 01 Fair, 27089-1 Limitovaný Milk & Honey Krém na ruce, 29069-99 Signature Kompletní série; ceny a akce beze změny.
+Ověření „není skladem“: štítky čteny přímo z DOM karet (nově NE: 29022-1, 27089-1, 29069-99).
+Uloženo 234 produktů LR, z toho není skladem: 13, v akci: 52

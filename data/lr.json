@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-19T06:28+02:00",
+"cas": "2026-12-20T06:28+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -430,7 +430,7 @@
 "27089-1": {
 "cena": 275.0,
 "nazev": "Limitovaný Milk & Honey Krém na ruce",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "27091-101": {
@@ -688,7 +688,7 @@
 "29022-1": {
 "cena": 1389.0,
 "nazev": "LR ZEITGARD Signature Rozjasňující make-up – 01 Fair",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "29022-2": {
@@ -820,7 +820,7 @@
 "29069-99": {
 "cena": 15969.0,
 "nazev": "Signature Kompletní série",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "30700-1": {
