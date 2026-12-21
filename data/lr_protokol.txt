@@ -1,4 +1,4 @@
-2026-12-20T05:28+01:00
+2026-12-21T07:28+01:00
 pokus 1
 WebFetch: první 3 stránky (zdravi, krasa, aloe-vera-care) selhaly shodně chybou PROVENANCE_REQUIRED – použit náhradní postup: vestavěný prohlížeč, AJAX výpis kategorií (sort=BEST), partner přihlášen. Karty po kategoriích (v závorce karty bez ceny – vynechány):
 https://www.lr-czech.com/zdravi – 56 (bez ceny 4; rowMax 60)
@@ -16,6 +16,6 @@ https://www.lr-czech.com/pece-o-plet – 68
 https://www.lr-czech.com/sera – 17
 https://www.lr-czech.com/pece-o-telo-zuby – 4
 https://www.lr-czech.com/specialiste – 38 (bez ceny 2)
-Celkem 604 karet s cenou, 234 kódů. Rozdíly proti data/lr.json z 19. 12.: nové žádné; zmizelé žádné; změněné: nově není skladem 29022-1 Signature Rozjasňující make-up 01 Fair, 27089-1 Limitovaný Milk & Honey Krém na ruce, 29069-99 Signature Kompletní série; ceny a akce beze změny.
-Ověření „není skladem“: štítky čteny přímo z DOM karet (nově NE: 29022-1, 27089-1, 29069-99).
+Celkem 604 karet s cenou, 234 kódů. Rozdíly proti data/lr.json z 20. 12.: nové žádné; zmizelé žádné; změněné žádné (sklad, ceny i akce beze změny).
+Ověření „není skladem“: štítky čteny přímo z DOM karet (NE: 20676-101, 20856-1, 23113-101, 23114-101, 27089-1, 27091-101, 27172-1, 29022-1, 29069-99, 30711-1, 30714-1, 30734-1, 30735-1).
 Uloženo 234 produktů LR, z toho není skladem: 13, v akci: 52
