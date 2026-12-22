@@ -54,6 +54,12 @@ SLEDOVANE = {"Eurona", "Essens", "LR"}
 JEN_SEZNAM = {"just": "Just", "nahrin": "Nahrin"}  # první slovo značky ve feedu (malými) -> značka na stránce
 JUST_SNIMEK = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "eshop_just.json")
 ESHOP_JUST = {}   # kód -> {kod, nazev, znacka, url, cena, akce, sklad, presny}
+# Amway: kontrola ho u dodavatele nehlídá (sklad doplňuje aplikace Dodavatelé), ale majitel může mít kusy doma.
+# Výrobky jdou jen do seznamu pro stránku Fyzický sklad (data/eshop_amway.json) a prodané kusy se odečítají
+# z počtu doma stejně jako u Eurony, Essens a LR – jedním směrem (majitel 22. 12. 2026).
+JEN_FYZICKY = {"amway": "Amway"}
+AMWAY_SNIMEK = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "eshop_amway.json")
+ESHOP_DALSI = {}  # kód -> {kod, nazev, znacka, url, cena, akce, sklad, presny}
 NOVY_SKLAD = 20
 # Parfémy Essens 50 ml (w…, m…, u…) starší řady (doporučená cena do 600 Kč) mají pevnou cenu 499 Kč
 # podle rozhodnutí majitele (11. 10. 2026). Novější řada (doporučená 635 Kč) jde podle pravidla −8 % (589 Kč).
@@ -96,6 +102,7 @@ def eshop_produkty():
     r.raise_for_status()
     out = {}
     just_feed = {}
+    dalsi_feed = {}
     for it in ET.fromstring(r.content).iter("item"):
         kod = (it.findtext(G + "id") or "").strip()
         znacka = (it.findtext(G + "brand") or "").strip()
@@ -103,6 +110,14 @@ def eshop_produkty():
         if kod and prvni in JEN_SEZNAM:  # JUST / Nahrin: jen do seznamu pro stránku, do kontroly ne
             just_feed[kod.upper()] = {
                 "kod": kod, "nazev": (it.findtext("title") or "").strip(), "znacka": JEN_SEZNAM[prvni],
+                "cena": cislo(it.findtext(G + "price")), "akce": cislo(it.findtext(G + "sale_price")),
+                "url": (it.findtext("link") or "").strip(),
+                "sklad": 1 if (it.findtext(G + "availability") or "") == "in stock" else 0,
+            }
+            continue
+        if kod and prvni in JEN_FYZICKY:  # Amway: jen seznam pro stránku a odečet prodaných kusů doma
+            dalsi_feed[kod.upper()] = {
+                "kod": kod, "nazev": (it.findtext("title") or "").strip(), "znacka": JEN_FYZICKY[prvni],
                 "cena": cislo(it.findtext(G + "price")), "akce": cislo(it.findtext(G + "sale_price")),
                 "url": (it.findtext("link") or "").strip(),
                 "sklad": 1 if (it.findtext(G + "availability") or "") == "in stock" else 0,
@@ -127,6 +142,12 @@ def eshop_produkty():
         ESHOP_JUST[k] = {**z, "sklad": None}
     for k, p in just_feed.items():
         ESHOP_JUST[k] = {**ESHOP_JUST.get(k, {}), **p}
+    # Amway: zapamatovaný seznam (i vyprodané, které Google feed vynechává) + dnešní feed
+    znam_a = json.load(open(AMWAY_SNIMEK, encoding="utf-8")) if os.path.exists(AMWAY_SNIMEK) else {}
+    for k, z in znam_a.items():
+        ESHOP_DALSI[k] = {**z, "sklad": None}
+    for k, p in dalsi_feed.items():
+        ESHOP_DALSI[k] = {**ESHOP_DALSI.get(k, {}), **p}
     # přesné počty kusů z Heureka feedu dostupnosti
     r = requests.get(SKLAD_FEED, timeout=120, headers=ua)
     dostupnost = set()
@@ -144,12 +165,21 @@ def eshop_produkty():
             elif kj in ESHOP_JUST and q is not None:
                 ESHOP_JUST[kj]["sklad"] = int(q)
                 ESHOP_JUST[kj]["presny"] = True
+            elif kod in ESHOP_DALSI and q is not None:
+                ESHOP_DALSI[kod]["sklad"] = int(q)
+                ESHOP_DALSI[kod]["presny"] = True
     # JUST / Nahrin, které nejsou v žádném feedu (vyprodané nebo skryté), mají na e-shopu 0 ks.
     # Jen když se feed dostupnosti opravdu načetl – jinak by výpadek feedu „vynuloval“ všechno.
     if len(dostupnost) >= 300:
         for k, p in ESHOP_JUST.items():
             if k not in just_feed and k not in dostupnost:
                 p["sklad"], p["presny"] = 0, True
+        for k, p in ESHOP_DALSI.items():  # Amway mimo oba feedy = vyprodaný (nebo skrytý) -> 0 ks
+            if k not in dalsi_feed and k not in dostupnost:
+                p["sklad"], p["presny"] = 0, True
+    with open(AMWAY_SNIMEK, "w", encoding="utf-8") as f:
+        json.dump({k: {x: p.get(x) for x in ("kod", "nazev", "znacka", "url", "cena", "akce")}
+                   for k, p in ESHOP_DALSI.items()}, f, ensure_ascii=False, indent=0, sort_keys=True)
     with open(JUST_SNIMEK, "w", encoding="utf-8") as f:
         json.dump({k: {x: p.get(x) for x in ("kod", "nazev", "znacka", "url", "cena", "akce")}
                    for k, p in ESHOP_JUST.items()}, f, ensure_ascii=False, indent=0, sort_keys=True)
@@ -283,8 +313,8 @@ def srovnej_fyzicky(eshop, videno):
     for kod, ks in FYZ_KS.items():
         if kod in ESHOP_JUST:
             continue
-        p = eshop.get(kod)
-        if p is None or not (p.get("presny") or p["sklad"] <= 0):
+        p = eshop.get(kod) or ESHOP_DALSI.get(kod)  # Amway není v kontrole, sklad e-shopu ale známe
+        if p is None or p.get("sklad") is None or not (p.get("presny") or p["sklad"] <= 0):
             if kod in videno:  # skrytý produkt nebo neznámý přesný počet: nic neměnit
                 nove[kod] = videno[kod]
             continue
