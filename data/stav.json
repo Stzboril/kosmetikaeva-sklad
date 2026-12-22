@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-22T08:22+01:00",
+"cas": "2026-12-22T10:59+01:00",
 "fyzicky": {
 "1010": 1,
 "1020": 15,
@@ -301,7 +301,7 @@
 "7396/10": 2,
 "7396/20": 0,
 "7618/30": 0,
-"7618/50": 1,
+"7618/50": 4,
 "7687/10": 1,
 "7687/75": 1,
 "7717/100": 0,
@@ -318,7 +318,7 @@
 "8833/60": 0,
 "8836/20": 14,
 "8836/50": 0,
-"8836/75": 2,
+"8836/75": 0,
 "8845": 1,
 "8848/10": 0,
 "8848/100": 3,
@@ -329,7 +329,7 @@
 "8854/10": 0,
 "8854/100": 0,
 "8854/30": 0,
-"8854/60": 0,
+"8854/60": 3,
 "8896/10": 0,
 "8896/100": 0,
 "8896/30": 0,
@@ -5017,7 +5017,7 @@
 "url_dodavatel": "https://www.essens.cz/luxusni-parfem-divine-green-niche-d411820/"
 },
 "LUX01G": {
-"dop": 1035.0,
+"dop": 355.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-divine-green-d477772/"
 },
@@ -5042,7 +5042,7 @@
 "url_dodavatel": "https://www.essens.cz/luxusni-parfem-stellar-glow-d411824/"
 },
 "LUX05G": {
-"dop": 1035.0,
+"dop": 355.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-stellar-glow-d477773/"
 },
@@ -5062,7 +5062,7 @@
 "url_dodavatel": "https://www.essens.cz/luxusni-parfem-solar-noire-d411827/"
 },
 "LUX08G": {
-"dop": 1035.0,
+"dop": 355.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-solar-noire-d477774/"
 },
@@ -5077,7 +5077,7 @@
 "url_dodavatel": "https://www.essens.cz/luxusni-parfem-western-spirit-d411829/"
 },
 "LUX10G": {
-"dop": 1035.0,
+"dop": 355.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-western-spirit-d477775/"
 },
@@ -5882,23 +5882,23 @@
 "url_dodavatel": ""
 },
 "SETLUX01": {
-"dop": null,
-"skladem": false,
+"dop": 1390.0,
+"skladem": true,
 "url_dodavatel": ""
 },
 "SETLUX05": {
-"dop": null,
-"skladem": false,
+"dop": 1390.0,
+"skladem": true,
 "url_dodavatel": ""
 },
 "SETLUX08": {
-"dop": null,
-"skladem": false,
+"dop": 1390.0,
+"skladem": true,
 "url_dodavatel": ""
 },
 "SETLUX10": {
-"dop": null,
-"skladem": false,
+"dop": 1390.0,
+"skladem": true,
 "url_dodavatel": ""
 },
 "SETM028T": {
@@ -6482,8 +6482,8 @@
 "url_dodavatel": "https://www.essens.cz/damsky-parfem-w202-d402029/"
 },
 "W20350X": {
-"dop": null,
-"skladem": false,
+"dop": 635.0,
+"skladem": true,
 "url_dodavatel": ""
 },
 "W20450X": {
