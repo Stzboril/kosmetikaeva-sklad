@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-21T07:28+01:00",
+"cas": "2026-12-22T08:22+01:00",
 "fyzicky": {
 "1010": 1,
 "1020": 15,
@@ -60,7 +60,6 @@
 "30701-1": 4,
 "30702-1": 1,
 "30703-1": 4,
-"30704-1": 1,
 "30705-1": 2,
 "30706-1": 3,
 "30708-1": 1,
@@ -114,7 +113,7 @@
 "5021": 0,
 "5041": 0,
 "5042": 4,
-"5044": 5,
+"5044": 3,
 "5049": 0,
 "5055": 0,
 "5055/100": 0,
@@ -173,7 +172,7 @@
 "5145_30": 0,
 "5146/05": 0,
 "5146/10": 0,
-"5146/100": 1,
+"5146/100": 0,
 "5146/30": 0,
 "5146A": 0,
 "5146B": 0,
@@ -185,7 +184,7 @@
 "5159A": 0,
 "5168": 0,
 "5170": 2,
-"5171": 4,
+"5171": 3,
 "5171B": 0,
 "5172/10": 0,
 "5172/100": 5,
@@ -208,7 +207,7 @@
 "5249": 1,
 "5251": 1,
 "5325": 1,
-"5326": 3,
+"5326": 2,
 "5327": 4,
 "5329": 5,
 "5330": 5,
@@ -229,7 +228,7 @@
 "5458": 2,
 "5459": 0,
 "5461": 1,
-"5462": 2,
+"5462": 1,
 "5463": 0,
 "5472": 0,
 "5483": 0,
@@ -237,7 +236,7 @@
 "5489": 2,
 "5491": 0,
 "5500": 0,
-"5547": 8,
+"5547": 7,
 "5563": 0,
 "5574": 0,
 "5580": 0,
@@ -280,7 +279,7 @@
 "6186": 2,
 "6187": 0,
 "6207": 2,
-"6231": 6,
+"6231": 5,
 "6244": 0,
 "6250": 5,
 "6267": 3,
@@ -298,7 +297,7 @@
 "7306": 0,
 "7390/1-5": 0,
 "7390/50": 0,
-"7390/75": 39,
+"7390/75": 37,
 "7396/10": 2,
 "7396/20": 0,
 "7618/30": 0,
@@ -314,12 +313,12 @@
 "80389-101": 3,
 "848/250": 1,
 "8833/10": 0,
-"8833/100": 12,
-"8833/30": 25,
+"8833/100": 11,
+"8833/30": 24,
 "8833/60": 0,
 "8836/20": 14,
 "8836/50": 0,
-"8836/75": 3,
+"8836/75": 2,
 "8845": 1,
 "8848/10": 0,
 "8848/100": 3,
@@ -359,7 +358,7 @@
 "9771": 0,
 "9774": 4,
 "9796": 1,
-"9799": 1,
+"9799": 0,
 "9802": 0,
 "9805": 6,
 "9811": 0,
@@ -375,7 +374,8 @@
 "CC6816": 1,
 "CC6821": 1,
 "ESOIL11": 1,
-"JUST-DEO-GINKGO": 0,
+"JUST-126": 6,
+"JUST-DEO-GINKGO": 1,
 "JUST-DIFUZER-ZL": 2,
 "JUST-HACEK-AUTO": 3,
 "JUST-MASLO-KAKAO": 1,
@@ -400,7 +400,7 @@
 "W107GX": 1,
 "W111GX": 2,
 "W11450": 1,
-"W11550": 3,
+"W11550": 2,
 "W11650": 1,
 "W12450": 1,
 "W12750": 1,
@@ -1157,12 +1157,12 @@
 "url_dodavatel": "https://www.euronabycerny.com/p/2041/2-in1-dish-care-with-aloe-vera-and-chamomile-spring-aloe-400-2"
 },
 "20420-101": {
-"dop": 429.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20421-401": {
-"dop": 429.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -1182,7 +1182,7 @@
 "url_dodavatel": "https://www.euronabycerny.com/p/2044/2in1-dishcare-with-aloe-vera-forest-berries-1-000-ml"
 },
 "20446-1": {
-"dop": 479.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -1193,7 +1193,7 @@
 },
 "20454-1": {
 "dop": null,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "2053": {
@@ -1222,7 +1222,7 @@
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20601-1": {
-"dop": 515.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -1242,7 +1242,7 @@
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20606": {
-"dop": 1169.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -1307,7 +1307,7 @@
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20647-1": {
-"dop": 499.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -1393,11 +1393,11 @@
 },
 "20729-1": {
 "dop": null,
-"skladem": false,
-"url_dodavatel": ""
+"skladem": true,
+"url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20730-1": {
-"dop": 619.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -1428,7 +1428,7 @@
 },
 "20881-1": {
 "dop": null,
-"skladem": false,
+"skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "20886-1": {
@@ -1518,8 +1518,8 @@
 },
 "27004-1": {
 "dop": null,
-"skladem": false,
-"url_dodavatel": ""
+"skladem": true,
+"url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "27073-201": {
 "dop": 469.0,
@@ -1698,7 +1698,7 @@
 },
 "28283-1": {
 "dop": 615.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "28314-201": {
@@ -3367,7 +3367,7 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80205-419": {
-"dop": null,
+"dop": 655.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
@@ -3382,7 +3382,7 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80331-499": {
-"dop": null,
+"dop": 1389.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
@@ -3402,7 +3402,7 @@
 "url_dodavatel": ""
 },
 "80360-499": {
-"dop": 1515.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
@@ -3422,7 +3422,7 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80389-101": {
-"dop": 4229.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
@@ -3507,7 +3507,7 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80940-19": {
-"dop": 645.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
@@ -3522,7 +3522,7 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "80980-99": {
-"dop": 939.0,
+"dop": null,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
@@ -3602,7 +3602,7 @@
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
 "81330-98": {
-"dop": null,
+"dop": 925.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/zdravi"
 },
@@ -5717,8 +5717,8 @@
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7008/c-cerny-herbalist-sparkling-fruit-ice-tea-raspberry-coconut"
 },
 "PB7009": {
-"dop": 549.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7009/c-cerny-herbalist-sparkling-black-ice-tea-blackcurrant-verbe"
 },
 "PB7010": {
@@ -5727,13 +5727,13 @@
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7010/c-cerny-herbalist-sparkling-green-ice-tea-pomelo-mint-can"
 },
 "PB7011": {
-"dop": 549.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7011/cc-cerny-cafe-coconut-ice-coffee-can-4pack-4x-330-ml"
 },
 "PB7012": {
-"dop": 549.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7012/pure-bar-ice-coffee-sparkling-ice-tea-mix-can-4pack-4x-330"
 },
 "PB7014": {
@@ -5998,7 +5998,7 @@
 },
 "SETW188": {
 "dop": 870.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/damsky-parfemovany-set-w188-d363316/"
 },
 "SETW190": {
