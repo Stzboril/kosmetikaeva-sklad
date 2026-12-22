@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-21T08:28+02:00",
+"cas": "2026-12-22T09:18+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -26,13 +26,25 @@
 "url": "https://www.lr-czech.com/krasa"
 },
 "20420-301": {
-"cena": 429.0,
+"akce": {
+"cena": 340.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
 "nazev": "Aloe Vera Zklidňující pěna na holení",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "20421-401": {
-"cena": 429.0,
+"akce": {
+"cena": 340.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
 "nazev": "Aloe Vera Balzám po holení",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
@@ -50,8 +62,26 @@
 "url": "https://www.lr-czech.com/krasa"
 },
 "20446-1": {
-"cena": 479.0,
+"akce": {
+"cena": 380.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
 "nazev": "Aloe Vera Gel pro precizní oholení",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
+},
+"20454-1": {
+"akce": {
+"cena": 815.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
+"nazev": "AV Men Care Set",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
@@ -62,7 +92,13 @@
 "url": "https://www.lr-czech.com/krasa"
 },
 "20601-301": {
-"cena": 515.0,
+"akce": {
+"cena": 460.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
 "nazev": "Aloe Vera Hydratační gelový koncentrát",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
@@ -86,7 +122,13 @@
 "url": "https://www.lr-czech.com/krasa"
 },
 "20606-101": {
-"cena": 1169.0,
+"akce": {
+"cena": 875.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
 "nazev": "Aloe Vera Regenerační krém Dermaintense",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
@@ -118,6 +160,18 @@
 },
 "cena": null,
 "nazev": "Aloe Vera Extra hustý krém na ruce",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
+},
+"20625-10": {
+"akce": {
+"cena": 1165.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
+"nazev": "Aloe Vera Sprej první pomoci Série 2 ks",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
@@ -164,7 +218,13 @@
 "url": "https://www.lr-czech.com/krasa"
 },
 "20647-101": {
-"cena": 499.0,
+"akce": {
+"cena": 419.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
 "nazev": "Aloe Vera Nutri-Repair Závěrečná kúra",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
@@ -265,8 +325,38 @@
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
+"20728-1": {
+"akce": {
+"cena": 699.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
+"nazev": "Aloe Vera Relaxační hřejivé mléko Série 2 ks",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
+},
+"20729-1": {
+"akce": {
+"cena": 1019.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
+"nazev": "Aloe Vera Ochranný krém s propolisem Série 2 ks",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
+},
 "20730-101": {
-"cena": 619.0,
+"akce": {
+"cena": 525.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
 "nazev": "Aloe Vera Nutri-Repair Maska na vlasy",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
@@ -293,6 +383,18 @@
 "cena": 969.0,
 "nazev": "Aloe Vera Essence of Rose Pleťové sérum",
 "skladem": false,
+"url": "https://www.lr-czech.com/krasa"
+},
+"20881-1": {
+"akce": {
+"cena": 695.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
+"nazev": "Aloe Vera Nutri-Repair Vlasová Série",
+"skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "20886-1": {
@@ -406,6 +508,18 @@
 "27003-1": {
 "cena": 849.0,
 "nazev": "L-Recapin Šampon",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
+},
+"27004-1": {
+"akce": {
+"cena": 1842.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
+"nazev": "L-Recapin Série",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
@@ -598,7 +712,7 @@
 "28283-1": {
 "cena": 615.0,
 "nazev": "LR ZEITGARD Skin Fluid Vitamin Essence 7 x 2,5 ml",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "28314-201": {
@@ -1232,13 +1346,7 @@
 "url": "https://www.lr-czech.com/zdravi"
 },
 "80205-608": {
-"akce": {
-"cena": 455.0,
-"do": "2026-12-21",
-"od": "2026-12-15",
-"stitek": "Akce 15.-21. 12. 2026"
-},
-"cena": null,
+"cena": 655.0,
 "nazev": "LR LIFETAKT Směs bylin se zeleným čajem k přípravě nálevu",
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
@@ -1256,13 +1364,7 @@
 "url": "https://www.lr-czech.com/zdravi"
 },
 "80331-799": {
-"akce": {
-"cena": 1179.0,
-"do": "2026-12-21",
-"od": "2026-12-15",
-"stitek": "Akce 15.-21. 12. 2026"
-},
-"cena": null,
+"cena": 1389.0,
 "nazev": "LR LIFETAKT Reishi Plus Kapsle",
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
@@ -1280,7 +1382,13 @@
 "url": "https://www.lr-czech.com/zdravi"
 },
 "80360-799": {
-"cena": 1515.0,
+"akce": {
+"cena": 1359.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
 "nazev": "LR LIFETAKT Colostrum Kapsle",
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
@@ -1436,8 +1544,26 @@
 "url": "https://www.lr-czech.com/zdravi"
 },
 "80940-19": {
-"cena": 645.0,
+"akce": {
+"cena": 579.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
 "nazev": "LR LIFETAKT Mind Master Formula Gold",
+"skladem": true,
+"url": "https://www.lr-czech.com/zdravi"
+},
+"80944-19": {
+"akce": {
+"cena": 1029.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
+"nazev": "LR LIFETAKT Mind Master Formula Gold série 2ks",
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
 },
@@ -1460,8 +1586,26 @@
 "url": "https://www.lr-czech.com/zdravi"
 },
 "80980-399": {
-"cena": 939.0,
+"akce": {
+"cena": 845.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
 "nazev": "LR LIFETAKT Mind Master Extreme Performance Powder",
+"skladem": true,
+"url": "https://www.lr-czech.com/zdravi"
+},
+"80981-99": {
+"akce": {
+"cena": 3756.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
+},
+"cena": null,
+"nazev": "LR LIFETAKT Mind Master Extreme Performance Powder Série 6ks",
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
 },
@@ -1592,26 +1736,20 @@
 "url": "https://www.lr-czech.com/zdravi"
 },
 "81330-98": {
-"akce": {
-"cena": 785.0,
-"do": "2026-12-21",
-"od": "2026-12-15",
-"stitek": "Akce 15.-21. 12. 2026"
-},
-"cena": null,
+"cena": 925.0,
 "nazev": "LR LIFETAKT Liver Support Kapsle",
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
 },
-"96556-99": {
+"96559-99": {
 "akce": {
-"cena": 3119.0,
-"do": "2026-12-21",
-"od": "2026-12-15",
-"stitek": "Akce 15.-21. 12. 2026"
+"cena": 3399.0,
+"do": "2026-12-31",
+"od": "2026-12-22",
+"stitek": "Akce 22.-31.12.2026"
 },
 "cena": null,
-"nazev": "LR LIFETAKT Reishi Plus Kapsle Série 3 ks",
+"nazev": "LR LIFETAKT Colostrum Kapsle Série 3 ks",
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
 },
@@ -1692,18 +1830,6 @@
 "nazev": "LR HEALTH MISSION 3 měsíce (AV Gel Immune + Colostrum Liquid)",
 "skladem": true,
 "url": "https://www.lr-czech.com/health-mission-top-produkty"
-},
-"97373-98": {
-"akce": {
-"cena": 2079.0,
-"do": "2026-12-21",
-"od": "2026-12-15",
-"stitek": "Akce 15.-21. 12. 2026"
-},
-"cena": null,
-"nazev": "LR LIFETAKT Liver Support Série 3 ks",
-"skladem": true,
-"url": "https://www.lr-czech.com/zdravi"
 },
 "97631": {
 "cena": 5455.0,

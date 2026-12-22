@@ -1,21 +1,21 @@
-2026-12-21T07:28+01:00
+2026-12-22T08:18+01:00
 pokus 1
 WebFetch: první 3 stránky (zdravi, krasa, aloe-vera-care) selhaly shodně chybou PROVENANCE_REQUIRED – použit náhradní postup: vestavěný prohlížeč, AJAX výpis kategorií (sort=BEST), partner přihlášen. Karty po kategoriích (v závorce karty bez ceny – vynechány):
-https://www.lr-czech.com/zdravi – 56 (bez ceny 4; rowMax 60)
-https://www.lr-czech.com/krasa – 168 (bez ceny 2)
-https://www.lr-czech.com/aloe-vera-care – 48 (bez ceny 1)
+https://www.lr-czech.com/zdravi – 57 (bez ceny 4; rowMax 61)
+https://www.lr-czech.com/krasa – 174 (bez ceny 2)
+https://www.lr-czech.com/aloe-vera-care – 50 (bez ceny 1)
 https://www.lr-czech.com/parfemy – 28 (bez ceny 1)
 https://www.lr-czech.com/proti-starnuti – 32
-https://www.lr-czech.com/pece-o-telo – 49 (bez ceny 1)
-https://www.lr-czech.com/zdravi-reseni – 30 (bez ceny 1)
+https://www.lr-czech.com/pece-o-telo – 54 (bez ceny 1)
+https://www.lr-czech.com/zdravi-reseni – 29 (bez ceny 1)
 https://www.lr-czech.com/health-mission-top-produkty – 10
 https://www.lr-czech.com/pece-o-telo-ochrana-před-sluncem – 5
-https://www.lr-czech.com/denni-nocni-ocni – 25
+https://www.lr-czech.com/denni-nocni-ocni – 26
 https://www.lr-czech.com/make-up – 26
-https://www.lr-czech.com/pece-o-plet – 68
+https://www.lr-czech.com/pece-o-plet – 69
 https://www.lr-czech.com/sera – 17
 https://www.lr-czech.com/pece-o-telo-zuby – 4
-https://www.lr-czech.com/specialiste – 38 (bez ceny 2)
-Celkem 604 karet s cenou, 234 kódů. Rozdíly proti data/lr.json z 20. 12.: nové žádné; zmizelé žádné; změněné žádné (sklad, ceny i akce beze změny).
-Ověření „není skladem“: štítky čteny přímo z DOM karet (NE: 20676-101, 20856-1, 23113-101, 23114-101, 27089-1, 27091-101, 27172-1, 29022-1, 29069-99, 30711-1, 30714-1, 30734-1, 30735-1).
-Uloženo 234 produktů LR, z toho není skladem: 13, v akci: 52
+https://www.lr-czech.com/specialiste – 40 (bez ceny 2)
+Celkem 621 karet s cenou, 241 kódů. Rozdíly proti data/lr.json z 21. 12.: nové (vše v akci 22.–31. 12.) 96559-99, 80981-99, 80944-19, 20881-1, 20729-1, 20728-1, 20625-10, 20454-1, 27004-1; zmizelé 96556-99, 97373-98; nově v akci 22.–31. 12.: 80980-399, 80940-19, 80360-799, 20601-301, 20606-101, 20421-401, 20446-1, 20420-301, 20730-101, 20647-101; skončila akce 15.–21. 12.: 81330-98, 80205-608, 80331-799; nově není skladem 28283-1.
+Ověření „není skladem“: štítky čteny přímo z DOM karet (NE: 20676-101, 20856-1, 23113-101, 23114-101, 27089-1, 27091-101, 27172-1, 28283-1, 29022-1, 29069-99, 30711-1, 30714-1, 30734-1, 30735-1).
+Uloženo 241 produktů LR, z toho není skladem: 14, v akci: 66
