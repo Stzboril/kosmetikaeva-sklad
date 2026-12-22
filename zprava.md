@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 22.12.2026 v 10:59.
+Kontrola u dodavatelů proběhla 22.12.2026 v 12:31.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -18,9 +18,15 @@ Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw
 
 Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
 
-- Just Appenzellský bylinný krém Objem: 50 ml (7618/50): doma 0 → 4 ks
-- Just Olej z 31 léčivých bylin Objem: 75 ml (8836/75): doma 2 → 0 ks – doprodáno
-- Just Krém na ruce Objem: 60 ml (8854/60): doma 0 → 3 ks
+- Just San´Activ šampon 250 ml (5067): doma 3 → 5 ks
+- Just Měsíčkový krém Objem: 60 ml (5144/60): doma 10 → 14 ks
+- Just Slézový krém Objem: 60 ml (5145): doma 2 → 4 ks
+- Just Ústní sprej 2 x 18 ml (5463): doma 0 → 2 ks
+- Just Eucasol sprej Objem: 75 ml (7390/75): doma 37 → 42 ks
+- Just Tymiánový krém Objem: 60 ml (8833/60): doma 0 → 15 ks
+- Just Olej z 31 léčivých bylin Objem: 20 ml (8836/20): doma 14 → 13 ks
+- Just Krém na ruce Objem: 60 ml (8854/60): doma 3 → 6 ks
+- Just Krém moruše a lékořice Objem: 60 ml (9472/60): doma 4 → 7 ks
 
 ## Ceny ke schválení
 
