@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-22T09:18+02:00",
+"cas": "2026-12-23T06:28+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -544,7 +544,7 @@
 "27089-1": {
 "cena": 275.0,
 "nazev": "Limitovaný Milk & Honey Krém na ruce",
-"skladem": false,
+"skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
 "27091-101": {
@@ -848,7 +848,13 @@
 "url": "https://www.lr-czech.com/krasa"
 },
 "29029-1": {
-"cena": 745.0,
+"akce": {
+"cena": 643.0,
+"do": "2026-12-23",
+"od": "2026-12-23",
+"stitek": "Akce 23.12.2026"
+},
+"cena": null,
 "nazev": "LR ZEITGARD Signature Řasenka pro intenzivní efekt – Deep Black",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
@@ -1414,12 +1420,6 @@
 },
 "cena": null,
 "nazev": "LR LIFETAKT Colostrum Liquid Série 2 ks",
-"skladem": true,
-"url": "https://www.lr-czech.com/zdravi"
-},
-"80389-499": {
-"cena": 4229.0,
-"nazev": "LR LIFETAKT Colostrum Kapsle Série 3 ks",
 "skladem": true,
 "url": "https://www.lr-czech.com/zdravi"
 },
