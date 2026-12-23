@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 23.12.2026 v 05:28.
+Kontrola u dodavatelů proběhla 23.12.2026 v 12:26.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -6,22 +6,18 @@ Kontrola u dodavatelů proběhla 23.12.2026 v 05:28.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (4 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (3 produktů)
 
-- ✅ zase skladem → 20 ks: [LR Milk & Honey Krém na ruce 75 ml](https://www.kosmetikaeva.eu/ruce-a-nohy-2/lr-milk-honey-krem-na-ruce-75-ml/) (27089-1)
-- ✅ zase skladem → 20 ks: [Eurona Univerzální úklidový prostředek - Levandule 1000 ml](https://www.kosmetikaeva.eu/univerzalni-cistici-prostredky/eurona-univerzalni-uklidovy-prostredek-levandule--1000-ml/) (3380)
-- ❌ není skladem → 0 ks: [Eurona Designová vonná svíčka Key to Miracles 200 g + CERNY LAVENDER 200 g + LUCKY BELLS 200 g + O´Jingle 200 g dárková sada](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-set-provonte-svuj-domov-4-vonne-svicky-parfemovana-deka-zdarma/) (69462)
-- ❌ Nedostupné → 0 ks: [Essens Aloe vera pěna na holení 200 ml + Deo Stick 50 g dárková sada](https://www.kosmetikaeva.eu/telo-2/essens-aloe-care-duo/) (SETCH79)
+- ✅ zase skladem → 20 ks: [Eurona Čistič na trouby a grily, 250 ml](https://www.kosmetikaeva.eu/specialni-cistici-prostredky/eurona-cistic-na-trouby-a-grily--250-ml/) (3022)
+- ❌ dodavatel ho nenašel → 0 ks: [Essens Hydratační krém Colostrum+ 50 ml](https://www.kosmetikaeva.eu/oblicej-3/essens-hydratacni-krem-colostrum-50-ml/) (CPL27N)
+- ❌ Nedostupné → 0 ks: [Essens Colostrum+ hydratační krém 50 ml + pleťové tonikum 150 ml + pleťové mýdlo 150 ml dárková sada](https://www.kosmetikaeva.eu/oblicej-3/essens-set-colostrum--moisturising/) (SETCPL02)
 
 ## Fyzický sklad
 
 Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
 
-- Just Měsíčkový krém Objem: 100 ml (5144/100): doma 3 → 2 ks
-- Just Eucasol sprej Objem: 75 ml (7390/75): doma 42 → 41 ks
-- Just Tymiánový krém Objem: 60 ml (8833/60): doma 15 → 12 ks
-- Just Olej z 31 léčivých bylin Objem: 20 ml (8836/20): doma 13 → 12 ks
-- Eurona Univerzální úklidový prostředek - Levandule 1000 ml (3380): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
+- Just San´Activ krém Objem: 100 ml (5172/100): doma 5 → 4 ks
+- Eurona Čistič na trouby a grily, 250 ml (3022): doma 2 → 0 ks – doprodáno, dál se řídí dodavatelem
 
 ## Ceny ke schválení
 
@@ -53,7 +49,7 @@ Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 | [LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-serie-5--500-ml/) | 80945-19 | 2729 Kč | **2665 Kč** | 2665 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR ZEITGARD Signature Řasenka pro intenzivní efekt Deep Black 8 ml](https://www.kosmetikaeva.eu/oci/lr-zeitgard-signature-rasenka-pro-intenzivni-efekt-deep-black-8-ml/) | 29029-1 | 689 Kč | **643 Kč** | 643 Kč (Akce 23.12.2026) | 23.12.–23.12. |
 
-## Dodavatel produkt nenašel (91)
+## Dodavatel produkt nenašel (92)
 
 Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10. 2026): co výrobce už na webu nemá, na e-shopu nebude – po ověření u výrobce (vyhledávání na jeho webu) produkt skrýt. Vyprodané zboží, které výrobce na webu má, zůstává viditelné se skladem 0.
 
@@ -92,6 +88,7 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Eurona Tělová mlha NEONY GO! Juicy Pink 150 ml](https://www.kosmetikaeva.eu/damske-parfemy/eurona-telova-mlha-neony-go--juicy-pink-150-ml/) (CC6854)
 - [Eurona Neony Go! Juicy Pink aroma roll-on olejový parfém unisex 10 ml](https://www.kosmetikaeva.eu/unisex-parfemy/eurona-aroma-roll-on-olejovy-parfem-neony-go--juicy-pink-10-ml/) (CC6855)
 - [Essens Konturovací tužka na obličej 02 Medium 3,8 g](https://www.kosmetikaeva.eu/oblicej-2/essens-konturovaci-tuzka-na-oblicej-02-medium-3-8-g/) (CONS02)
+- [Essens Hydratační krém Colostrum+ 50 ml](https://www.kosmetikaeva.eu/oblicej-3/essens-hydratacni-krem-colostrum-50-ml/) (CPL27N)
 - [Essens Balzám na rty s colostrem 4 g](https://www.kosmetikaeva.eu/usta-a-zuby/essens-balzam-na-rty-s-colostrem-4-g/) (CPL40)
 - [Essens Zhušťující řasenka černá 13 ml](https://www.kosmetikaeva.eu/oci/essens-zhustujici-rasenka-13-ml/) (DRAMA01)
 - [Essens Kosmetické ořezávátko MUST HAVE EDITION](https://www.kosmetikaeva.eu/oci/essens-kosmeticke-orezavatko-must-have-edition/) (EBA06)

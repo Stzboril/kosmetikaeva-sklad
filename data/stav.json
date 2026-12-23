@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-23T05:28+01:00",
+"cas": "2026-12-23T12:26+01:00",
 "fyzicky": {
 "1010": 1,
 "1020": 15,
@@ -52,7 +52,6 @@
 "3009": 1,
 "3010": 1,
 "3013": 2,
-"3022": 2,
 "3033": 5,
 "3043": 2,
 "3059": 6,
@@ -186,7 +185,7 @@
 "5171": 3,
 "5171B": 0,
 "5172/10": 0,
-"5172/100": 5,
+"5172/100": 4,
 "5172/30": 0,
 "5172A": 0,
 "5173": 0,
@@ -4601,8 +4600,8 @@
 "url_dodavatel": "https://www.essens.cz/anti-ageing-pletove-mydlo-colostrum-d341953/"
 },
 "CPL27N": {
-"dop": 960.0,
-"skladem": true,
+"dop": null,
+"skladem": false,
 "url_dodavatel": ""
 },
 "CPL40": {
@@ -5867,7 +5866,7 @@
 },
 "SETCPL02": {
 "dop": 2240.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.essens.cz/set-colostrum-moisturising-d396912/"
 },
 "SETCPL03": {
