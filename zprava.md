@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 22.12.2026 v 12:31.
+Kontrola u dodavatelů proběhla 23.12.2026 v 05:28.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -6,27 +6,22 @@ Kontrola u dodavatelů proběhla 22.12.2026 v 12:31.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (5 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (4 produktů)
 
-- ✅ zase skladem → 20 ks: [Essens Divine Green parfémová sada unisex](https://www.kosmetikaeva.eu/unisex-parfemy/essens-parfemovany-set-divine-green/) (SETLUX01)
-- ✅ zase skladem → 20 ks: [Essens Stellar Glow luxusní parfém unisex 50 ml + sprchový gel 200 ml dárková sada](https://www.kosmetikaeva.eu/unisex-parfemy/essens-parfemovany-set-stellar-glow/) (SETLUX05)
-- ✅ zase skladem → 20 ks: [Essens Solar Noire parfémová sada dámská](https://www.kosmetikaeva.eu/damske-parfemy/essens-parfemovany-set-solar-noire/) (SETLUX08)
-- ✅ zase skladem → 20 ks: [Essens Western Spirit luxusní parfém pánský 50 ml + sprchový gel 200 ml dárková sada](https://www.kosmetikaeva.eu/panske-parfemy/essens-parfemovany-set-western-spirit/) (SETLUX10)
-- ✅ zase skladem → 20 ks: [Essens w203 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w203-50-ml/) (W20350X)
+- ✅ zase skladem → 20 ks: [LR Milk & Honey Krém na ruce 75 ml](https://www.kosmetikaeva.eu/ruce-a-nohy-2/lr-milk-honey-krem-na-ruce-75-ml/) (27089-1)
+- ✅ zase skladem → 20 ks: [Eurona Univerzální úklidový prostředek - Levandule 1000 ml](https://www.kosmetikaeva.eu/univerzalni-cistici-prostredky/eurona-univerzalni-uklidovy-prostredek-levandule--1000-ml/) (3380)
+- ❌ není skladem → 0 ks: [Eurona Designová vonná svíčka Key to Miracles 200 g + CERNY LAVENDER 200 g + LUCKY BELLS 200 g + O´Jingle 200 g dárková sada](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-set-provonte-svuj-domov-4-vonne-svicky-parfemovana-deka-zdarma/) (69462)
+- ❌ Nedostupné → 0 ks: [Essens Aloe vera pěna na holení 200 ml + Deo Stick 50 g dárková sada](https://www.kosmetikaeva.eu/telo-2/essens-aloe-care-duo/) (SETCH79)
 
 ## Fyzický sklad
 
 Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
 
-- Just San´Activ šampon 250 ml (5067): doma 3 → 5 ks
-- Just Měsíčkový krém Objem: 60 ml (5144/60): doma 10 → 14 ks
-- Just Slézový krém Objem: 60 ml (5145): doma 2 → 4 ks
-- Just Ústní sprej 2 x 18 ml (5463): doma 0 → 2 ks
-- Just Eucasol sprej Objem: 75 ml (7390/75): doma 37 → 42 ks
-- Just Tymiánový krém Objem: 60 ml (8833/60): doma 0 → 15 ks
-- Just Olej z 31 léčivých bylin Objem: 20 ml (8836/20): doma 14 → 13 ks
-- Just Krém na ruce Objem: 60 ml (8854/60): doma 3 → 6 ks
-- Just Krém moruše a lékořice Objem: 60 ml (9472/60): doma 4 → 7 ks
+- Just Měsíčkový krém Objem: 100 ml (5144/100): doma 3 → 2 ks
+- Just Eucasol sprej Objem: 75 ml (7390/75): doma 42 → 41 ks
+- Just Tymiánový krém Objem: 60 ml (8833/60): doma 15 → 12 ks
+- Just Olej z 31 léčivých bylin Objem: 20 ml (8836/20): doma 13 → 12 ks
+- Eurona Univerzální úklidový prostředek - Levandule 1000 ml (3380): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
 
 ## Ceny ke schválení
 
@@ -34,7 +29,7 @@ Beze změn – ceny odpovídají pravidlu.
 
 ## Akce podle LR
 
-Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (18 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
+Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (19 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
 
 | Produkt | Kód | Běžná | Akční | Akce LR | Platnost |
 |---|---|--:|--:|--:|---|
@@ -56,6 +51,7 @@ Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 | [LR LIFETAKT Mind Master Extreme Performance Powder 14 x 2,5 g](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lr-lifetakt-mind-master-extreme-performance-powder-14-x-2-5-g/) | 80980-99 | 869 Kč | **845 Kč** | 845 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
 | [LR LIFETAKT Mind Master Formula Gold 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-500-ml/) | 80940-19 | 599 Kč | **579 Kč** | 579 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
 | [LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-serie-5--500-ml/) | 80945-19 | 2729 Kč | **2665 Kč** | 2665 Kč (Měsíční akce) | 01.12.–31.12. |
+| [LR ZEITGARD Signature Řasenka pro intenzivní efekt Deep Black 8 ml](https://www.kosmetikaeva.eu/oci/lr-zeitgard-signature-rasenka-pro-intenzivni-efekt-deep-black-8-ml/) | 29029-1 | 689 Kč | **643 Kč** | 643 Kč (Akce 23.12.2026) | 23.12.–23.12. |
 
 ## Dodavatel produkt nenašel (91)
 
