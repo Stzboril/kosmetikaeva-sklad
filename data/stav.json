@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-23T12:26+01:00",
+"cas": "2026-12-24T05:28+01:00",
 "fyzicky": {
 "1010": 1,
 "1020": 15,
@@ -314,7 +314,7 @@
 "8833/100": 11,
 "8833/30": 24,
 "8833/60": 12,
-"8836/20": 12,
+"8836/20": 11,
 "8836/50": 0,
 "8836/75": 0,
 "8845": 1,
@@ -1805,7 +1805,7 @@
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "29029-1": {
-"dop": null,
+"dop": 745.0,
 "skladem": true,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
@@ -3200,7 +3200,7 @@
 "url_dodavatel": "https://www.euronabycerny.com/p/69461/set-cc6841cc6842cc68014384"
 },
 "69462": {
-"dop": 2029.0,
+"dop": null,
 "skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/69462/set-ca0312ca0313ca0314ca03154458"
 },
@@ -4094,11 +4094,6 @@
 "skladem": false,
 "url_dodavatel": "https://www.euronabycerny.com/p/CC6762/luxury-caring-hydrating-body-scrub-for-women-150-ml"
 },
-"CC6763": {
-"dop": 299.0,
-"skladem": false,
-"url_dodavatel": "https://www.euronabycerny.com/p/CC6763/luxury-brightening-warming-body-scrub-for-women-150-ml"
-},
 "CC6764": {
 "dop": 269.0,
 "skladem": false,
@@ -4274,21 +4269,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/CC6832/pure-ways-for-him-cool-eau-de-parfum-50-ml"
 },
-"CC6834": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"CC6835": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"CC6836": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "CC6837": {
 "dop": 397.0,
 "skladem": true,
@@ -4338,51 +4318,6 @@
 "dop": 189.0,
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/CC6846/natural-bar-soap-with-lavender-oil-90-g"
-},
-"CC6847": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"CC6848": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"CC6849": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"CC6850": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"CC6851": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"CC6852": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"CC6853": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"CC6854": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"CC6855": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "CC6859": {
 "dop": 335.0,
@@ -4438,11 +4373,6 @@
 "dop": 169.0,
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/CH0014/sypany-caj-sladky-pomeranc"
-},
-"CH0015": {
-"dop": 169.0,
-"skladem": false,
-"url_dodavatel": "https://www.euronabycerny.com/p/CH0015/herbal-loose-tea-meadow-dream-50-g"
 },
 "CH0016": {
 "dop": 169.0,
@@ -4559,11 +4489,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/konturovaci-tuzka-na-oblicej-01-light-d363845/"
 },
-"CONS02": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "CONS03": {
 "dop": 320.0,
 "skladem": true,
@@ -4599,25 +4524,10 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/anti-ageing-pletove-mydlo-colostrum-d341953/"
 },
-"CPL27N": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"CPL40": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "DETOX": {
 "dop": 3055.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/essens-detox-set-doplnky-stravy-d521733/"
-},
-"DRAMA01": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "DRAMA02": {
 "dop": 495.0,
@@ -4643,16 +4553,6 @@
 "dop": 129.0,
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/6097/brilliant-condition-toothbrush-supersoft-yellow"
-},
-"EBA06": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"ED01N": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "ESOIL01": {
 "dop": 505.0,
@@ -4693,11 +4593,6 @@
 "dop": 450.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/esencialni-olej-tea-tree-d259388/"
-},
-"ESOIL10": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "ESOIL11": {
 "dop": null,
@@ -4744,11 +4639,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/prodluzujici-rasenka-royal-blue-d363843/"
 },
-"EYEBR01": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "EYEBRW01": {
 "dop": 355.0,
 "skladem": true,
@@ -4769,11 +4659,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/toaletni-voda-bright-star-pro-divky-d316441/"
 },
-"GLOSS02": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "GLOSS04": {
 "dop": 340.0,
 "skladem": true,
@@ -4784,20 +4669,10 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/tekuty-lesk-na-rty-05-light-coral-d260225/"
 },
-"GLOSS06": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "HC01": {
 "dop": 240.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/krem-na-ruce-d129545/"
-},
-"HC03": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "HC05": {
 "dop": 115.0,
@@ -4808,26 +4683,6 @@
 "dop": 430.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/set-kremu-na-ruce-d129558/"
-},
-"HERB01": {
-"dop": 1230.0,
-"skladem": true,
-"url_dodavatel": ""
-},
-"HERB02X": {
-"dop": 490.0,
-"skladem": true,
-"url_dodavatel": ""
-},
-"HERB03X": {
-"dop": 490.0,
-"skladem": true,
-"url_dodavatel": ""
-},
-"HERB05N": {
-"dop": 210.0,
-"skladem": true,
-"url_dodavatel": ""
 },
 "HOME01": {
 "dop": 250.0,
@@ -4864,16 +4719,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/cistici-prostredek-na-koupelnove-povrchy-d363367/"
 },
-"HOME80": {
-"dop": 85.0,
-"skladem": false,
-"url_dodavatel": "https://www.essens.cz/redici-lahev-s-rozprasovacem-d149395/"
-},
-"HOME82": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "HOME83": {
 "dop": 45.0,
 "skladem": true,
@@ -4904,11 +4749,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/head-es-doplnek-stravy-d39851/"
 },
-"HOP31": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "HOP41": {
 "dop": 700.0,
 "skladem": true,
@@ -4924,24 +4764,9 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/home-perfume-majestic-king-napln-d187834/"
 },
-"HPS07N": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "HPS08": {
 "dop": 745.0,
 "skladem": true,
-"url_dodavatel": ""
-},
-"HPS09": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"HPS10": {
-"dop": null,
-"skladem": false,
 "url_dodavatel": ""
 },
 "HPS11": {
@@ -4978,11 +4803,6 @@
 "dop": 285.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/tekute-ocni-stiny-03-d363833/"
-},
-"LGEYE04": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "LIPOIL02": {
 "dop": 330.0,
@@ -5164,11 +4984,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/pansky-parfem-m036-d238202/"
 },
-"M03850": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "M04050": {
 "dop": 600.0,
 "skladem": true,
@@ -5178,11 +4993,6 @@
 "dop": 635.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/pansky-parfem-m041-d341364/"
-},
-"M041G": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "M04250": {
 "dop": 635.0,
@@ -5197,16 +5007,6 @@
 "M04350": {
 "dop": 635.0,
 "skladem": true,
-"url_dodavatel": ""
-},
-"M043G": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"M044G": {
-"dop": null,
-"skladem": false,
 "url_dodavatel": ""
 },
 "M04550": {
@@ -5304,20 +5104,10 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/lesk-na-rty-pro-vetsi-objem-02-d363827/"
 },
-"MGLOSS03": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "MGLOSS04": {
 "dop": 340.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/lesk-na-rty-pro-vetsi-objem-04-d363829/"
-},
-"MGLOSS05": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "MHE01": {
 "dop": 910.0,
@@ -5353,11 +5143,6 @@
 "dop": 475.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/dvoufazovy-odlicovac-d297263/"
-},
-"MHE07": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "MHE09": {
 "dop": 510.0,
@@ -5399,11 +5184,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/eye-patches-age-reset-complex-d498503/"
 },
-"MHE19": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "MHE20": {
 "dop": 1305.0,
 "skladem": true,
@@ -5428,11 +5208,6 @@
 "dop": 420.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/tekuta-rtenka-nude-02-d363818/"
-},
-"NLL03": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "NLL04": {
 "dop": 420.0,
@@ -5689,20 +5464,10 @@
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7003/zen-natural-drink-for-rest-calm-330-ml"
 },
-"PB7004": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "PB7005": {
 "dop": 149.0,
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7005/sparkling-iced-green-tea-pomelo-mint-330-ml"
-},
-"PB7006": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "PB7007": {
 "dop": 149.0,
@@ -5714,35 +5479,15 @@
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7008/c-cerny-herbalist-sparkling-fruit-ice-tea-raspberry-coconut"
 },
-"PB7009": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": "https://www.euronabycerny.com/p/PB7009/c-cerny-herbalist-sparkling-black-ice-tea-blackcurrant-verbe"
-},
 "PB7010": {
 "dop": 549.0,
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7010/c-cerny-herbalist-sparkling-green-ice-tea-pomelo-mint-can"
 },
-"PB7011": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": "https://www.euronabycerny.com/p/PB7011/cc-cerny-cafe-coconut-ice-coffee-can-4pack-4x-330-ml"
-},
-"PB7012": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": "https://www.euronabycerny.com/p/PB7012/pure-bar-ice-coffee-sparkling-ice-tea-mix-can-4pack-4x-330"
-},
 "PB7014": {
 "dop": 249.0,
 "skladem": true,
 "url_dodavatel": "https://www.euronabycerny.com/p/PB7014/cerny-lavender-sugar-free-lavender-nectar-250-ml"
-},
-"SAVE05": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "SAVE06": {
 "dop": 805.0,
@@ -5779,11 +5524,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/set-aloe-vera-kondicioner-pro-vsechny-typy-vlasu-d498497/"
 },
-"SBEARD": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "SC26": {
 "dop": 760.0,
 "skladem": true,
@@ -5804,11 +5544,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/colostrum-set-doplnky-stravy-d396842/"
 },
-"SET1ED": {
-"dop": 360.0,
-"skladem": false,
-"url_dodavatel": "https://www.essens.cz/energeticky-napoj-6-ks-d383583/"
-},
 "SETCH21": {
 "dop": 505.0,
 "skladem": true,
@@ -5819,20 +5554,10 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/aloe-vera-gel-drinky-d317230/"
 },
-"SETCH54": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "SETCH67": {
 "dop": 970.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/set-pro-zklidneni-dychacich-cest-d402008/"
-},
-"SETCH79": {
-"dop": 465.0,
-"skladem": false,
-"url_dodavatel": "https://www.essens.cz/aloe-care-duo-d498363/"
 },
 "SETCH80": {
 "dop": 705.0,
@@ -5864,20 +5589,10 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/set-colostrum-anti-ageing-basic-d396911/"
 },
-"SETCPL02": {
-"dop": 2240.0,
-"skladem": false,
-"url_dodavatel": "https://www.essens.cz/set-colostrum-moisturising-d396912/"
-},
 "SETCPL03": {
 "dop": 4970.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/set-colostrum-anti-ageing-premium-d396913/"
-},
-"SETHERB1": {
-"dop": 980.0,
-"skladem": true,
-"url_dodavatel": ""
 },
 "SETLUX01": {
 "dop": 1390.0,
@@ -5904,35 +5619,15 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/pansky-parfemovany-set-m028-d411002/"
 },
-"SETM041": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "SETM042": {
 "dop": 870.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/pansky-parfemovany-set-m042-d363330/"
 },
-"SETM045": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"SETM902T": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "SETMHE13": {
 "dop": 1165.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/mhe-beauty-glow-set-d411927/"
-},
-"SETMHE14": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "SETMHE15": {
 "dop": 3615.0,
@@ -5949,35 +5644,15 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/set-cistici-gel-na-oblicej-refill-100-ml-30-d531647/"
 },
-"SETW102T": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "SETW107T": {
 "dop": 810.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/damsky-parfemovany-set-w107-d411006/"
 },
-"SETW111T": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"SETW142T": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "SETW153T": {
 "dop": 810.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/damsky-parfemovany-set-w153-d411012/"
-},
-"SETW171T": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "SETW183": {
 "dop": 870.0,
@@ -5988,21 +5663,6 @@
 "dop": 870.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/damsky-parfemovany-set-w184-d363312/"
-},
-"SETW187": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"SETW188": {
-"dop": 870.0,
-"skladem": false,
-"url_dodavatel": "https://www.essens.cz/damsky-parfemovany-set-w188-d363316/"
-},
-"SETW190": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "SETW193": {
 "dop": 870.0,
@@ -6019,16 +5679,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/damsky-parfemovany-set-w904-d411015/"
 },
-"SSEPRIM01": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"SSEYE01": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "SSEYE03": {
 "dop": 430.0,
 "skladem": true,
@@ -6038,21 +5688,6 @@
 "dop": 430.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/ocni-stiny-v-tuzce-04-midnight-blue-d201961/"
-},
-"SSFND06": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"SSFND07": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"SSFND08": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "SSLIP02": {
 "dop": 390.0,
@@ -6068,11 +5703,6 @@
 "dop": 450.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/second-skin-transparentni-pudr-d201915/"
-},
-"SSPRIM01": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "SYN02": {
 "dop": 1050.0,
@@ -6149,11 +5779,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/sprchovy-gel-w107-d396849/"
 },
-"W11050": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "W11150": {
 "dop": 600.0,
 "skladem": true,
@@ -6203,11 +5828,6 @@
 "dop": 600.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/damsky-parfem-w130-d1196/"
-},
-"W13450": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "W13750": {
 "dop": 600.0,
@@ -6384,20 +6004,10 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/damsky-parfem-w187-d341356/"
 },
-"W187GX": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
 "W18850": {
 "dop": 635.0,
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/damsky-parfem-w188-d341357/"
-},
-"W188GX": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
 },
 "W19050X": {
 "dop": 635.0,
@@ -6539,11 +6149,6 @@
 "skladem": true,
 "url_dodavatel": "https://www.essens.cz/damsky-parfem-w904-d261404/"
 },
-"W904GX": {
-"dop": 210.0,
-"skladem": false,
-"url_dodavatel": "https://www.essens.cz/sprchovy-gel-w904-d373817/"
-},
 "W90650X": {
 "dop": 635.0,
 "skladem": true,
@@ -6582,26 +6187,6 @@
 "W91450X": {
 "dop": 825.0,
 "skladem": true,
-"url_dodavatel": ""
-},
-"WBOUD01": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"WLMT11M": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"WLMT12M": {
-"dop": null,
-"skladem": false,
-"url_dodavatel": ""
-},
-"WLMT13M": {
-"dop": null,
-"skladem": false,
 "url_dodavatel": ""
 }
 }
