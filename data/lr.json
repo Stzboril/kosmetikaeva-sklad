@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-23T06:28+02:00",
+"cas": "2026-12-24T06:28+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -848,13 +848,7 @@
 "url": "https://www.lr-czech.com/krasa"
 },
 "29029-1": {
-"akce": {
-"cena": 643.0,
-"do": "2026-12-23",
-"od": "2026-12-23",
-"stitek": "Akce 23.12.2026"
-},
-"cena": null,
+"cena": 745.0,
 "nazev": "LR ZEITGARD Signature Řasenka pro intenzivní efekt – Deep Black",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
