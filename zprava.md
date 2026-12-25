@@ -1,53 +1,14 @@
-Kontrola u dodavatelů proběhla 25.12.2026 v 12:29.
+Kontrola u dodavatelů proběhla 25.12.2026 v 14:20.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
-- **LR:** zkontrolováno 257 viditelných produktů – ⚠️ data LR jsou z 24.12.2026, dnešní stažení zatím neproběhlo (stačí napsat Claude „stáhni LR“)
+- **LR:** zkontrolováno 257 viditelných produktů
 
 ## Sklad
 
-Beze změn – sklad na e-shopu odpovídá dodavatelům.
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (1 produktů)
 
-## Fyzický sklad
-
-Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
-
-- Just Gel po holení s protěží alpskou 60 ml (5013A): doma 0 → 2 ks
-- Just Sůl pro koupel nohou 500 g (5021): doma 0 → 2 ks
-- Just Slézový deo roll-on 50 ml (5042): doma 4 → 7 ks
-- Just Měsíčkový krém Objem: 100 ml (5144/100): doma 2 → 1 ks
-- Just Slézový krém Objem: 60 ml (5145): doma 4 → 3 ks
-- Just Mandlové mléko 250 ml (5151): doma 2 → 5 ks
-- Just Bodyfresh Objem: 100 ml (5171B): doma 0 → 1 ks
-- Just San´Activ krém Objem: 100 ml (5172/100): doma 4 → 17 ks
-- Just Olej pro péči o pokožku 125 ml (5178): doma 2 → 4 ks
-- Just Sprchový gel mléko med rýže 250 ml (5180): doma 1 → 2 ks
-- Just Mořská koupel 250 ml (5249): doma 0 → 2 ks
-- Just Meduňková esence 75 ml (5325): doma 1 → 2 ks
-- Just Energy Plus 10 ml (5383): doma 1 → 6 ks
-- Just Bylinná ústní voda 75 ml (5458): doma 2 → 9 ks
-- Just Lotion proti vypadávání vlasů 75 ml (5472): doma 0 → 1 ks
-- Just Balzám na rty 2 x 10 ml bílá (6030): doma 0 → 1 ks
-- Just VJ Noční krém Objem: 50 ml (6065/50): doma 1 → 2 ks
-- Just Baby & Kids mycí balzám na tělo a vlásky 200 ml (6186): doma 2 → 3 ks
-- Just Baby & Kids pečující a ochranný krém 100 ml (6187): doma 0 → 1 ks
-- Just Care Intim pečující gel 30 ml (6207): doma 2 → 4 ks
-- Just Tymiánový olej 10 ml (6278): doma 5 → 6 ks
-- Just Eucasol sprej Objem: 50 ml (7390/50): doma 0 → 997 ks
-- Just Eukalyptový olej Objem: 10 ml (7396/10): doma 4 → 5 ks
-- Just Vengel Objem: 100 ml (7717/100): doma 0 → 4 ks
-- Just Tymiánový krém Objem: 30 ml (8833/30): doma 24 → 23 ks
-- Just Olej z 31 léčivých bylin Objem: 20 ml (8836/20): doma 11 → 10 ks
-- Just Olej z 31 léčivých bylin Objem: 50 ml (8836/50): doma 0 → 13 ks
-- Just Olej z 31 léčivých bylin Objem: 75 ml (8836/75): doma 0 → 10 ks
-- Just Krém na ruce Objem: 100 ml (8854/100): doma 0 → 7 ks
-- Just Krém na ruce Objem: 60 ml (8854/60): doma 6 → 5 ks
-- Just Regenerační sérum express 120 ml (9461): doma 1 → 2 ks
-- Just TEA TREE krém s manukou a rosalinou Objem: 100 ml (9462/100): doma 0 → 3 ks
-- Just TEA TREE krém s manukou a rosalinou Objem: 60 ml (9462/60): doma 3 → 2 ks
-- Just Deo Intim mycí gel Objem: 250 ml (9466/250): doma 5 → 8 ks
-- Just Krém moruše a lékořice Objem: 100 ml (9472/100): doma 4 → 7 ks
-- Just Vita +energy 30 x 2g (9796): doma 1 → 2 ks
+- ❌ není skladem → 0 ks: [LR Milk & Honey Krém na ruce 75 ml](https://www.kosmetikaeva.eu/ruce-a-nohy-2/lr-milk-honey-krem-na-ruce-75-ml/) (27089-1)
 
 ## Ceny ke schválení
 

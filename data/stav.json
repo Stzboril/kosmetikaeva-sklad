@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-25T12:29+01:00",
+"cas": "2026-12-25T14:20+01:00",
 "fyzicky": {
 "1010": 1,
 "1020": 15,
@@ -1539,7 +1539,7 @@
 },
 "27089-1": {
 "dop": 275.0,
-"skladem": true,
+"skladem": false,
 "url_dodavatel": "https://www.lr-czech.com/krasa"
 },
 "27091-101": {
