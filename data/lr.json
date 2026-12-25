@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-24T06:28+02:00",
+"cas": "2026-12-25T15:16+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -544,7 +544,7 @@
 "27089-1": {
 "cena": 275.0,
 "nazev": "Limitovaný Milk & Honey Krém na ruce",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "27091-101": {

@@ -1,4 +1,4 @@
-2026-12-24T05:28+01:00
+2026-12-25T14:16+01:00
 pokus 1
 WebFetch: první 3 stránky (zdravi, krasa, aloe-vera-care) selhaly shodně chybou PROVENANCE_REQUIRED – použit náhradní postup: vestavěný prohlížeč, AJAX výpis kategorií (sort=BEST), partner přihlášen. Karty po kategoriích (v závorce karty bez ceny – vynechány):
 https://www.lr-czech.com/zdravi – 56 (bez ceny 4; rowMax 60)
@@ -16,6 +16,6 @@ https://www.lr-czech.com/pece-o-plet – 69
 https://www.lr-czech.com/sera – 17
 https://www.lr-czech.com/pece-o-telo-zuby – 4
 https://www.lr-czech.com/specialiste – 39 (bez ceny 2)
-Celkem 618 karet s cenou, 240 kódů. Rozdíly proti data/lr.json z 23. 12.: 29029-1 skončila jednodenní akce (643 Kč, „Akce 23.12.2026“), nyní běžná cena 745 Kč; jinak beze změny.
-Ověření „není skladem“: štítky čteny přímo z DOM karet (NE: 20676-101, 20856-1, 23113-101, 23114-101, 27091-101, 27172-1, 28283-1, 29022-1, 29069-99, 30711-1, 30714-1, 30734-1, 30735-1).
-Uloženo 240 produktů LR, z toho není skladem: 13, v akci: 66
+Celkem 618 karet s cenou, 240 kódů. Rozdíly proti data/lr.json z 24. 12.: 27089-1 nově není skladem (275 Kč); jinak beze změny.
+Ověření „není skladem“: štítky čteny přímo z DOM karet (NE: 20676-101, 20856-1, 23113-101, 23114-101, 27089-1, 27091-101, 27172-1, 28283-1, 29022-1, 29069-99, 30711-1, 30714-1, 30734-1, 30735-1).
+Uloženo 240 produktů LR, z toho není skladem: 14, v akci: 66
