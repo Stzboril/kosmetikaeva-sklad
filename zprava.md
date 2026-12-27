@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 25.12.2026 v 14:20.
+Kontrola u dodavatelů proběhla 27.12.2026 v 08:13.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -8,7 +8,25 @@ Kontrola u dodavatelů proběhla 25.12.2026 v 14:20.
 
 Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (1 produktů)
 
-- ❌ není skladem → 0 ks: [LR Milk & Honey Krém na ruce 75 ml](https://www.kosmetikaeva.eu/ruce-a-nohy-2/lr-milk-honey-krem-na-ruce-75-ml/) (27089-1)
+- ✅ zase skladem → 20 ks: [Essens w107 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w107-50-ml/) (W10750)
+
+## Fyzický sklad
+
+Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
+
+- Just Slézový deo roll-on 50 ml (5042): doma 7 → 4 ks
+- Just Šampon proti lupům 250 ml (5060): doma 2 → 0 ks – doprodáno
+- Just Lotion proti vypadávání vlasů 75 ml (5472): doma 1 → 0 ks – doprodáno
+- Nahrin Vitamin D3 Complex 60 kapslí (6250): doma 5 → 4 ks
+- Just Eucasol sprej Objem: 50 ml (7390/50): doma 997 → 994 ks
+- Just Tymiánový krém Objem: 60 ml (8833/60): doma 12 → 11 ks
+- Just Regenerační sérum express 120 ml (9461): doma 2 → 1 ks
+- JUST Šampon pro silné vlasy 250 ml (9705): doma 2 → 1 ks
+- Just Dárková sada Harmonie - Sprchový gel se santalovým dřevem 125 ml + Tělové máslo se santalovým dřevem 100 ml + Deo Plus Intense Sandalwood 30 ml (9768): doma 0 → 3 ks
+- Just Tymiánový krém 30 ml + Tymiánový olej 10 ml dárková sada (JUST-126): doma 0 → 8 ks
+- Essens w107 parfém dámský 50 ml (W10750): doma 2 → 0 ks – doprodáno, dál se řídí dodavatelem
+- Eurona Eco Mimi 0+ Jemný avivážní kondicionér pro miminka, 1000 ml (6354): doma 3 → 2 ks
+- Eurona Univerzální multifunkční agent s obsahem kyslíku, 800 g (1021): doma 4 → 1 ks
 
 ## Ceny ke schválení
 
