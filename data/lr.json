@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-27T09:13+02:00",
+"cas": "2026-12-28T06:28+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -592,7 +592,7 @@
 "27181-1": {
 "cena": 319.0,
 "nazev": "Limitovaná Frosted Rosehip Maska na ruce a chodidla",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "27183-1": {
@@ -604,7 +604,7 @@
 },
 "cena": null,
 "nazev": "Limitovaný Aloe Vera Frosted Rosehip Set pro péči o tělo+ Dárková taška velká",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/krasa"
 },
 "27517-1": {
