@@ -250,6 +250,12 @@ window.KEA = window.KEA || {};
     return id;
   };
   // x = položka z payloadu (code, nazev, popis, meta, seo, fotky, skryt), ucet = cena z účtu (Kč s DPH), skladem = true/false
+  // Pravidlo majitele 28. 12. 2026: každý výrobek musí mít VŽDY hmotnost (kg). S hmotností 0 pokladna nenabídne žádnou dopravu.
+  K.hmotnost = function (x) {
+    const h = Number(x.hmotnost);
+    if (!(h > 0 && h <= 30)) throw new Error('chybí hmotnost v kg (x.hmotnost): ' + x.code + ' – výrobek se nezaloží');
+    return h;
+  };
   K.ulozCz = async function (id, x, ucet, skladem) {
     const c = K.cfg(x.code); if (!c) throw new Error('chybí nastavení ' + x.code);
     const { fd, action } = await formular('/admin/produkty-detail/?id=' + id + '&language=cs');
@@ -262,7 +268,7 @@ window.KEA = window.KEA || {};
     fd.set('stocksAmount[1]', skladem ? '20' : '0'); fd.set('availabilityId', '-4');
     if (c.bal) { fd.set('packageAmount', String(c.bal[0])); fd.set('packageUnitId', String(UNIT[c.bal[1]])); fd.set('measureAmount', '100'); fd.set('measureUnitId', String(UNIT[c.bal[1]])); }
     else { fd.set('packageAmount', ''); fd.set('packageUnitId', ''); fd.set('measureAmount', ''); fd.set('measureUnitId', ''); }
-    fd.set('ean', ''); fd.set('packageDimensions[weight]', ''); fd.set('xmlFeedName', '');
+    fd.set('ean', ''); fd.set('packageDimensions[weight]', String(K.hmotnost(x)).replace('.', ',')); fd.set('xmlFeedName', '');
     fd.set('seoTitle', x.seo.cs); fd.set('metaDescription', x.meta.cs);
     fd.set('heurekaCategory', String(c.heu)); fd.set('zboziCzCategory', String(c.zbo));
     fd.set('internalNote', 'Amway ' + x.code + ' – založeno ' + (K.DATUM || '12. 12. 2026') + ' (Claude), nákupní = cena z účtu Amway');
@@ -286,12 +292,13 @@ window.KEA = window.KEA || {};
     const out = {};
     for (const L of ['sk', 'cs']) {
       const { fd } = await formular('/admin/produkty-detail/?id=' + id + '&language=' + L);
-      out[L] = { name: fd.get('name'), seo: fd.get('seoTitle'), desc: (fd.get('description') || '').length, code: fd.get('code'), cena: fd.get('pricelistPrice[1]'), vis: fd.get('visibility'), kat: fd.getAll('pageId[]').join(','), def: fd.get('defaultCategoryId') };
+      out[L] = { name: fd.get('name'), seo: fd.get('seoTitle'), desc: (fd.get('description') || '').length, code: fd.get('code'), cena: fd.get('pricelistPrice[1]'), hmotnost: parseFloat(String(fd.get('packageDimensions[weight]') || '0').replace(',', '.')), vis: fd.get('visibility'), kat: fd.getAll('pageId[]').join(','), def: fd.get('defaultCategoryId') };
     }
-    out.ok = out.cs.name === x.nazev.cs && out.sk.name === x.nazev.sk && out.cs.seo === x.seo.cs && out.sk.seo === x.seo.sk && out.cs.code === x.code && out.cs.desc > 500 && out.sk.desc > 500;
+    out.ok = out.cs.name === x.nazev.cs && out.sk.name === x.nazev.sk && out.cs.seo === x.seo.cs && out.sk.seo === x.seo.sk && out.cs.code === x.code && out.cs.desc > 500 && out.sk.desc > 500 && out.cs.hmotnost === K.hmotnost(x);
     return out;
   };
   K.zalozit = async function (x, ucet, skladem) {
+    K.hmotnost(x); // bez hmotnosti skončit dřív, než vznikne kopie
     const id = await K.kopie(x.nazev.cs);
     const cz = await K.ulozCz(id, x, ucet, skladem);
     const sk = await K.ulozSk(id, x);
