@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 27.12.2026 v 08:13.
+Kontrola u dodavatelů proběhla 28.12.2026 v 05:30.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -6,27 +6,30 @@ Kontrola u dodavatelů proběhla 27.12.2026 v 08:13.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (1 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (2 produktů)
 
-- ✅ zase skladem → 20 ks: [Essens w107 parfém dámský 50 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-damsky-parfem-w107-50-ml/) (W10750)
+- ❌ není skladem → 0 ks: [LR Aloe Vera Frosted Rosehip Maska na ruce a chodidla 100 ml](https://www.kosmetikaeva.eu/ruce-a-nohy-2/lr-aloe-vera-frosted-rosehip-maska-na-ruce-a-chodidla-100-ml/) (27181-1)
+- ❌ není skladem → 0 ks: [LR Aloe Vera Frosted Rosehip tělový balzám 250 ml + maska na ruce a chodidla 100 ml dárková sada](https://www.kosmetikaeva.eu/telo-2/lr-aloe-vera-frosted-rosehip-set-pro-peci-o-telo/) (27183-1)
 
 ## Fyzický sklad
 
 Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
 
-- Just Slézový deo roll-on 50 ml (5042): doma 7 → 4 ks
-- Just Šampon proti lupům 250 ml (5060): doma 2 → 0 ks – doprodáno
-- Just Lotion proti vypadávání vlasů 75 ml (5472): doma 1 → 0 ks – doprodáno
-- Nahrin Vitamin D3 Complex 60 kapslí (6250): doma 5 → 4 ks
-- Just Eucasol sprej Objem: 50 ml (7390/50): doma 997 → 994 ks
-- Just Tymiánový krém Objem: 60 ml (8833/60): doma 12 → 11 ks
-- Just Regenerační sérum express 120 ml (9461): doma 2 → 1 ks
-- JUST Šampon pro silné vlasy 250 ml (9705): doma 2 → 1 ks
-- Just Dárková sada Harmonie - Sprchový gel se santalovým dřevem 125 ml + Tělové máslo se santalovým dřevem 100 ml + Deo Plus Intense Sandalwood 30 ml (9768): doma 0 → 3 ks
-- Just Tymiánový krém 30 ml + Tymiánový olej 10 ml dárková sada (JUST-126): doma 0 → 8 ks
-- Essens w107 parfém dámský 50 ml (W10750): doma 2 → 0 ks – doprodáno, dál se řídí dodavatelem
-- Eurona Eco Mimi 0+ Jemný avivážní kondicionér pro miminka, 1000 ml (6354): doma 3 → 2 ks
-- Eurona Univerzální multifunkční agent s obsahem kyslíku, 800 g (1021): doma 4 → 1 ks
+- Just Aroma sprej Lesní vánek 100 ml (369/100): doma 1 → 0 ks – doprodáno
+- Just Kostivalový krém-gel Objem: 60 ml (5084/60): doma 7 → 6 ks
+- Just TEA TREE šampon s manukou a rosalinou Objem: 125 ml (5122_125): doma 1 → 0 ks – doprodáno
+- Just Měsíčkový krém Objem: 100 ml (5144/100): doma 1 → 0 ks – doprodáno
+- Just Ústní sprej 2 x 18 ml (5463): doma 2 → 1 ks
+- Just Aroma sprej Alpský vánek 100 ml (6061/100): doma 2 → 1 ks
+- Just Eucasol sprej Objem: 50 ml (7390/50): doma 994 → 988 ks
+- Just Eucasol sprej Objem: 75 ml (7390/75): doma 41 → 40 ks
+- Just Tymiánový krém Objem: 30 ml (8833/30): doma 23 → 22 ks
+- Just Tymiánový krém Objem: 60 ml (8833/60): doma 11 → 10 ks
+- Just Olej z 31 léčivých bylin Objem: 20 ml (8836/20): doma 10 → 9 ks
+- Just Olej z 31 léčivých bylin Objem: 50 ml (8836/50): doma 13 → 12 ks
+- Just Tělové máslo kakao a jantar 150 ml (JUST-MASLO-KAKAO): doma 1 → 0 ks – doprodáno
+- LR Aloe Vera Aloe Vera Sprej První Pomoci 400 ml (20600-110): doma 9 → 8 ks
+- LR Be Cheerful parfémovaná voda dámská Objem: 50 ml (30700-1): doma 2 → 1 ks
 
 ## Ceny ke schválení
 
@@ -159,7 +162,7 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Body Mist Dragon Kiss 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-dragon-kiss-95-ml/) (WLMT12M)
 - [Essens Body Mist Morning Mimosa 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-morning-mimosa-95-ml/) (WLMT13M)
 
-## Nové u dodavatele (7)
+## Nové u dodavatele (5)
 
 Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu nejsou. Navržená cena = doporučená − 8 % podle pravidla.
 
@@ -170,7 +173,5 @@ Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu ne
 | Eurona | [Designový aroma difuzér](https://www.euronabycerny.com/p/CA0183/design-aroma-diffuser-the-night-of-wishes-50-ml) | CA0183 | ✅ | 329 Kč | 309 Kč | 16.12. |
 | Eurona | [Designový aroma difuzér](https://www.euronabycerny.com/p/CA0181/design-aroma-diffuser-lovejoy-50-ml) | CA0181 | ✅ | 329 Kč | 309 Kč | 16.12. |
 | Eurona | [Designový aroma difuzér](https://www.euronabycerny.com/p/CA0177/design-aroma-diffuser-lucky-bells-50-ml) | CA0177 | ✅ | 329 Kč | 309 Kč | 16.12. |
-| Essens | High Protein Shake – čokoláda | VIBE02 | ✅ | 1285 Kč | 1189 Kč | 14.12. |
-| Essens | High Protein Shake – banán & jahoda | VIBE01 | ✅ | 1285 Kč | 1189 Kč | 14.12. |
 
 Celkem dodavatelé nabízejí 29 produktů, které na e-shopu nejsou (Eurona 7, Essens 15, LR 7) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
