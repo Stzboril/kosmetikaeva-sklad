@@ -1,5 +1,6 @@
 ﻿nazev;kod;fyzicky_sklad
 Amway Artistry Labs Pro-retinol 30 ml;128138V;
+Amway Artistry Labs Rozjasňující sérum 30 ml;126220V;
 Amway Artistry Labs Rozjasňující systém sérum a korektor 30 + 15 ml;126219V;
 Amway Artistry Labs Sérum pro obnovu textury pleti 30 ml;128178V;
 Amway Artistry Signature Select Čisticí maska 100 g;122342V;
@@ -15,6 +16,7 @@ Amway Artistry Skin Nutrition Hydratační pěnový čisticí přípravek 145 ml
 Amway Artistry Skin Nutrition Hydratační plátýnková maska Omega+ 5 × 22 ml;128275V;
 Amway Artistry Skin Nutrition Hydratační vyhlazující pleťové tonikum 200 ml;123795V;
 Amway Artistry Skin Nutrition Korekční sérum 30 ml;127020V;
+Amway Artistry Skin Nutrition Krémový odličovač 118 g;123779V;
 Amway Artistry Skin Nutrition Micelární odličovač a čisticí přípravek 200 ml;123791V;
 Amway Artistry Skin Nutrition Noční maska 80 ml;127108V;
 Amway Artistry Skin Nutrition Obnovující pěnový čisticí přípravek 125 g;123781V;
@@ -22,6 +24,7 @@ Amway Artistry Skin Nutrition Obnovující změkčující pleťová emulze 200 m
 Amway Artistry Skin Nutrition Omega Drops pleťový olej 20 ml;128047V;
 Amway Artistry Skin Nutrition Reaktivační denní emulze SPF 30 50 g;123857V;
 Amway Artistry Skin Nutrition Reaktivační denní krém SPF 30 50 g;128541V;
+Amway Artistry Skin Nutrition Reaktivační krém 50 g;123785V;
 Amway Artistry Skin Nutrition Reaktivační oční krém 15 g;123784V;
 Amway Artistry Skin Nutrition Rozjasňující gelová maska s vitaminem C+ 5 × 30 g;128276V;
 Amway Artistry Skin Nutrition Sérum proti projevům stárnutí 30 ml;127019V;
@@ -30,6 +33,7 @@ Amway Artistry Skin Nutrition Zpevňující krém s vysokým liftingovým účin
 Amway Artistry Studio Ampulka pro zářivost a hydrataci 20 ml;303185V;
 Amway Artistry Studio Čisticí přípravek a peeling 2 v 1 125 ml;124812V;
 Amway Artistry Studio Gel na problematickou pleť 30 ml;125327V;
+Amway Artistry Studio Gelové polštářky pod oči 30 párů;124818V;
 Amway Artistry Studio Hydratační gel-krém s antioxidanty 50 ml;125966V;
 Amway Artistry Studio Micelární ubrousky na odlíčení 30 ubrousků;124811V;
 Amway Artistry Studio Osvěžující a ochranná mlha na obličej 100 ml;125325V;
@@ -41,6 +45,7 @@ Amway Dish Drops Koncentrovaný přípravek na mytí nádobí 1 l;110488PC;
 Amway Dish Drops Scrub Buds nerezové drátěnky 4 ks;110490E;
 Amway Dish Drops Tablety do myčky na nádobí 60 ks;109867E;
 Amway g&h Baby sprchový gel a šampon pro děti 400 ml;126308P;
+Amway g&h Baby tělové mléko pro děti 400 ml;126309P;
 Amway g&h Nourish balzám na rty 4 g;125900D;
 Amway g&h Nourish krém na nohy 100 ml;125899D;
 Amway g&h Nourish krém na ruce 75 ml;125902D;
@@ -58,6 +63,7 @@ Amway g&h Refresh exfoliační sprchový gel 1000 ml;125915E;
 Amway g&h Refresh exfoliační sprchový gel 400 ml;125892P;
 Amway g&h Refresh tělové mléko 400 ml;125893P;
 Amway Glister Kids dětská fluoridová zubní pasta 85 g;120519D;
+Amway Glister mátový ústní sprej 14 ml;124111P;
 Amway Glister multifunkční dentální nit 2 × 50 m;124112E;
 Amway Glister Rodinný balíček péče o ústní dutinu;317878;
 Amway Glister víceúčelová ústní voda koncentrát 72 ml;124108E;
@@ -80,6 +86,7 @@ Amway Nutrilite CLA 500 180 kapslí;100280CS;
 Amway Nutrilite Coenzyme Q10 60 kapslí;A0191CS;
 Amway Nutrilite Concentrated Fruits and Vegetables 60 tablet;100296CS;
 Amway Nutrilite Daily 45 tablet;125166CZ;
+Amway Nutrilite Daily 90 tablet;125167CZ;
 Amway Nutrilite DOUBLE X náhradní náplň 372 tablet;292409CZ;
 Amway Nutrilite DOUBLE X standardní balení 186 tablet;121576CZ;
 Amway Nutrilite Echinacea Plus 120 tablet;A5986CS;
@@ -1474,7 +1481,7 @@ LR Aloe Vera Pleťové čisticí ubrousky 25 ks;20672-101;
 LR Aloe Vera Pleťové sérum pro posílení kožní bariéry 30 ml;20925-1;
 LR Aloe Vera Pleťový peeling 75 ml;20673-401;
 LR Aloe Vera Regenerační Krém DermaIntense 50 ml;20606;3
-LR Aloe Vera Regenerační Noční Krém 50 ml;20675-301;
+LR Aloe Vera Regenerační Noční Krém 50 ml;20675-301;1
 LR Aloe Vera Regenerační péče o chodidla 100 ml;27517-1;
 LR Aloe Vera Regenerační péče o strie 150 ml;20920-1;
 LR Aloe Vera Relaxační hřejivé mléko 100 ml;20603-1;2
@@ -1495,14 +1502,14 @@ LR Aloe Vera Zubní pasta Sensitive 100 ml;20691-101;
 LR Amaze Me parfémovaná voda dámská Objem: 2 ml;97541-7;
 LR Amaze Me parfémovaná voda dámská Objem: 50 ml;30710-1;
 LR Be Back parfémovaná voda pánská Objem: 2 ml;97541-15;
-LR Be Back parfémovaná voda pánská Objem: 50 ml;30712-1;
+LR Be Back parfémovaná voda pánská Objem: 50 ml;30712-1;2
 LR Be Flirty parfémovaná voda 50 ml + tělový krém 200 ml + roll-on parfém 10 ml dárková sada;30735-1;
 LR Be Flirty parfémovaná voda dámská Objem: 2 ml;97541-11;
 LR Be Flirty parfémovaná voda dámská Objem: 50 ml;30714-1;3
 LR Be Flirty Tělový krém 200 ml;30731-1;
-LR Be Cheerful parfémovaná voda dámská Objem: 50 ml;30700-1;1
+LR Be Cheerful parfémovaná voda dámská Objem: 50 ml;30700-1;2
 LR Be Magical parfémovaná voda dámská Objem: 2 ml;97541-5;
-LR Be Magical parfémovaná voda dámská Objem: 50 ml;30707-1;
+LR Be Magical parfémovaná voda dámská Objem: 50 ml;30707-1;4
 LR Detox Set;97631;
 LR Famous Elixir for men parfémovaná voda pánská Objem: 100 ml;31013-1;
 LR Famous Elixir for men parfémovaná voda pánská Objem: 2 ml;97543-4;
@@ -1511,11 +1518,11 @@ LR Famous Elixir for women parfémovaná voda dámská Objem: 2 ml;97543-3;
 LR Feel Comfy parfémovaná voda dámská Objem: 2 ml;97541-10;
 LR Feel Comfy parfémovaná voda dámská Objem: 50 ml;30713-1;2
 LR Feel Gorgeous parfémovaná voda dámská Objem: 2 ml;97541-8;
-LR Feel Gorgeous parfémovaná voda dámská Objem: 50 ml;30709-1;2
+LR Feel Gorgeous parfémovaná voda dámská Objem: 50 ml;30709-1;3
 LR Feel Savage parfémovaná voda dámská Objem: 2 ml;97541-12;
 LR Feel Savage parfémovaná voda dámská Objem: 50 ml;30704-1;
 LR Feel Sexy parfémovaná voda pánská Objem: 2 ml;97541-18;
-LR Feel Sexy parfémovaná voda pánská Objem: 50 ml;30715-1;1
+LR Feel Sexy parfémovaná voda pánská Objem: 50 ml;30715-1;3
 LR Feel Shiny parfémovaná voda dámská Objem: 2 ml;97541-6;
 LR Feel Shiny parfémovaná voda dámská Objem: 50 ml;30708-1;1
 LR Figu Active Koktejl Fruity Strawberry 496 g;81241 - 19;
