@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 29.12.2026 v 05:32.
+Kontrola u dodavatelů proběhla 29.12.2026 v 13:28.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -6,26 +6,16 @@ Kontrola u dodavatelů proběhla 29.12.2026 v 05:32.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (3 produktů)
-
-- ✅ zase skladem → 20 ks: [Eurona Pohlcovač pachů do bot 50 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-pohlcovac-pachu-do-bot-50-ml/) (1057)
-- ✅ zase skladem → 20 ks: [Eurona Parfémová sašetka - Čistá 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-parfemova-sasetka-cista--125-ml/) (1091)
-- ✅ zase skladem → 20 ks: [Eurona Parfémová sašetka - Levandule 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-parfemova-sasetka-levandule--125-ml/) (1092)
+Beze změn – sklad na e-shopu odpovídá dodavatelům.
 
 ## Fyzický sklad
 
 Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
 
-- Just Antistress Activator 10 ml (5187): doma 2 → 1 ks
-- Just Eucasol sprej Objem: 50 ml (7390/50): doma 986 → 983 ks
-- Just Eucasol sprej Objem: 75 ml (7390/75): doma 40 → 38 ks
-- Just Tymiánový krém Objem: 100 ml (8833/100): doma 11 → 10 ks
-- Just Tymiánový krém Objem: 30 ml (8833/30): doma 22 → 20 ks
-- Just Tymiánový krém Objem: 60 ml (8833/60): doma 8 → 6 ks
-- Eurona Parfémová sašetka - Čistá 125 ml (1091): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
-- Eurona Parfémová sašetka - Levandule 125 ml (1092): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
-- Eurona Pohlcovač pachů do bot 50 ml (1057): doma 3 → 0 ks – doprodáno, dál se řídí dodavatelem
-- LR Aloe Vera Aloe Vera Sprej První Pomoci 400 ml (20600-110): doma 8 → 6 ks
+- Just Antistress Activator 10 ml (5187): doma 1 → 0 ks – doprodáno
+- Just Deo Plus Fresh 75 ml deodorant sprej (5461): doma 1 → 0 ks – doprodáno
+- Just Care Intim pečující gel 30 ml (6207): doma 4 → 3 ks
+- Just Eucasol sprej Objem: 50 ml (7390/50): doma 983 → 979 ks
 
 ## Ceny ke schválení
 
