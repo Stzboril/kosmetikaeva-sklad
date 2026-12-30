@@ -1,5 +1,5 @@
 {
-"cas": "2026-12-29T06:28+02:00",
+"cas": "2026-12-30T06:28+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -148,18 +148,6 @@
 "20612-201": {
 "cena": 399.0,
 "nazev": "Aloe Vera Jemná mycí emulze Náhradní balení",
-"skladem": true,
-"url": "https://www.lr-czech.com/krasa"
-},
-"20613-301": {
-"akce": {
-"cena": 319.0,
-"do": "2026-12-31",
-"od": "2026-12-01",
-"stitek": "Měsíční akce"
-},
-"cena": null,
-"nazev": "Aloe Vera Extra hustý krém na ruce",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
