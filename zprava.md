@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 29.12.2026 v 13:28.
+Kontrola u dodavatelů proběhla 30.12.2026 v 05:28.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -6,16 +6,35 @@ Kontrola u dodavatelů proběhla 29.12.2026 v 13:28.
 
 ## Sklad
 
-Beze změn – sklad na e-shopu odpovídá dodavatelům.
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (4 produktů)
+
+- ✅ zase skladem → 20 ks: [Eurona Parfémová sašetka - Zelená 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-parfemova-sasetka-zelena--125-ml/) (1085)
+- ✅ zase skladem → 20 ks: [Eurona Parfémová sašetka - Ledový vítr 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-parfemova-sasetka-ledovy-vitr--125-ml/) (1111)
+- ✅ zase skladem → 20 ks: [LR Pro Balance Tablety 360 tablet](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-probalance-360-tablet/) (80102-499)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Aloe Vera Extra hustý krém na ruce 75 ml](https://www.kosmetikaeva.eu/ruce-a-nohy-2/lr-aloe-vera-extra-bohaty-krem-na-ruce/) (20613-301)
 
 ## Fyzický sklad
 
 Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
 
-- Just Antistress Activator 10 ml (5187): doma 1 → 0 ks – doprodáno
-- Just Deo Plus Fresh 75 ml deodorant sprej (5461): doma 1 → 0 ks – doprodáno
-- Just Care Intim pečující gel 30 ml (6207): doma 4 → 3 ks
-- Just Eucasol sprej Objem: 50 ml (7390/50): doma 983 → 979 ks
+- Just TEA TREE olej s manukou a rosalinou 10 ml (5124): doma 7 → 6 ks
+- Just Jalovcový krém Objem: 60 ml (5143/60): doma 10 → 9 ks
+- Just Deo Plus Sensual 75 ml deodorant sprej (5547): doma 7 → 6 ks
+- Just Aroma sprej Alpský vánek 100 ml (6061/100): doma 1 → 0 ks – doprodáno
+- Just Eucasol sprej Objem: 50 ml (7390/50): doma 979 → 976 ks
+- Just Eucasol sprej Objem: 75 ml (7390/75): doma 38 → 37 ks
+- Just Appenzellský bylinný krém Objem: 50 ml (7618/50): doma 4 → 2 ks
+- Just Tymiánový krém Objem: 100 ml (8833/100): doma 10 → 8 ks
+- Just Tymiánový krém Objem: 30 ml (8833/30): doma 20 → 19 ks
+- Just Tymiánový krém Objem: 60 ml (8833/60): doma 6 → 4 ks
+- Just Olej z 31 léčivých bylin Objem: 20 ml (8836/20): doma 9 → 8 ks
+- Just Mýdlo na ruce hroznová jádra, citron, mandarinka a máta 250 ml (9091): doma 1 → 0 ks – doprodáno
+- Just Regenerační sérum express 120 ml (9461): doma 1 → 0 ks – doprodáno
+- Eurona Iconic Stars Green 5 ml (CA0157): doma 2 → 1 ks
+- Eurona Parfémová sašetka - Ledový vítr 125 ml (1111): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
+- Eurona Parfémová sašetka - Zelená 125 ml (1085): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
+- LR Aloe Vera Hydratační Balzám na Rty 4,8g (20676): doma 10 → 4 ks
+- LR Pro Balance Tablety 360 tablet (80102-499): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
 
 ## Ceny ke schválení
 
@@ -23,7 +42,7 @@ Beze změn – ceny odpovídají pravidlu.
 
 ## Akce podle LR
 
-Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (18 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
+Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (17 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
 
 | Produkt | Kód | Běžná | Akční | Akce LR | Platnost |
 |---|---|--:|--:|--:|---|
@@ -35,7 +54,6 @@ Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 | [LR Aloe Vera Nutri-Repair Vlasová Série – Šampon 200 ml + Kondicionér 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-aloe-vera-nutri-repair-vlasova-serie/) | 20881-1 | 859 Kč | **695 Kč** | 695 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
 | [LR Aloe Vera Nutri-Repair Závěrečná Kúra 150 ml](https://www.kosmetikaeva.eu/vlasy/lr-aloe-vera-nutri-repair-zaverecna-kura-150-ml/) | 20647-1 | 469 Kč | **419 Kč** | 419 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
 | [LR Aloe Vera Ochranný krém s propolisem Série 2 ks](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-ochranny-krem-s-propolisem-serie-2-ks/) | 20729-1 | 1179 Kč | **1019 Kč** | 1019 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
-| [LR Aloe Vera Regenerační Noční Krém 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-regeneracni-nocni-krem-50-ml/) | 20675-301 | 809 Kč | **649 Kč** | 649 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR Aloe Vera Zjemňující oční krém 15 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-zjemnujici-ocni-krem-15-ml/) | 20677-401 | 779 Kč | **629 Kč** | 629 Kč (Měsíční akce) | 01.12.–31.12. |
 | [LR Aloe Vera Zklidňující pěna na holení 200 ml](https://www.kosmetikaeva.eu/pro-muze/lr-av-pena-na-holeni-200-ml/) | 20420-101 | 399 Kč | **340 Kč** | 340 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
 | [LR Health Beauty Aloe Vera gel na holení 150 ml](https://www.kosmetikaeva.eu/pro-muze/lr-aloe-vera-gel-pro-precizni-oholeni-150-ml/) | 20446-1 | 449 Kč | **380 Kč** | 380 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
@@ -46,13 +64,14 @@ Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/
 | [LR LIFETAKT Mind Master Formula Gold 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-500-ml/) | 80940-19 | 599 Kč | **579 Kč** | 579 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
 | [LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-serie-5--500-ml/) | 80945-19 | 2729 Kč | **2665 Kč** | 2665 Kč (Měsíční akce) | 01.12.–31.12. |
 
-## Dodavatel produkt nenašel (97)
+## Dodavatel produkt nenašel (98)
 
 Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10. 2026): co výrobce už na webu nemá, na e-shopu nebude – po ověření u výrobce (vyhledávání na jeho webu) produkt skrýt. Vyprodané zboží, které výrobce na webu má, zůstává viditelné se skladem 0.
 
 - [Eurona Black Pearl Parfém na praní 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-black-pearl-parfem-na-prani-250-ml/) (1265)
 - [Eurona The Garden of Dreams Parfém na praní 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-the-garden-of-dreams-parfem-na-prani-250-ml/) (1268)
 - [Eurona Parfémová sašetka Thought Magic 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-parfemova-sasetka-thought-magic-125-ml/) (1278)
+- [LR Aloe Vera Extra hustý krém na ruce 75 ml](https://www.kosmetikaeva.eu/ruce-a-nohy-2/lr-aloe-vera-extra-bohaty-krem-na-ruce/) (20613-301)
 - [LR Aloe Vera Ochranný deo roll-on 2 ks](https://www.kosmetikaeva.eu/telo-2/lr-aloe-vera-ochranny-deo-roll-on-2-ks/) (20757-1)
 - [Eurona Tekutý prací prostředek 2 v 1 Angel Rose 100 ml](https://www.kosmetikaeva.eu/univerzalni-praci-prostredky/eurona-tekuty-praci-prostredek-2-v-1-angel-rose-100-ml/) (3489)
 - [Eurona Tekuté mýdlo s aloe vera Angel Rose 100 ml](https://www.kosmetikaeva.eu/tekuta-mydla-2/eurona-tekute-mydlo-s-aloe-vera-angel-rose-100-ml/) (3490)
@@ -148,7 +167,7 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Body Mist Dragon Kiss 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-dragon-kiss-95-ml/) (WLMT12M)
 - [Essens Body Mist Morning Mimosa 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-morning-mimosa-95-ml/) (WLMT13M)
 
-## Nové u dodavatele (6)
+## Nové u dodavatele (3)
 
 Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu nejsou. Navržená cena = doporučená − 8 % podle pravidla.
 
@@ -157,8 +176,5 @@ Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu ne
 | Eurona | [AGENT 2+1 ZDARMA](https://www.euronabycerny.com/p/19541/set-102110211021) | 19541 | ✅ | 556 Kč | 519 Kč | 28.12. |
 | LR | [LR LIFETAKT Mind Master Extreme Performance Powder Série 6ks](https://www.lr-czech.com/zdravi) | 80981-99 | ✅ | – | – | 22.12. |
 | LR | [LR LIFETAKT Mind Master Formula Gold série 2ks](https://www.lr-czech.com/zdravi) | 80944-19 | ✅ | – | – | 22.12. |
-| Eurona | [Designový aroma difuzér](https://www.euronabycerny.com/p/CA0183/design-aroma-diffuser-the-night-of-wishes-50-ml) | CA0183 | ✅ | 329 Kč | 309 Kč | 16.12. |
-| Eurona | [Designový aroma difuzér](https://www.euronabycerny.com/p/CA0181/design-aroma-diffuser-lovejoy-50-ml) | CA0181 | ✅ | 329 Kč | 309 Kč | 16.12. |
-| Eurona | [Designový aroma difuzér](https://www.euronabycerny.com/p/CA0177/design-aroma-diffuser-lucky-bells-50-ml) | CA0177 | ✅ | 329 Kč | 309 Kč | 16.12. |
 
 Celkem dodavatelé nabízejí 30 produktů, které na e-shopu nejsou (Eurona 8, Essens 15, LR 7) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
