@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 30.12.2026 v 05:28.
+Kontrola u dodavatelů proběhla 30.12.2026 v 12:50.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -6,35 +6,18 @@ Kontrola u dodavatelů proběhla 30.12.2026 v 05:28.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (4 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (1 produktů)
 
-- ✅ zase skladem → 20 ks: [Eurona Parfémová sašetka - Zelená 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-parfemova-sasetka-zelena--125-ml/) (1085)
-- ✅ zase skladem → 20 ks: [Eurona Parfémová sašetka - Ledový vítr 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-parfemova-sasetka-ledovy-vitr--125-ml/) (1111)
-- ✅ zase skladem → 20 ks: [LR Pro Balance Tablety 360 tablet](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-probalance-360-tablet/) (80102-499)
-- ❌ dodavatel ho nenašel → 0 ks: [LR Aloe Vera Extra hustý krém na ruce 75 ml](https://www.kosmetikaeva.eu/ruce-a-nohy-2/lr-aloe-vera-extra-bohaty-krem-na-ruce/) (20613-301)
+- ✅ zase skladem → 20 ks: [Eurona GO SPUNKY! Ochranný sprchový šampon 2v1 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/eurona-go-spunky--ochranny-sprchovy-sampon-2v1--250-ml/) (6348)
 
 ## Fyzický sklad
 
 Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
 
-- Just TEA TREE olej s manukou a rosalinou 10 ml (5124): doma 7 → 6 ks
-- Just Jalovcový krém Objem: 60 ml (5143/60): doma 10 → 9 ks
-- Just Deo Plus Sensual 75 ml deodorant sprej (5547): doma 7 → 6 ks
-- Just Aroma sprej Alpský vánek 100 ml (6061/100): doma 1 → 0 ks – doprodáno
-- Just Eucasol sprej Objem: 50 ml (7390/50): doma 979 → 976 ks
-- Just Eucasol sprej Objem: 75 ml (7390/75): doma 38 → 37 ks
-- Just Appenzellský bylinný krém Objem: 50 ml (7618/50): doma 4 → 2 ks
-- Just Tymiánový krém Objem: 100 ml (8833/100): doma 10 → 8 ks
-- Just Tymiánový krém Objem: 30 ml (8833/30): doma 20 → 19 ks
-- Just Tymiánový krém Objem: 60 ml (8833/60): doma 6 → 4 ks
-- Just Olej z 31 léčivých bylin Objem: 20 ml (8836/20): doma 9 → 8 ks
-- Just Mýdlo na ruce hroznová jádra, citron, mandarinka a máta 250 ml (9091): doma 1 → 0 ks – doprodáno
-- Just Regenerační sérum express 120 ml (9461): doma 1 → 0 ks – doprodáno
-- Eurona Iconic Stars Green 5 ml (CA0157): doma 2 → 1 ks
-- Eurona Parfémová sašetka - Ledový vítr 125 ml (1111): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
-- Eurona Parfémová sašetka - Zelená 125 ml (1085): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
-- LR Aloe Vera Hydratační Balzám na Rty 4,8g (20676): doma 10 → 4 ks
-- LR Pro Balance Tablety 360 tablet (80102-499): doma 1 → 0 ks – doprodáno, dál se řídí dodavatelem
+- Just Tymiánová esence 75 ml (5326): doma 2 → 1 ks
+- Just Tymiánový krém Objem: 30 ml (8833/30): doma 19 → 18 ks
+- Amway L.O.C. Víceúčelový čisticí prostředek 1 l (E0001PC): doma 4 → 2 ks
+- Eurona Gel na ruční mytí nádobí s Aloe vera – Malina a máta, 1 000 ml (2038): doma 2 → 1 ks
 
 ## Ceny ke schválení
 
@@ -167,14 +150,13 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Body Mist Dragon Kiss 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-dragon-kiss-95-ml/) (WLMT12M)
 - [Essens Body Mist Morning Mimosa 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-morning-mimosa-95-ml/) (WLMT13M)
 
-## Nové u dodavatele (3)
+## Nové u dodavatele (2)
 
 Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu nejsou. Navržená cena = doporučená − 8 % podle pravidla.
 
 | Výrobce | Produkt | Kód | Skladem | Doporučená | Navržená | Od |
 |---|---|---|:-:|--:|--:|--:|
-| Eurona | [AGENT 2+1 ZDARMA](https://www.euronabycerny.com/p/19541/set-102110211021) | 19541 | ✅ | 556 Kč | 519 Kč | 28.12. |
 | LR | [LR LIFETAKT Mind Master Extreme Performance Powder Série 6ks](https://www.lr-czech.com/zdravi) | 80981-99 | ✅ | – | – | 22.12. |
 | LR | [LR LIFETAKT Mind Master Formula Gold série 2ks](https://www.lr-czech.com/zdravi) | 80944-19 | ✅ | – | – | 22.12. |
 
-Celkem dodavatelé nabízejí 30 produktů, které na e-shopu nejsou (Eurona 8, Essens 15, LR 7) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
+Celkem dodavatelé nabízejí 29 produktů, které na e-shopu nejsou (Eurona 7, Essens 15, LR 7) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
