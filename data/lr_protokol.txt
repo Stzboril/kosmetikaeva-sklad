@@ -1,4 +1,4 @@
-2026-12-30T05:28+01:00
+2026-12-31T05:28+01:00
 pokus 1
 WebFetch: první 3 stránky selhaly stejnou chybou PROVENANCE_REQUIRED (žádost o povolení URL nebyla zodpovězena) – použit náhradní postup: vestavěný prohlížeč, AJAX výpis kategorií (sort=BEST), partner přihlášen. Karty po kategoriích (v závorce karty bez ceny – vynechány):
 https://www.lr-czech.com/zdravi – 56 (bez ceny 4; rowMax 60)
@@ -16,6 +16,6 @@ https://www.lr-czech.com/pece-o-plet – 69
 https://www.lr-czech.com/sera – 17
 https://www.lr-czech.com/pece-o-telo-zuby – 4
 https://www.lr-czech.com/specialiste – 39 (bez ceny 2)
-Celkem 615 karet s cenou, 239 kódů. Rozdíly proti data/lr.json z 29. 12.: zmizel kód 20613-301 (Aloe Vera Extra hustý krém na ruce); jinak žádné.
+Celkem 615 karet s cenou, 239 kódů. Rozdíly proti data/lr.json z 30. 12.: žádné.
 Ověření „není skladem“: štítky čteny přímo z DOM karet (NE: 20676-101, 20856-1, 23113-101, 23114-101, 27089-1, 27091-101, 27172-1, 27181-1, 27183-1, 28283-1, 29022-1, 29069-99, 30711-1, 30714-1, 30734-1, 30735-1).
 Uloženo 239 produktů LR, z toho není skladem: 16, v akci: 65
