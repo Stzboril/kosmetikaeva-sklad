@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 31.12.2026 v 13:16.
+Kontrola u dodavatelů proběhla 01.01.2027 v 05:29.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -6,18 +6,55 @@ Kontrola u dodavatelů proběhla 31.12.2026 v 13:16.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (1 produktů)
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (38 produktů)
 
-- ❌ Nedostupné → 0 ks: [Essens Essynbio Forte 30 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/essens-essynbio-forte-30-kapsli/) (SYN02)
+- ✅ zase skladem → 20 ks: [LR Aloe Vera Ochranný deo roll-on 2 ks](https://www.kosmetikaeva.eu/telo-2/lr-aloe-vera-ochranny-deo-roll-on-2-ks/) (20757-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Aloe Vera Kids Kouzelné třpytivé pěnové mýdlo 200 ml](https://www.kosmetikaeva.eu/pro-deti/lr-aloe-vera-kids-kouzelne-trpytive-penove-mydlo-200-ml/) (20336-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Aloe Vera Kids 3v1 šampon, kondicionér a sprchový gel 250 ml + kouzelné třpytivé pěnové mýdlo 200 ml dárková sada](https://www.kosmetikaeva.eu/pro-deti/lr-aloe-vera-kids-set-pece-pro-deti/) (20345-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Aloe Vera Men Care Set – Antistresový krém 100 ml + 4v1 Šampon 250 ml](https://www.kosmetikaeva.eu/pro-muze/lr-aloe-vera-men-care-set/) (20454-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Aloe Vera Ochranný krém s propolisem Série 2 ks](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-ochranny-krem-s-propolisem-serie-2-ks/) (20729-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Aloe Vera Nutri-Repair Vlasová Série – Šampon 200 ml + Kondicionér 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-aloe-vera-nutri-repair-vlasova-serie/) (20881-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Aloe Vera extra výživný denní krém 50 ml + pleťové sérum pro posílení kožní bariéry 30 ml dárková sada](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-set-pro-peci-o-oblicej-darkove-baleni/) (20886-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Aloe Vera Pleťové sérum pro posílení kožní bariéry 30 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-pletove-serum-pro-posileni-kozni-bariery-30-ml/) (20925-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR L-Recapin Série – Tonikum 200 ml + Šampon 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-l-recapin-serie-tonikum-sampon/) (27004-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Milk & Honey Tělový krém 200 ml](https://www.kosmetikaeva.eu/telo-2/lr-milk-honey-telovy-krem-200-ml/) (27073-201)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Milk & Honey Pěna do koupele 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/lr-milk-honey-pena-do-koupele-250-ml/) (27074-501)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Milk & Honey Krémové mýdlo na ruce 250 ml](https://www.kosmetikaeva.eu/tekuta-mydla-2/lr-milk-honey-kremove-mydlo-na-ruce-250-ml/) (27087-101)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Aloe Vera Frosted Rosehip Tělový balzám 250 ml](https://www.kosmetikaeva.eu/telo-2/lr-aloe-vera-frosted-rosehip-telovy-balzam-250-ml/) (27180-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD PowerLIFT Série 2 × 30 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-powerlift-serie-2x30-ml/) (28101-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: 2× Vitamín C sérum](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56774) (28172-01)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: 2× Niacinamid sérum](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56777) (28172-02)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: 2× Radiant Youth olej](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56780) (28172-03)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: 2× Blue Light Defender](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56783) (28172-04)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: Vitamín C + Niacinamid](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56786) (28172-05)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: Vitamín C + Radiant Youth olej](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56789) (28172-06)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: Vitamín C + Blue Light Defender](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56792) (28172-07)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: Niacinamid + Radiant Youth olej](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56795) (28172-08)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: Niacinamid + Blue Light Defender](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56798) (28172-09)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: Radiant Youth olej + Blue Light Defender](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56801) (28172-10)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Beauty Diamonds denní krém 50 ml + noční krém 50 ml + oční krém a maska 2v1 30 ml + kosmetická taštička dárková sada](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-beauty-diamonds-serie-kosmeticka-tasticka/) (28325-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Into Jungle Vlasový a tělový šampon 200 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/lr-into-jungle-vlasovy-a-telovy-sampon-200-ml/) (30730-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Be Flirty Tělový krém 200 ml](https://www.kosmetikaeva.eu/telo-2/lr-be-flirty-telovy-krem-200-ml/) (30731-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Noční maska s vůní levandule 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-nocni-maska-s-vuni-levandule-50-ml/) (71014-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Noční maska Série 2 × 50 ml (volný výběr) Kombinace: 2× Noční maska](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-nocni-maska-serie-2x50-ml-volny-vyber/?variantId=56765) (71024-1)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Noční maska Série 2 × 50 ml (volný výběr) Kombinace: 2× Noční maska s levandulí](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-nocni-maska-serie-2x50-ml-volny-vyber/?variantId=56768) (71024-2)
+- ❌ dodavatel ho nenašel → 0 ks: [LR ZEITGARD Noční maska Série 2 × 50 ml (volný výběr) Kombinace: Noční maska + Noční maska s levandulí](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-nocni-maska-serie-2x50-ml-volny-vyber/?variantId=56771) (71024-3)
+- ❌ dodavatel ho nenašel → 0 ks: [LR LIFETAKT Colostrum Liquid Série 2 x 125 ml](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-direct-2-x-125-ml/) (80363-599)
+- ❌ dodavatel ho nenašel → 0 ks: [LR LIFETAKT Vita Active Red Série 2 × 150 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-vita-active-red-serie-2x150-ml/) (80527-19)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Lifetakt Aloe Vera Drinking Gel Traditional s medem 2 x 1000 ml + Aloe Vera extra hustý krém na ruce 75 ml sada](https://www.kosmetikaeva.eu/aloe-vera-gel/lr-lifetakt-aloe-vera-drinking-gel-traditional-s-medem-serie-2x1000-ml-extra-husty-krem-na-ruce/) (80702-680)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Lifetakt Aloe Vera Drinking Gel Broskev 2 x 1000 ml + Aloe Vera extra hustý krém na ruce 75 ml sada](https://www.kosmetikaeva.eu/aloe-vera-gel/lr-lifetakt-aloe-vera-drinking-gel-broskev-serie-2x1000-ml-extra-husty-krem-na-ruce/) (80779-681)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Lifetakt Aloe Vera Drinking Gel Intense Sivera 2 x 1000 ml + Aloe Vera extra hustý krém na ruce 75 ml sada](https://www.kosmetikaeva.eu/aloe-vera-gel/lr-lifetakt-aloe-vera-drinking-gel-intense-sivera-serie-2x1000-ml-extra-husty-krem-na-ruce/) (80802-780)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Lifetakt Aloe Vera Drinking Gel Active Freedom 2 x 1000 ml + Aloe Vera extra hustý krém na ruce 75 ml sada](https://www.kosmetikaeva.eu/aloe-vera-gel/lr-lifetakt-aloe-vera-drinking-gel-active-freedom-serie-2x1000-ml-extra-husty-krem-na-ruce/) (80868-683)
+- ❌ dodavatel ho nenašel → 0 ks: [LR Lifetakt Aloe Vera Drinking Gel Immune Plus 2 x 1000 ml + Aloe Vera extra hustý krém na ruce 75 ml sada](https://www.kosmetikaeva.eu/aloe-vera-gel/lr-lifetakt-aloe-vera-drinking-gel-immune-plus-serie-2x1000-ml-extra-husty-krem-na-ruce/) (81002-19)
 
 ## Fyzický sklad
 
 Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
 
-- Just Eucasol sprej Objem: 50 ml (7390/50): doma 972 → 969 ks
-- Just Tymiánový krém Objem: 60 ml (8833/60): doma 2 → 1 ks
-- Just Olej z 31 léčivých bylin Objem: 50 ml (8836/50): doma 10 → 8 ks
-- Just Olej z 31 léčivých bylin Objem: 75 ml (8836/75): doma 7 → 2 ks
+- Just Pomerančový vonný olej 10 ml (5182): doma 1 → 0 ks – doprodáno
+- Just Eucasol sprej Objem: 50 ml (7390/50): doma 969 → 968 ks
+- Just Tymiánový krém Objem: 30 ml (8833/30): doma 18 → 17 ks
+- Just Tymiánový krém Objem: 60 ml (8833/60): doma 1 → 0 ks – doprodáno
 
 ## Ceny ke schválení
 
@@ -25,37 +62,54 @@ Beze změn – ceny odpovídají pravidlu.
 
 ## Akce podle LR
 
-Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (17 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
+Soubor k importu: [akce.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/akce.csv) (4 produktů). LR má produkt v akci → akční cena na e-shopu = stejná jako akční cena LR (bez slevy −8 %), platnost a štítek Akce podle LR („Měsíční akce“ do konce měsíce). Po skončení se akční cena v Shoptetu sama vypne.
 
 | Produkt | Kód | Běžná | Akční | Akce LR | Platnost |
 |---|---|--:|--:|--:|---|
-| [LR Aloe Vera Balzám po holení 100 ml](https://www.kosmetikaeva.eu/pro-muze/lr-av-balzam-po-holeni-100-ml-2/) | 20421-401 | 399 Kč | **340 Kč** | 340 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
-| [LR Aloe Vera Hydratační Tělový balzám 200 ml](https://www.kosmetikaeva.eu/telo-2/lr-av-telovy-balzam-200-ml/) | 20639-102 | 579 Kč | **499 Kč** | 499 Kč (Měsíční akce) | 01.12.–31.12. |
-| [LR Aloe Vera Jemný Krém 100 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-jemny-pletovy-krem-100-ml/) | 20631-1 | 429 Kč | **365 Kč** | 365 Kč (Měsíční akce) | 01.12.–31.12. |
-| [LR Aloe Vera Men Care Set – Antistresový krém 100 ml + 4v1 Šampon 250 ml](https://www.kosmetikaeva.eu/pro-muze/lr-aloe-vera-men-care-set/) | 20454-1 | 1009 Kč | **815 Kč** | 815 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
-| [LR Aloe Vera Nutri-Repair Vlasová Maska 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-aloe-vera-nutri-repair-vlasova-maska-200-ml/) | 20730-1 | 579 Kč | **525 Kč** | 525 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
-| [LR Aloe Vera Nutri-Repair Vlasová Série – Šampon 200 ml + Kondicionér 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-aloe-vera-nutri-repair-vlasova-serie/) | 20881-1 | 859 Kč | **695 Kč** | 695 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
-| [LR Aloe Vera Nutri-Repair Závěrečná Kúra 150 ml](https://www.kosmetikaeva.eu/vlasy/lr-aloe-vera-nutri-repair-zaverecna-kura-150-ml/) | 20647-1 | 469 Kč | **419 Kč** | 419 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
-| [LR Aloe Vera Ochranný krém s propolisem Série 2 ks](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-ochranny-krem-s-propolisem-serie-2-ks/) | 20729-1 | 1179 Kč | **1019 Kč** | 1019 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
-| [LR Aloe Vera Zjemňující oční krém 15 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-zjemnujici-ocni-krem-15-ml/) | 20677-401 | 779 Kč | **629 Kč** | 629 Kč (Měsíční akce) | 01.12.–31.12. |
-| [LR Aloe Vera Zklidňující pěna na holení 200 ml](https://www.kosmetikaeva.eu/pro-muze/lr-av-pena-na-holeni-200-ml/) | 20420-101 | 399 Kč | **340 Kč** | 340 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
-| [LR Health Beauty Aloe Vera gel na holení 150 ml](https://www.kosmetikaeva.eu/pro-muze/lr-aloe-vera-gel-pro-precizni-oholeni-150-ml/) | 20446-1 | 449 Kč | **380 Kč** | 380 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
-| [LR L-Recapin Série – Tonikum 200 ml + Šampon 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-l-recapin-serie-tonikum-sampon/) | 27004-1 | 2249 Kč | **1842 Kč** | 1842 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
-| [LR LIFETAKT 5in1 Beauty Elixir 30 × 25 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-5in1-beauty-elixir-30--25-ml/) | 81140-98 | 3989 Kč | **3675 Kč** | 3675 Kč (Měsíční akce) | 01.12.–31.12. |
-| [LR LIFETAKT Colostrum Liquid Série 2 x 125 ml](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-direct-2-x-125-ml/) | 80363-599 | 2189 Kč | **2019 Kč** | 2019 Kč (Měsíční akce) | 01.12.–31.12. |
-| [LR LIFETAKT Mind Master Extreme Performance Powder 14 x 2,5 g](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lr-lifetakt-mind-master-extreme-performance-powder-14-x-2-5-g/) | 80980-99 | 869 Kč | **845 Kč** | 845 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
-| [LR LIFETAKT Mind Master Formula Gold 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-500-ml/) | 80940-19 | 599 Kč | **579 Kč** | 579 Kč (Akce 22.-31.12.2026) | 22.12.–31.12. |
-| [LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-serie-5--500-ml/) | 80945-19 | 2729 Kč | **2665 Kč** | 2665 Kč (Měsíční akce) | 01.12.–31.12. |
+| [LR Aloe Vera Multifunkční MSM Tělový Gel 200 ml](https://www.kosmetikaeva.eu/telo-2/lr-aloe-vera-msm-telovy-gel-200-ml/) | 20604-101 | 889 Kč | **815 Kč** | 815 Kč (Měsíční akce) | 01.01.–31.01. |
+| [LR Aloe Vera Regenerační péče o strie 150 ml](https://www.kosmetikaeva.eu/telo-2/lr-aloe-vera-regeneracni-pece-o-strie-150-ml/) | 20920-1 | 949 Kč | **719 Kč** | 719 Kč (Měsíční akce) | 01.01.–31.01. |
+| [LR Aloe Vera Vlasový a tělový šampon 250 ml](https://www.kosmetikaeva.eu/vlasy/lr-aloe-vera-vlasovy-a-telovy-sampon-250-ml-2/) | 20633-201 | 519 Kč | **499 Kč** | 499 Kč (Měsíční akce) | 01.01.–31.01. |
+| [LR LIFETAKT Aloe Vera Drinking Gel Active Freedom 1000 ml](https://www.kosmetikaeva.eu/aloe-vera-gel/lr-aloe-vera-drinking-gel-freedom-1000-ml-2/) | 80850-483 | 1059 Kč | **915 Kč** | 915 Kč (Měsíční akce) | 01.01.–31.01. |
 
-## Dodavatel produkt nenašel (99)
+## Dodavatel produkt nenašel (140)
 
 Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10. 2026): co výrobce už na webu nemá, na e-shopu nebude – po ověření u výrobce (vyhledávání na jeho webu) produkt skrýt. Vyprodané zboží, které výrobce na webu má, zůstává viditelné se skladem 0.
 
 - [Eurona Black Pearl Parfém na praní 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-black-pearl-parfem-na-prani-250-ml/) (1265)
 - [Eurona The Garden of Dreams Parfém na praní 250 ml](https://www.kosmetikaeva.eu/parfemy-na-prani/eurona-the-garden-of-dreams-parfem-na-prani-250-ml/) (1268)
 - [Eurona Parfémová sašetka Thought Magic 125 ml](https://www.kosmetikaeva.eu/osvezovace-vzduchu-a-textilii/eurona-parfemova-sasetka-thought-magic-125-ml/) (1278)
+- [LR Aloe Vera Kids Kouzelné třpytivé pěnové mýdlo 200 ml](https://www.kosmetikaeva.eu/pro-deti/lr-aloe-vera-kids-kouzelne-trpytive-penove-mydlo-200-ml/) (20336-1)
+- [LR Aloe Vera Kids 3v1 šampon, kondicionér a sprchový gel 250 ml + kouzelné třpytivé pěnové mýdlo 200 ml dárková sada](https://www.kosmetikaeva.eu/pro-deti/lr-aloe-vera-kids-set-pece-pro-deti/) (20345-1)
+- [LR Aloe Vera Men Care Set – Antistresový krém 100 ml + 4v1 Šampon 250 ml](https://www.kosmetikaeva.eu/pro-muze/lr-aloe-vera-men-care-set/) (20454-1)
 - [LR Aloe Vera Extra hustý krém na ruce 75 ml](https://www.kosmetikaeva.eu/ruce-a-nohy-2/lr-aloe-vera-extra-bohaty-krem-na-ruce/) (20613-301)
-- [LR Aloe Vera Ochranný deo roll-on 2 ks](https://www.kosmetikaeva.eu/telo-2/lr-aloe-vera-ochranny-deo-roll-on-2-ks/) (20757-1)
+- [LR Aloe Vera Ochranný krém s propolisem Série 2 ks](https://www.kosmetikaeva.eu/specialni-pece/lr-aloe-vera-ochranny-krem-s-propolisem-serie-2-ks/) (20729-1)
+- [LR Aloe Vera Nutri-Repair Vlasová Série – Šampon 200 ml + Kondicionér 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-aloe-vera-nutri-repair-vlasova-serie/) (20881-1)
+- [LR Aloe Vera extra výživný denní krém 50 ml + pleťové sérum pro posílení kožní bariéry 30 ml dárková sada](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-set-pro-peci-o-oblicej-darkove-baleni/) (20886-1)
+- [LR Aloe Vera Pleťové sérum pro posílení kožní bariéry 30 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-aloe-vera-pletove-serum-pro-posileni-kozni-bariery-30-ml/) (20925-1)
+- [LR L-Recapin Série – Tonikum 200 ml + Šampon 200 ml](https://www.kosmetikaeva.eu/vlasy/lr-l-recapin-serie-tonikum-sampon/) (27004-1)
+- [LR Milk & Honey Tělový krém 200 ml](https://www.kosmetikaeva.eu/telo-2/lr-milk-honey-telovy-krem-200-ml/) (27073-201)
+- [LR Milk & Honey Pěna do koupele 250 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/lr-milk-honey-pena-do-koupele-250-ml/) (27074-501)
+- [LR Milk & Honey Krémové mýdlo na ruce 250 ml](https://www.kosmetikaeva.eu/tekuta-mydla-2/lr-milk-honey-kremove-mydlo-na-ruce-250-ml/) (27087-101)
+- [LR Milk & Honey Krém na ruce 75 ml](https://www.kosmetikaeva.eu/ruce-a-nohy-2/lr-milk-honey-krem-na-ruce-75-ml/) (27089-1)
+- [LR Milk & Honey tělový krém 200 ml + pěna do koupele 250 ml + krémové mýdlo 250 ml + krém na ruce 75 ml dárková sada](https://www.kosmetikaeva.eu/telo-2/lr-milk-honey-serie-pro-peci-o-telo-darkove-baleni/) (27091-101)
+- [LR Aloe Vera Frosted Rosehip Tělový balzám 250 ml](https://www.kosmetikaeva.eu/telo-2/lr-aloe-vera-frosted-rosehip-telovy-balzam-250-ml/) (27180-1)
+- [LR Aloe Vera Frosted Rosehip Maska na ruce a chodidla 100 ml](https://www.kosmetikaeva.eu/ruce-a-nohy-2/lr-aloe-vera-frosted-rosehip-maska-na-ruce-a-chodidla-100-ml/) (27181-1)
+- [LR Aloe Vera Frosted Rosehip tělový balzám 250 ml + maska na ruce a chodidla 100 ml dárková sada](https://www.kosmetikaeva.eu/telo-2/lr-aloe-vera-frosted-rosehip-set-pro-peci-o-telo/) (27183-1)
+- [LR ZEITGARD PowerLIFT Série 2 × 30 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-powerlift-serie-2x30-ml/) (28101-1)
+- [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: 2× Vitamín C sérum](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56774) (28172-01)
+- [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: 2× Niacinamid sérum](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56777) (28172-02)
+- [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: 2× Radiant Youth olej](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56780) (28172-03)
+- [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: 2× Blue Light Defender](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56783) (28172-04)
+- [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: Vitamín C + Niacinamid](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56786) (28172-05)
+- [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: Vitamín C + Radiant Youth olej](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56789) (28172-06)
+- [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: Vitamín C + Blue Light Defender](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56792) (28172-07)
+- [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: Niacinamid + Radiant Youth olej](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56795) (28172-08)
+- [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: Niacinamid + Blue Light Defender](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56798) (28172-09)
+- [LR ZEITGARD Séra pro péči o pleť Série 2 × 30 ml (volný výběr) Kombinace: Radiant Youth olej + Blue Light Defender](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-sera-pro-peci-o-plet-serie-2x30-ml-volny-vyber/?variantId=56801) (28172-10)
+- [LR ZEITGARD Beauty Diamonds denní krém 50 ml + noční krém 50 ml + oční krém a maska 2v1 30 ml + kosmetická taštička dárková sada](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-beauty-diamonds-serie-kosmeticka-tasticka/) (28325-1)
+- [LR Into Jungle Vlasový a tělový šampon 200 ml](https://www.kosmetikaeva.eu/sprchove-gely-a-peny-2/lr-into-jungle-vlasovy-a-telovy-sampon-200-ml/) (30730-1)
+- [LR Be Flirty Tělový krém 200 ml](https://www.kosmetikaeva.eu/telo-2/lr-be-flirty-telovy-krem-200-ml/) (30731-1)
+- [LR Be Flirty parfémovaná voda 50 ml + tělový krém 200 ml + roll-on parfém 10 ml dárková sada](https://www.kosmetikaeva.eu/damske-parfemy/lr-be-flirty-pecujici-set-edp-50-ml-telovy-krem-roll-on-parfem/) (30735-1)
 - [Eurona Tekutý prací prostředek 2 v 1 Angel Rose 100 ml](https://www.kosmetikaeva.eu/univerzalni-praci-prostredky/eurona-tekuty-praci-prostredek-2-v-1-angel-rose-100-ml/) (3489)
 - [Eurona Tekuté mýdlo s aloe vera Angel Rose 100 ml](https://www.kosmetikaeva.eu/tekuta-mydla-2/eurona-tekute-mydlo-s-aloe-vera-angel-rose-100-ml/) (3490)
 - [Eurona Pohotovostní žehlička s vůní Angel Rose 100 ml](https://www.kosmetikaeva.eu/specialni-praci-prostredky/eurona-pohotovostni-zehlicka-s-vuni-angel-rose-100-ml/) (3491)
@@ -67,9 +121,20 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Eurona C CERNY HERBALIST sada 2× Perlivý černý ledový čaj Černý rybíz & verbena 2 × 330 ml](https://www.kosmetikaeva.eu/kava-a-caj/eurona-sada-2x-perlivy-cerny-ledovy-caj-cerny-rybiz-verbena/) (69468)
 - [Eurona sada Perlivý černý ledový čaj Černý rybíz & verbena + Ledová káva s kokosovým nápojem 2 × 330 ml](https://www.kosmetikaeva.eu/kava-a-caj/eurona-sada-perlivy-ledovy-caj-cerny-rybiz-ledova-kava-kokos/) (69469)
 - [Eurona C CERNY HERBALIST sada Perlivý ledový čaj Černý rybíz & verbena + Pomelo & máta 2 × 330 ml](https://www.kosmetikaeva.eu/kava-a-caj/eurona-sada-perlivy-ledovy-caj-cerny-rybiz-verbena-pomelo-mata/) (69470)
+- [LR ZEITGARD Noční maska s vůní levandule 50 ml](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-nocni-maska-s-vuni-levandule-50-ml/) (71014-1)
+- [LR ZEITGARD Noční maska Série 2 × 50 ml (volný výběr) Kombinace: 2× Noční maska](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-nocni-maska-serie-2x50-ml-volny-vyber/?variantId=56765) (71024-1)
+- [LR ZEITGARD Noční maska Série 2 × 50 ml (volný výběr) Kombinace: 2× Noční maska s levandulí](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-nocni-maska-serie-2x50-ml-volny-vyber/?variantId=56768) (71024-2)
+- [LR ZEITGARD Noční maska Série 2 × 50 ml (volný výběr) Kombinace: Noční maska + Noční maska s levandulí](https://www.kosmetikaeva.eu/oblicej-3/lr-zeitgard-nocni-maska-serie-2x50-ml-volny-vyber/?variantId=56771) (71024-3)
 - [LR LIFETAKT Reishi Plus Kapsle Série 2 ks](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-reishi-plus-kapsle-serie-2-ks/) (80155-99)
 - [LR Lifetakt Woman Phyto 3 x 90 kapslí](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-woman-phyto-kapsle-serie-3-ks/) (80352-499)
+- [LR LIFETAKT Colostrum Liquid Série 2 x 125 ml](https://www.kosmetikaeva.eu/imunitni-system-2/lr-colostrum-direct-2-x-125-ml/) (80363-599)
+- [LR LIFETAKT Vita Active Red Série 2 × 150 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-vita-active-red-serie-2x150-ml/) (80527-19)
 - [LR LIFETAKT Cistus Incanus Kapsle Série 2 × 60 kapslí](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-cistus-incanus-kapsle-serie-2-60-kapsli/) (80528-199)
+- [LR Lifetakt Aloe Vera Drinking Gel Traditional s medem 2 x 1000 ml + Aloe Vera extra hustý krém na ruce 75 ml sada](https://www.kosmetikaeva.eu/aloe-vera-gel/lr-lifetakt-aloe-vera-drinking-gel-traditional-s-medem-serie-2x1000-ml-extra-husty-krem-na-ruce/) (80702-680)
+- [LR Lifetakt Aloe Vera Drinking Gel Broskev 2 x 1000 ml + Aloe Vera extra hustý krém na ruce 75 ml sada](https://www.kosmetikaeva.eu/aloe-vera-gel/lr-lifetakt-aloe-vera-drinking-gel-broskev-serie-2x1000-ml-extra-husty-krem-na-ruce/) (80779-681)
+- [LR Lifetakt Aloe Vera Drinking Gel Intense Sivera 2 x 1000 ml + Aloe Vera extra hustý krém na ruce 75 ml sada](https://www.kosmetikaeva.eu/aloe-vera-gel/lr-lifetakt-aloe-vera-drinking-gel-intense-sivera-serie-2x1000-ml-extra-husty-krem-na-ruce/) (80802-780)
+- [LR Lifetakt Aloe Vera Drinking Gel Active Freedom 2 x 1000 ml + Aloe Vera extra hustý krém na ruce 75 ml sada](https://www.kosmetikaeva.eu/aloe-vera-gel/lr-lifetakt-aloe-vera-drinking-gel-active-freedom-serie-2x1000-ml-extra-husty-krem-na-ruce/) (80868-683)
+- [LR Lifetakt Aloe Vera Drinking Gel Immune Plus 2 x 1000 ml + Aloe Vera extra hustý krém na ruce 75 ml sada](https://www.kosmetikaeva.eu/aloe-vera-gel/lr-lifetakt-aloe-vera-drinking-gel-immune-plus-serie-2x1000-ml-extra-husty-krem-na-ruce/) (81002-19)
 - [LR LIFETAKT Cistus Incanus Winter Cure Set (5 × kapsle + Drinking Gel Immune Plus)](https://www.kosmetikaeva.eu/imunitni-system-2/lr-lifetakt-cistus-incanus-winter-cure-set-5-kapsle-drinking-gel-immune-plus/) (97386-99)
 - [Essens Tekutá matná rtěnka 6 ml barva: 03](https://www.kosmetikaeva.eu/rty/essens-tekuta-matna-rtenka-6-ml/?variantId=51484) (ADML03)
 - [Essens Aloe Vera Soft Spray Plus 100 ml](https://www.kosmetikaeva.eu/specialni-pece/essens-aloe-vera-soft-spray-plus-100-ml/) (AVE65)
@@ -151,13 +216,19 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Body Mist Dragon Kiss 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-dragon-kiss-95-ml/) (WLMT12M)
 - [Essens Body Mist Morning Mimosa 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-morning-mimosa-95-ml/) (WLMT13M)
 
-## Nové u dodavatele (2)
+## Nové u dodavatele (8)
 
 Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu nejsou. Navržená cena = doporučená − 8 % podle pravidla.
 
 | Výrobce | Produkt | Kód | Skladem | Doporučená | Navržená | Od |
 |---|---|---|:-:|--:|--:|--:|
-| LR | [LR LIFETAKT Mind Master Extreme Performance Powder Série 6ks](https://www.lr-czech.com/zdravi) | 80981-99 | ✅ | – | – | 22.12. |
-| LR | [LR LIFETAKT Mind Master Formula Gold série 2ks](https://www.lr-czech.com/zdravi) | 80944-19 | ✅ | – | – | 22.12. |
+| LR | [LR LIFETAKT Pro 12+ Kapsle Série 2 ks](https://www.lr-czech.com/zdravi) | 81182-99 | ✅ | – | – | 01.01. |
+| LR | [LR LIFETAKT Active Freedom Kapsle Série 2 ks](https://www.lr-czech.com/zdravi) | 80191-19 | ✅ | – | – | 01.01. |
+| LR | [LR LIFETAKT Pro Balance Tablety Série 2 ks](https://www.lr-czech.com/zdravi) | 80124-99 | ✅ | – | – | 01.01. |
+| LR | [Aloe Vera Special Care Set](https://www.lr-czech.com/krasa) | 20907-1 | ✅ | 1239 Kč | 1149 Kč | 01.01. |
+| LR | [Aloe Vera CBD Masážní roll-on Série 2 ks](https://www.lr-czech.com/krasa) | 20829-1 | ✅ | – | – | 01.01. |
+| LR | [Aloe Vera Série 2 ks Pro Zdravý Úsměv](https://www.lr-czech.com/krasa) | 20783 | ✅ | – | – | 01.01. |
+| LR | [Aloe Vera Pleťové čisticí ubrousky Série 2 ks](https://www.lr-czech.com/krasa) | 20762-1 | ✅ | – | – | 01.01. |
+| LR | [Aloe Vera Jemná mycí Série](https://www.lr-czech.com/krasa) | 20617-1 | ✅ | – | – | 01.01. |
 
-Celkem dodavatelé nabízejí 29 produktů, které na e-shopu nejsou (Eurona 7, Essens 15, LR 7) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
+Celkem dodavatelé nabízejí 31 produktů, které na e-shopu nejsou (Eurona 7, Essens 15, LR 9) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
