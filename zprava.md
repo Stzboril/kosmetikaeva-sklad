@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 01.01.2027 v 13:46.
+Kontrola u dodavatelů proběhla 02.01.2027 v 05:28.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -6,7 +6,25 @@ Kontrola u dodavatelů proběhla 01.01.2027 v 13:46.
 
 ## Sklad
 
-Beze změn – sklad na e-shopu odpovídá dodavatelům.
+Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (2 produktů)
+
+- ❌ není skladem → 0 ks: [LR LIFETAKT Mind Master Formula Gold 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-500-ml/) (80940-19)
+- ❌ není skladem → 0 ks: [LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-serie-5--500-ml/) (80945-19)
+
+## Fyzický sklad
+
+Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
+
+- Just Bylinná ústní voda 75 ml (5458): doma 8 → 7 ks
+- Just Care Intim pečující gel 30 ml (6207): doma 3 → 2 ks
+- Just Eucasol sprej Objem: 50 ml (7390/50): doma 968 → 966 ks
+- Just Tymiánový krém Objem: 100 ml (8833/100): doma 8 → 7 ks
+- Just Olej z 31 léčivých bylin Objem: 20 ml (8836/20): doma 8 → 7 ks
+- Just Olej z 31 léčivých bylin Objem: 50 ml (8836/50): doma 8 → 7 ks
+- Just TEA TREE krém s manukou a rosalinou Objem: 100 ml (9462/100): doma 3 → 2 ks
+- Eurona Čisticí prostředek na interiéry aut - Zelená 250 ml (5013): doma 3 → 2 ks
+- LR Be Back parfémovaná voda pánská Objem: 2 ml (97541-15): doma 10 → 9 ks
+- LR Feel Sexy parfémovaná voda pánská Objem: 2 ml (97541-18): doma 5 → 4 ks
 
 ## Ceny ke schválení
 
@@ -169,12 +187,17 @@ Nejspíš ho přestal prodávat, nebo má jiný kód. Pravidlo majitele (27. 10.
 - [Essens Body Mist Dragon Kiss 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-dragon-kiss-95-ml/) (WLMT12M)
 - [Essens Body Mist Morning Mimosa 95 ml](https://www.kosmetikaeva.eu/damske-parfemy/essens-body-mist-morning-mimosa-95-ml/) (WLMT13M)
 
-## Nové u dodavatele (8)
+## Nové u dodavatele (13)
 
 Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu nejsou. Navržená cena = doporučená − 8 % podle pravidla.
 
 | Výrobce | Produkt | Kód | Skladem | Doporučená | Navržená | Od |
 |---|---|---|:-:|--:|--:|--:|
+| LR | [Kick-off Série Mega Patches 4 ks](https://www.lr-czech.com/krasa) | 20518-1 | ✅ | – | – | 02.01. |
+| LR | [LR Meets Dr. Juchheim Mega Patches Longevity](https://www.lr-czech.com/krasa) | 20513-101 | ✅ | 2209 Kč | 2039 Kč | 02.01. |
+| LR | [LR Meets Dr. Juchheim Mega Patches Biomagnetic](https://www.lr-czech.com/krasa) | 20512-101 | ✅ | 2209 Kč | 2039 Kč | 02.01. |
+| LR | [LR Meets Dr. Juchheim Mega Patches Cannapur 20](https://www.lr-czech.com/krasa) | 20511-101 | ✅ | 2209 Kč | 2039 Kč | 02.01. |
+| LR | [LR Meets Dr. Juchheim Mega Patches Menolivia](https://www.lr-czech.com/krasa) | 20510-101 | ✅ | 2209 Kč | 2039 Kč | 02.01. |
 | LR | [LR LIFETAKT Pro 12+ Kapsle Série 2 ks](https://www.lr-czech.com/zdravi) | 81182-99 | ✅ | – | – | 01.01. |
 | LR | [LR LIFETAKT Active Freedom Kapsle Série 2 ks](https://www.lr-czech.com/zdravi) | 80191-19 | ✅ | – | – | 01.01. |
 | LR | [LR LIFETAKT Pro Balance Tablety Série 2 ks](https://www.lr-czech.com/zdravi) | 80124-99 | ✅ | – | – | 01.01. |
@@ -184,4 +207,4 @@ Produkty, které se u dodavatele objevily za posledních 14 dní a na e-shopu ne
 | LR | [Aloe Vera Pleťové čisticí ubrousky Série 2 ks](https://www.lr-czech.com/krasa) | 20762-1 | ✅ | – | – | 01.01. |
 | LR | [Aloe Vera Jemná mycí Série](https://www.lr-czech.com/krasa) | 20617-1 | ✅ | – | – | 01.01. |
 
-Celkem dodavatelé nabízejí 31 produktů, které na e-shopu nejsou (Eurona 7, Essens 15, LR 9) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
+Celkem dodavatelé nabízejí 36 produktů, které na e-shopu nejsou (Eurona 7, Essens 15, LR 14) – úplný seznam: [nove_u_dodavatele.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/prehled/nove_u_dodavatele.csv). Produkt, který na e-shop nechcete, stačí zapsat do data/nove_ignorovat.csv a přestane se ukazovat.
