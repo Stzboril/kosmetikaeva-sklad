@@ -1,8 +1,8 @@
-2027-01-01T05:29+01:00
+2027-01-02T05:28+01:00
 pokus 1
 WebFetch: první 3 stránky selhaly stejnou chybou PROVENANCE_REQUIRED (žádost o povolení URL nebyla zodpovězena) – použit náhradní postup: vestavěný prohlížeč, AJAX výpis kategorií (sort=BEST), partner přihlášen. Karty po kategoriích (v závorce karty bez ceny – vynechány):
 https://www.lr-czech.com/zdravi – 49 (bez ceny 4; rowMax 53)
-https://www.lr-czech.com/krasa – 150 (bez ceny 2)
+https://www.lr-czech.com/krasa – 155 (bez ceny 3)
 https://www.lr-czech.com/aloe-vera-care – 42 (bez ceny 1)
 https://www.lr-czech.com/parfemy – 23 (bez ceny 1)
 https://www.lr-czech.com/proti-starnuti – 31
@@ -16,9 +16,9 @@ https://www.lr-czech.com/pece-o-plet – 61
 https://www.lr-czech.com/sera – 12
 https://www.lr-czech.com/pece-o-telo-zuby – 5
 https://www.lr-czech.com/specialiste – 32 (bez ceny 2)
-Celkem 537 karet s cenou, 209 kódů (nový měsíc/rok – velká změna nabídky LR). Rozdíly proti data/lr.json z 31. 12.:
-nové (11): 20783, 80389-499, 80364-499, 80191-19, 81182-99, 80124-99, 20829-1, 20757-1, 20762-1, 20617-1, 20907-1
-zmizelé (41): 28172, 71024, 81141, 97631, 20336-1, 20345-1, 20454-1, 20625-10, 20728-1, 20729-1, 20740-201, 20881-1, 20886-1, 20925-1, 27004-1, 27073-201, 27074-501, 27087-101, 27089-1, 27091-101, 27180-1, 27181-1, 27183-1, 28101-1, 28325-1, 30730-1, 30731-1, 30734-1, 30735-1, 71014-1, 80363-599, 80527-19, 80702-680, 80779-681, 80802-780, 80868-683, 80944-19, 80981-99, 81002-19, 96559-99, 96567-99
-změněné (41): skončily prosincové akce (37 kódů zpět na běžnou cenu), nová měsíční akce u 80850-683, 20604-201, 20920-1, 20633-201
-Ověření „není skladem“: štítky čteny přímo z DOM karet (NE: 20676-101, 20856-1, 23113-101, 23114-101, 27172-1, 28283-1, 29022-1, 29069-99, 30711-1, 30714-1).
-Uloženo 209 produktů LR, z toho není skladem: 10, v akci: 12
+Celkem 542 karet s cenou, 214 kódů. Rozdíly proti data/lr.json z 1. 1.:
+nové (5): 20518-1 (Kick-off Série Mega Patches 4 ks, štítek „Kick-off akce“), 20510-101, 20511-101, 20512-101, 20513-101 (Mega Patches)
+zmizelé (0)
+změněné (2): 80940-19 a 80945-19 Mind Master Formula Gold nově není skladem
+Ověření „není skladem“: štítky čteny přímo z DOM karet (NE: 20676-101, 20856-1, 23113-101, 23114-101, 27172-1, 28283-1, 29022-1, 29069-99, 30711-1, 30714-1, 80940-19, 80945-19).
+Uloženo 214 produktů LR, z toho není skladem: 12, v akci: 13

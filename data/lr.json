@@ -1,5 +1,5 @@
 {
-"cas": "2027-01-01T06:29+02:00",
+"cas": "2027-01-02T06:28+02:00",
 "produkty": {
 "20328-101": {
 "cena": 429.0,
@@ -34,6 +34,42 @@
 "20446-1": {
 "cena": 479.0,
 "nazev": "Aloe Vera Gel pro precizní oholení",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
+},
+"20510-101": {
+"cena": 2209.0,
+"nazev": "LR Meets Dr. Juchheim Mega Patches Menolivia",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
+},
+"20511-101": {
+"cena": 2209.0,
+"nazev": "LR Meets Dr. Juchheim Mega Patches Cannapur 20",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
+},
+"20512-101": {
+"cena": 2209.0,
+"nazev": "LR Meets Dr. Juchheim Mega Patches Biomagnetic",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
+},
+"20513-101": {
+"cena": 2209.0,
+"nazev": "LR Meets Dr. Juchheim Mega Patches Longevity",
+"skladem": true,
+"url": "https://www.lr-czech.com/krasa"
+},
+"20518-1": {
+"akce": {
+"cena": 7385.0,
+"do": "2027-01-31",
+"od": "2027-01-01",
+"stitek": "Kick-off akce"
+},
+"cena": null,
+"nazev": "Kick-off Série Mega Patches 4 ks",
 "skladem": true,
 "url": "https://www.lr-czech.com/krasa"
 },
@@ -1126,13 +1162,13 @@
 "80940-19": {
 "cena": 645.0,
 "nazev": "LR LIFETAKT Mind Master Formula Gold",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/zdravi"
 },
 "80945-19": {
 "cena": 2965.0,
 "nazev": "LR LIFETAKT Mind Master Formula Gold Série 5 ks",
-"skladem": true,
+"skladem": false,
 "url": "https://www.lr-czech.com/zdravi"
 },
 "80950-682": {
