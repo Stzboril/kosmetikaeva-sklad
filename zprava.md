@@ -1,4 +1,4 @@
-Kontrola u dodavatelů proběhla 02.01.2027 v 05:28.
+Kontrola u dodavatelů proběhla 02.01.2027 v 12:26.
 
 - **Eurona:** zkontrolováno 583 viditelných produktů
 - **Essens:** zkontrolováno 419 viditelných produktů
@@ -6,25 +6,14 @@ Kontrola u dodavatelů proběhla 02.01.2027 v 05:28.
 
 ## Sklad
 
-Soubor k importu: [sklad.csv](https://github.com/Stzboril/kosmetikaeva-sklad/raw/main/ke_importu/sklad.csv) (2 produktů)
-
-- ❌ není skladem → 0 ks: [LR LIFETAKT Mind Master Formula Gold 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-500-ml/) (80940-19)
-- ❌ není skladem → 0 ks: [LR LIFETAKT Mind Master Formula Gold Série 5 × 500 ml](https://www.kosmetikaeva.eu/vitaminy-a-mineraly/lr-lifetakt-mind-master-formula-gold-serie-5--500-ml/) (80945-19)
+Beze změn – sklad na e-shopu odpovídá dodavatelům.
 
 ## Fyzický sklad
 
 Počty na stránce Fyzický sklad srovnané podle skladu na e-shopu (prodané kusy; u JUST a Nahrin i naskladnění zadané v Shoptetu):
 
-- Just Bylinná ústní voda 75 ml (5458): doma 8 → 7 ks
-- Just Care Intim pečující gel 30 ml (6207): doma 3 → 2 ks
-- Just Eucasol sprej Objem: 50 ml (7390/50): doma 968 → 966 ks
-- Just Tymiánový krém Objem: 100 ml (8833/100): doma 8 → 7 ks
-- Just Olej z 31 léčivých bylin Objem: 20 ml (8836/20): doma 8 → 7 ks
-- Just Olej z 31 léčivých bylin Objem: 50 ml (8836/50): doma 8 → 7 ks
-- Just TEA TREE krém s manukou a rosalinou Objem: 100 ml (9462/100): doma 3 → 2 ks
-- Eurona Čisticí prostředek na interiéry aut - Zelená 250 ml (5013): doma 3 → 2 ks
-- LR Be Back parfémovaná voda pánská Objem: 2 ml (97541-15): doma 10 → 9 ks
-- LR Feel Sexy parfémovaná voda pánská Objem: 2 ml (97541-18): doma 5 → 4 ks
+- Just Eucasol sprej Objem: 50 ml (7390/50): doma 966 → 965 ks
+- Just Tymiánový krém Objem: 30 ml (8833/30): doma 17 → 16 ks
 
 ## Ceny ke schválení
 
